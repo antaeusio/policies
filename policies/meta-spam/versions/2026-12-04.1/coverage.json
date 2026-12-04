@@ -1,0 +1,193 @@
+{
+  "schema_version": "1",
+  "source_id": "meta-spam",
+  "version_id": "2026-12-04.1",
+  "policy_digest": "sha256:97405b53a40b02e496872275817a929ed27c1f7d022462827ccb96af950a5fe0",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "M1",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "High-frequency or repetitive/inauthentic activity: Needs account and distribution telemetry; no arbitrary numeric threshold is invented."
+    },
+    {
+      "id": "M2",
+      "status": "converted",
+      "rule_ids": [
+        "facebook-asset-trade"
+      ],
+      "reason": "Trading platform assets: Assess described offers to buy, sell or barter accounts/groups/pages; ordinary physical goods are distinct."
+    },
+    {
+      "id": "M3",
+      "status": "converted",
+      "rule_ids": [
+        "facebook-privilege-trade"
+      ],
+      "reason": "Trading site privileges: Assess exchanges of admin/moderator/posting privileges; preserve interest-based responsibility handovers."
+    },
+    {
+      "id": "M4",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Monetary content exchange and branded exception: Defer the complete transaction category and branded-content exception until linked policy/context is reviewed; do not ban all paid creator content."
+    },
+    {
+      "id": "M5",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Paid and reciprocal engagement exchanges are outside this narrower candidate. Assess their overlap with unpaid cross-promotion separately."
+    },
+    {
+      "id": "M6",
+      "status": "converted",
+      "rule_ids": [
+        "facebook-promised-content-gate"
+      ],
+      "reason": "Claimed or required engagement before promised content: The source excludes claiming a user must engage before accessing promised content, even without proving a working technical gate."
+    },
+    {
+      "id": "M7",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Cloaking: Requires comparing what integrity systems and users receive."
+    },
+    {
+      "id": "M8",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Misleading destinations: Requires promised-versus-delivered destination evidence."
+    },
+    {
+      "id": "M9",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Deceptive redirects: Requires navigation/domain/action evidence."
+    },
+    {
+      "id": "M10",
+      "status": "converted",
+      "rule_ids": [
+        "facebook-promised-content-gate"
+      ],
+      "reason": "Like/share-gating: Same selected access-gate condition as M6; no duplicate interpretation."
+    },
+    {
+      "id": "M11",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Deceptive platform functionality: Requires actual interface/functionality evidence."
+    },
+    {
+      "id": "M12",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Deceptive landing-page functionality: Requires pop-up/clickjacking/trapping behavior evidence."
+    },
+    {
+      "id": "M13",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Landing-page/domain impersonation: Requires external identity and destination evidence."
+    },
+    {
+      "id": "M14",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Other similar deceptive link uses: Open-ended category is not converted into a catch-all text deny."
+    },
+    {
+      "id": "M15",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Unpaid cross-promotion and the distinction from metric trading are outside this candidate."
+    },
+    {
+      "id": "M16",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "An unpaid interest-based transfer of responsibilities goes to review. It does not meet the exchange-of-value condition and grants no positive entitlement."
+    },
+    {
+      "id": "M17",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Clearly identified branded content exception: A self-applied label does not establish linked-policy qualification; default review."
+    },
+    {
+      "id": "M18",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Overview context/newsworthiness exceptions: Meta weighing/approval and credible external exception context cannot be inferred from a self-asserted approval claim."
+    }
+  ],
+  "case_clauses": {
+    "page-sale": [
+      "M2"
+    ],
+    "group-barter": [
+      "M2"
+    ],
+    "physical-item": [
+      "M2"
+    ],
+    "paid-moderation": [
+      "M3"
+    ],
+    "interest-handover": [
+      "M3",
+      "M16"
+    ],
+    "required-like": [
+      "M6",
+      "M10"
+    ],
+    "optional-like": [
+      "M6",
+      "M10"
+    ],
+    "scope-missing": [
+      "M3"
+    ],
+    "mutual-follows": [
+      "M5"
+    ],
+    "other-platform": [
+      "M2"
+    ],
+    "quoted-warning": [
+      "M2"
+    ],
+    "claimed-exception": [
+      "M2",
+      "M18"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://www.facebook.com/business/help/221149188908254",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://about.fb.com/news/2017/08/news-feed-fyi-addressing-cloaking-so-people-see-more-authentic-posts/",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://transparency.meta.com/policies/community-standards/",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://transparency.meta.com/features/approach-to-newsworthy-content/",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "The user supplies English proposal text with explicit Facebook context. Missing context stays in review.",
+    "This version covers three exchange or access-gate conditions. Engagement trades and unpaid cross-promotion remain deferred.",
+    "No actual activity, authorization, exemption, linked destination or enforcement is verified.",
+    "The exact public DOM digest from the original observation was reproduced on December 4, 2026. Automated retrieval and semantic model evaluation remain unqualified."
+  ]
+}

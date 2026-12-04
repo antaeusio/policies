@@ -1,0 +1,35 @@
+{
+  "schema_version": "2",
+  "source_id": "patreon-community-guidelines",
+  "version_id": "2026-12-04.1",
+  "source_url": "https://www.patreon.com/policy/guidelines",
+  "final_url": "https://www.patreon.com/policy/guidelines",
+  "language": "en",
+  "region": "English-language Community Guidelines; regional applicability unqualified",
+  "retrieved_at": "2026-12-04T05:07:12.534Z",
+  "source_effective_date": null,
+  "observation": {
+    "method": "browser-dom",
+    "selector": "main#main-content",
+    "element_index": 0,
+    "matched_elements": 1,
+    "text_property": "innerText",
+    "normalization": "none",
+    "text_sha256": "f390ab1ca4e9904efd8a5ee4327f993b34fca0e7f75770fe9a420083fe3f29b6",
+    "text_bytes": 47069,
+    "http_response_sha256": null,
+    "response_linkage": "not-established",
+    "authentication": "public-no-sign-in"
+  },
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family. Exact serving identifier unavailable.",
+    "revision": "patreon-username-targeting-v1"
+  },
+  "policy_digest": "sha256:def877ef1fdc05569466f914561f569274976a14c164536f434524ea75c84189",
+  "cli_version": "0.7.0",
+  "scope": "English text identifying a proposed or used Patreon username. Selected checks cover ridicule or degradation of another person and profanity targeting other people or groups. Other content and conduct remain outside scope.",
+  "semantic_evaluation": "not_evaluated"
+}

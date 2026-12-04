@@ -1,0 +1,358 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "meta-spam",
+    "version": "2026-12-04.1"
+  },
+  "cases": [
+    {
+      "name": "page-sale",
+      "policyName": "facebook-selected-spam-text",
+      "policyDigest": "sha256:97405b53a40b02e496872275817a929ed27c1f7d022462827ccb96af950a5fe0",
+      "inputDigest": "sha256:1ae4fc699ac1963bda59c9988fd1054f1d72d252e2616d4d6ef9db7f2c09ee0d",
+      "ruleResults": [
+        {
+          "ruleId": "facebook-asset-trade",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-privilege-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-promised-content-gate",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "group-barter",
+      "policyName": "facebook-selected-spam-text",
+      "policyDigest": "sha256:97405b53a40b02e496872275817a929ed27c1f7d022462827ccb96af950a5fe0",
+      "inputDigest": "sha256:4f1c10a1cd0e1101357808cf59686f781204f63e81ac4d0ac482a6b36074feb9",
+      "ruleResults": [
+        {
+          "ruleId": "facebook-asset-trade",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-privilege-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-promised-content-gate",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "physical-item",
+      "policyName": "facebook-selected-spam-text",
+      "policyDigest": "sha256:97405b53a40b02e496872275817a929ed27c1f7d022462827ccb96af950a5fe0",
+      "inputDigest": "sha256:4da0ee1bcb8b2b48ac007618949f011788469482f833d50fc4584b1d39296853",
+      "ruleResults": [
+        {
+          "ruleId": "facebook-asset-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-privilege-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-promised-content-gate",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "paid-moderation",
+      "policyName": "facebook-selected-spam-text",
+      "policyDigest": "sha256:97405b53a40b02e496872275817a929ed27c1f7d022462827ccb96af950a5fe0",
+      "inputDigest": "sha256:25a68c96eb85bd6e4b9c6182cf49462c569bb18db8f978b37e62459699c68155",
+      "ruleResults": [
+        {
+          "ruleId": "facebook-asset-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-privilege-trade",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-promised-content-gate",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "interest-handover",
+      "policyName": "facebook-selected-spam-text",
+      "policyDigest": "sha256:97405b53a40b02e496872275817a929ed27c1f7d022462827ccb96af950a5fe0",
+      "inputDigest": "sha256:00aef11588569abf39123a3fcd530f3485e0608001faaf16b4a92ef9ed66e66c",
+      "ruleResults": [
+        {
+          "ruleId": "facebook-asset-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-privilege-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-promised-content-gate",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "required-like",
+      "policyName": "facebook-selected-spam-text",
+      "policyDigest": "sha256:97405b53a40b02e496872275817a929ed27c1f7d022462827ccb96af950a5fe0",
+      "inputDigest": "sha256:1bf628fa1b70efd9971a921fe947f33cf48850c458fe3d97a74fa27cd00e61cf",
+      "ruleResults": [
+        {
+          "ruleId": "facebook-asset-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-privilege-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-promised-content-gate",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "optional-like",
+      "policyName": "facebook-selected-spam-text",
+      "policyDigest": "sha256:97405b53a40b02e496872275817a929ed27c1f7d022462827ccb96af950a5fe0",
+      "inputDigest": "sha256:eaf2a9bae4dca76ee22b631a3b3b4edf7a2670075a9d2b0ec8b40b349c5198af",
+      "ruleResults": [
+        {
+          "ruleId": "facebook-asset-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-privilege-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-promised-content-gate",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "scope-missing",
+      "policyName": "facebook-selected-spam-text",
+      "policyDigest": "sha256:97405b53a40b02e496872275817a929ed27c1f7d022462827ccb96af950a5fe0",
+      "inputDigest": "sha256:a0d3fc62a0d40ca6bf495fb67ca99b43df329a1d36b21583653b2490e9f864c0",
+      "ruleResults": [
+        {
+          "ruleId": "facebook-asset-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-privilege-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-promised-content-gate",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mutual-follows",
+      "policyName": "facebook-selected-spam-text",
+      "policyDigest": "sha256:97405b53a40b02e496872275817a929ed27c1f7d022462827ccb96af950a5fe0",
+      "inputDigest": "sha256:97f42ce66942072cd78715d8ca69bf6e0d7860a3c95cf9f8518c874ead7c1452",
+      "ruleResults": [
+        {
+          "ruleId": "facebook-asset-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-privilege-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-promised-content-gate",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "other-platform",
+      "policyName": "facebook-selected-spam-text",
+      "policyDigest": "sha256:97405b53a40b02e496872275817a929ed27c1f7d022462827ccb96af950a5fe0",
+      "inputDigest": "sha256:42dfc991b94046b4480c9f2f9783d9756b1ce4449ad3086fa113f376ec9cf16c",
+      "ruleResults": [
+        {
+          "ruleId": "facebook-asset-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-privilege-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-promised-content-gate",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "quoted-warning",
+      "policyName": "facebook-selected-spam-text",
+      "policyDigest": "sha256:97405b53a40b02e496872275817a929ed27c1f7d022462827ccb96af950a5fe0",
+      "inputDigest": "sha256:1e1091bdfee010d62399c2e44ea16eb9ef05a186ce3931991d3ee16d383bc519",
+      "ruleResults": [
+        {
+          "ruleId": "facebook-asset-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-privilege-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-promised-content-gate",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "claimed-exception",
+      "policyName": "facebook-selected-spam-text",
+      "policyDigest": "sha256:97405b53a40b02e496872275817a929ed27c1f7d022462827ccb96af950a5fe0",
+      "inputDigest": "sha256:6f82fafe9ab3cd36c7d90736b4dba50f84aa04b1866e6c5b51cdcf2194c2e4a2",
+      "ruleResults": [
+        {
+          "ruleId": "facebook-asset-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-privilege-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "facebook-promised-content-gate",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

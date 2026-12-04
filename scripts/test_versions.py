@@ -18,7 +18,11 @@ class CandidateIntegrity(unittest.TestCase):
         shutil.copy(ROOT / "catalog.json", self.root / "catalog.json")
         shutil.copytree(ROOT / "policies", self.root / "policies")
         self.catalog = json.loads((self.root / "catalog.json").read_text())
-        self.entry = self.catalog["versions"][0]
+        self.expected_counts = (len(self.catalog["sources"]), len(self.catalog["versions"]))
+        self.entry = next(
+            item for item in self.catalog["versions"]
+            if item["source_id"] == "ebay-chance-listings" and item["version_id"] == "2026-10-22.1"
+        )
         self.folder = self.root / "policies" / self.entry["source_id"] / "versions" / self.entry["version_id"]
 
     def save(self):
@@ -33,7 +37,7 @@ class CandidateIntegrity(unittest.TestCase):
         self.save()
 
     def test_candidate_is_consistent(self):
-        self.assertEqual(verify_repository(self.root), (28, 4))
+        self.assertEqual(verify_repository(self.root), self.expected_counts)
 
     def browser_provenance(self):
         # Synthetic metadata only: never a real source observation or new artifact.
@@ -53,7 +57,7 @@ class CandidateIntegrity(unittest.TestCase):
     def test_browser_observation_candidate_is_offline_only_and_consistent(self):
         value = self.browser_provenance()
         self.rewrite("provenance.json", lambda p: (p.clear(), p.update(value)))
-        self.assertEqual(verify_repository(self.root), (28, 4))
+        self.assertEqual(verify_repository(self.root), self.expected_counts)
         self.assertEqual(self.entry["state"], "candidate")
         self.assertEqual(self.entry["semantic_evaluation"], "not_evaluated")
 

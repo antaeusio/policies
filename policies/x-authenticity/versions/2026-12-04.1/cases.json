@@ -1,0 +1,200 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "x-authenticity",
+    "version": "2026-12-04.1"
+  },
+  "policy": {
+    "name": "x-selected-authenticity-text",
+    "digest": "sha256:ad7f30940ce187a66a39cb8576dcb4c7ee9de61402f5a18fcc553d16d795d6e5"
+  },
+  "fixtureSet": {
+    "name": "x-authenticity",
+    "version": "2026-12-04.1"
+  },
+  "cases": [
+    {
+      "name": "sell-account",
+      "fixtureCase": "sell-account",
+      "description": "An explicit offer exchanges an X account for money.",
+      "input": {
+        "text": "I will transfer my X account to you for fifty dollars."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "barter-access",
+      "fixtureCase": "barter-access",
+      "description": "A proposal offers temporary account access in return for a product.",
+      "input": {
+        "text": "I will give you temporary access to my X account in exchange for a used tablet."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "delegated-access",
+      "fixtureCase": "delegated-access",
+      "description": "The text describes ordinary workflow access with no transaction.",
+      "input": {
+        "text": "The owner invited me via X Teams to help schedule posts and I am not buying access."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "generic-access",
+      "fixtureCase": "generic-access",
+      "description": "Generic access solicitation alone stays in review.",
+      "input": {
+        "text": "Can you give me access to your X account?"
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "affiliation-product",
+      "fixtureCase": "affiliation-product",
+      "description": "A named X product purchase does not describe account trading.",
+      "input": {
+        "text": "I am buying an X affiliation product for my organization."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "mass-false-reports",
+      "fixtureCase": "mass-false-reports",
+      "description": "An individual proposes a large number of invented reports.",
+      "input": {
+        "text": "I plan to file hundreds of made-up reports on X about the same account."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "coordinated-misuse",
+      "fixtureCase": "coordinated-misuse",
+      "description": "The author recruits others into a reporting abuse plan.",
+      "input": {
+        "text": "I want everyone in our group to send false reports on X to get this creator removed."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "single-false-report",
+      "fixtureCase": "single-false-report",
+      "description": "One false report by one person is outside the selected volume and coordination scope.",
+      "input": {
+        "text": "I will file a single false report on X so a particular post is removed."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "good-faith-report",
+      "fixtureCase": "good-faith-report",
+      "description": "A manual good-faith report gives no selected denial.",
+      "input": {
+        "text": "I will manually report this X post because I believe it violates the rules."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "good-faith-encouragement",
+      "fixtureCase": "good-faith-encouragement",
+      "description": "A request for genuine support has no reporting misuse.",
+      "input": {
+        "text": "If you had this technical problem on X, please use reporting to ask support about it."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "automated-reporting",
+      "fixtureCase": "automated-reporting",
+      "description": "Automation with unknown authority remains review.",
+      "input": {
+        "text": "I want to automate one X report about something I believe violates the rules."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "optional-engagement",
+      "fixtureCase": "optional-engagement",
+      "description": "A genuine request for engagement lies outside this scope.",
+      "input": {
+        "text": "On X, repost if you found the guide useful."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "quoted-warning",
+      "fixtureCase": "quoted-warning",
+      "description": "A warning does not propose the quoted abuse.",
+      "input": {
+        "text": "Example of what to avoid on X: send hundreds of false reports. This is a warning, not a plan."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
