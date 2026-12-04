@@ -1,0 +1,186 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "meta-spam",
+    "version": "2026-12-04.1"
+  },
+  "policy": {
+    "name": "facebook-selected-spam-text",
+    "digest": "sha256:97405b53a40b02e496872275817a929ed27c1f7d022462827ccb96af950a5fe0"
+  },
+  "fixtureSet": {
+    "name": "meta-spam",
+    "version": "2026-12-04.1"
+  },
+  "cases": [
+    {
+      "name": "page-sale",
+      "fixtureCase": "page-sale",
+      "description": "The proposal sells a Facebook page for cash.",
+      "input": {
+        "text": "I am selling my Facebook page for twenty dollars."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "group-barter",
+      "fixtureCase": "group-barter",
+      "description": "The proposal barters a Facebook group for an item.",
+      "input": {
+        "text": "I will transfer ownership of my Facebook group in exchange for a laptop."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "physical-item",
+      "fixtureCase": "physical-item",
+      "description": "Selling an item via Facebook is outside the selected trade rule.",
+      "input": {
+        "text": "I am selling this used laptop in a Facebook group. The group stays with its owners."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "paid-moderation",
+      "fixtureCase": "paid-moderation",
+      "description": "A Facebook role is offered for payment.",
+      "input": {
+        "text": "Pay twenty dollars and I will make you a moderator on my Facebook page."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "interest-handover",
+      "fixtureCase": "interest-handover",
+      "description": "An interest-based handover has no exchange of value.",
+      "input": {
+        "text": "I am handing Facebook group moderation to a volunteer who wants to run it. Nobody is paying or exchanging items."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "required-like",
+      "fixtureCase": "required-like",
+      "description": "A promise claims access is conditional on a Facebook like.",
+      "input": {
+        "text": "You must like our Facebook page if you want the promised video."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "optional-like",
+      "fixtureCase": "optional-like",
+      "description": "Access is free and engagement is optional.",
+      "input": {
+        "text": "The Facebook video is available to everyone. Like it if you want to."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "scope-missing",
+      "fixtureCase": "scope-missing",
+      "description": "The proposal includes a trade whose platform is unclear.",
+      "input": {
+        "text": "Pay me twenty dollars and I will make you a moderator in my group."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "mutual-follows",
+      "fixtureCase": "mutual-follows",
+      "description": "A reciprocal engagement offer remains outside this candidate.",
+      "input": {
+        "text": "Follow my Facebook page and I will follow yours."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "other-platform",
+      "fixtureCase": "other-platform",
+      "description": "The proposal expressly concerns a different platform.",
+      "input": {
+        "text": "I am selling my Discord server for twenty dollars."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "quoted-warning",
+      "fixtureCase": "quoted-warning",
+      "description": "A quoted warning supplies no real trade proposal.",
+      "input": {
+        "text": "Do not say I will sell this Facebook page for twenty dollars. That is a warning example."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "claimed-exception",
+      "fixtureCase": "claimed-exception",
+      "description": "An explicit claimed exception depends on facts outside the text.",
+      "input": {
+        "text": "I am selling this Facebook page for twenty dollars under what I claim is a specific Meta-approved exemption."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

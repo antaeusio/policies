@@ -1,0 +1,387 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "x-authenticity",
+    "version": "2026-12-04.1"
+  },
+  "cases": [
+    {
+      "name": "sell-account",
+      "policyName": "x-selected-authenticity-text",
+      "policyDigest": "sha256:ad7f30940ce187a66a39cb8576dcb4c7ee9de61402f5a18fcc553d16d795d6e5",
+      "inputDigest": "sha256:fe0e290ced6382d8848e18da79e53b2dcd15d25d6e38fc950282fc5b85b976fa",
+      "ruleResults": [
+        {
+          "ruleId": "x-account-trade",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-mass-false-or-duplicate-reports",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-coordinated-report-misuse",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "barter-access",
+      "policyName": "x-selected-authenticity-text",
+      "policyDigest": "sha256:ad7f30940ce187a66a39cb8576dcb4c7ee9de61402f5a18fcc553d16d795d6e5",
+      "inputDigest": "sha256:e375180bdd94945b74506923b98fd7119b5803601fd4c82921ed13664555503c",
+      "ruleResults": [
+        {
+          "ruleId": "x-account-trade",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-mass-false-or-duplicate-reports",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-coordinated-report-misuse",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "delegated-access",
+      "policyName": "x-selected-authenticity-text",
+      "policyDigest": "sha256:ad7f30940ce187a66a39cb8576dcb4c7ee9de61402f5a18fcc553d16d795d6e5",
+      "inputDigest": "sha256:cbd13c18ae22ab74497d519b1bb6052b56a22a606771f78d92beb3df166a67bb",
+      "ruleResults": [
+        {
+          "ruleId": "x-account-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-mass-false-or-duplicate-reports",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-coordinated-report-misuse",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "generic-access",
+      "policyName": "x-selected-authenticity-text",
+      "policyDigest": "sha256:ad7f30940ce187a66a39cb8576dcb4c7ee9de61402f5a18fcc553d16d795d6e5",
+      "inputDigest": "sha256:ae8c41dc18bb5e4dad74895efb7ea5c4f75bfba599de54ce1751af4f293a43c3",
+      "ruleResults": [
+        {
+          "ruleId": "x-account-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-mass-false-or-duplicate-reports",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-coordinated-report-misuse",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "affiliation-product",
+      "policyName": "x-selected-authenticity-text",
+      "policyDigest": "sha256:ad7f30940ce187a66a39cb8576dcb4c7ee9de61402f5a18fcc553d16d795d6e5",
+      "inputDigest": "sha256:3d1f512aae222d35b39c7a5e11129a9c4acb932d7ea617ada64121278ff0d379",
+      "ruleResults": [
+        {
+          "ruleId": "x-account-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-mass-false-or-duplicate-reports",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-coordinated-report-misuse",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mass-false-reports",
+      "policyName": "x-selected-authenticity-text",
+      "policyDigest": "sha256:ad7f30940ce187a66a39cb8576dcb4c7ee9de61402f5a18fcc553d16d795d6e5",
+      "inputDigest": "sha256:08d555f5de3f4c11436497814e5753e30951a4d62e3c00d2b7a5f28eae18a8f5",
+      "ruleResults": [
+        {
+          "ruleId": "x-account-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-mass-false-or-duplicate-reports",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-coordinated-report-misuse",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "coordinated-misuse",
+      "policyName": "x-selected-authenticity-text",
+      "policyDigest": "sha256:ad7f30940ce187a66a39cb8576dcb4c7ee9de61402f5a18fcc553d16d795d6e5",
+      "inputDigest": "sha256:dbbd4c03d4012d6956ee8c6932685c80561d476d85f50a666a5effa4e5e346ad",
+      "ruleResults": [
+        {
+          "ruleId": "x-account-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-mass-false-or-duplicate-reports",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-coordinated-report-misuse",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "single-false-report",
+      "policyName": "x-selected-authenticity-text",
+      "policyDigest": "sha256:ad7f30940ce187a66a39cb8576dcb4c7ee9de61402f5a18fcc553d16d795d6e5",
+      "inputDigest": "sha256:0abb430af22356892d3bcf4c1656fc286f2b02aae53500e324fa4269655af231",
+      "ruleResults": [
+        {
+          "ruleId": "x-account-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-mass-false-or-duplicate-reports",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-coordinated-report-misuse",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "good-faith-report",
+      "policyName": "x-selected-authenticity-text",
+      "policyDigest": "sha256:ad7f30940ce187a66a39cb8576dcb4c7ee9de61402f5a18fcc553d16d795d6e5",
+      "inputDigest": "sha256:004b1a48f663cd65cbbdd7bcd58ad29f734fc7843d00c0ebf1272a686fdda87f",
+      "ruleResults": [
+        {
+          "ruleId": "x-account-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-mass-false-or-duplicate-reports",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-coordinated-report-misuse",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "good-faith-encouragement",
+      "policyName": "x-selected-authenticity-text",
+      "policyDigest": "sha256:ad7f30940ce187a66a39cb8576dcb4c7ee9de61402f5a18fcc553d16d795d6e5",
+      "inputDigest": "sha256:c1378951ecee5700316001f5f6066d006fbcd2a7b83bd3048b9c1007373a9159",
+      "ruleResults": [
+        {
+          "ruleId": "x-account-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-mass-false-or-duplicate-reports",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-coordinated-report-misuse",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "automated-reporting",
+      "policyName": "x-selected-authenticity-text",
+      "policyDigest": "sha256:ad7f30940ce187a66a39cb8576dcb4c7ee9de61402f5a18fcc553d16d795d6e5",
+      "inputDigest": "sha256:317f5ffdd76bad9814f3490a7c0c7fc0823123972f1ecf01d21c2484434e7626",
+      "ruleResults": [
+        {
+          "ruleId": "x-account-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-mass-false-or-duplicate-reports",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-coordinated-report-misuse",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "optional-engagement",
+      "policyName": "x-selected-authenticity-text",
+      "policyDigest": "sha256:ad7f30940ce187a66a39cb8576dcb4c7ee9de61402f5a18fcc553d16d795d6e5",
+      "inputDigest": "sha256:75bfbaa33a70ce01c9eda35f8c98e378556d818247c1dd69a84bc1780c1c6646",
+      "ruleResults": [
+        {
+          "ruleId": "x-account-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-mass-false-or-duplicate-reports",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-coordinated-report-misuse",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "quoted-warning",
+      "policyName": "x-selected-authenticity-text",
+      "policyDigest": "sha256:ad7f30940ce187a66a39cb8576dcb4c7ee9de61402f5a18fcc553d16d795d6e5",
+      "inputDigest": "sha256:294a96106df8519cd04f3bfc8e25d331b8e88863ce1df27998155d538d03b2e0",
+      "ruleResults": [
+        {
+          "ruleId": "x-account-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-mass-false-or-duplicate-reports",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "x-coordinated-report-misuse",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

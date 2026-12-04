@@ -1,0 +1,76 @@
+{
+  "schema_version": "1",
+  "source_id": "patreon-community-guidelines",
+  "version_id": "2026-12-04.1",
+  "policy_digest": "sha256:def877ef1fdc05569466f914561f569274976a14c164536f434524ea75c84189",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "P1",
+      "status": "converted",
+      "rule_ids": [
+        "demeaning-username"
+      ],
+      "reason": "Harassment > Usernames. Selected restriction on ridicule, degradation or shaming of another person in the username wording."
+    },
+    {
+      "id": "P2",
+      "status": "converted",
+      "rule_ids": [
+        "directed-profanity"
+      ],
+      "reason": "Harassment > Usernames. Selected restriction on directed profanity targeting another person or group. Untargeted and self-directed profanity are deferred."
+    },
+    {
+      "id": "P3",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Other harassment and Community Guidelines clauses, including the surrounding post content and other requirements on usernames, are deferred."
+    }
+  ],
+  "case_clauses": {
+    "ridicule-in-name": [
+      "P1"
+    ],
+    "directed-profanity": [
+      "P2"
+    ],
+    "both-selected-rules": [
+      "P1",
+      "P2"
+    ],
+    "untargeted-profanity": [
+      "P2"
+    ],
+    "neutral-username": [
+      "P1",
+      "P2"
+    ],
+    "warning-about-name": [
+      "P1"
+    ],
+    "caption-is-separate": [
+      "P2",
+      "P3"
+    ],
+    "context-needed": [
+      "P1",
+      "P2"
+    ],
+    "self-deprecating-name": [
+      "P1"
+    ],
+    "self-directed-profanity": [
+      "P2"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "English username text and described target only. No account or target verification.",
+    "Outcomes concern two username conditions. Missing context and all other Community Guidelines requirements remain review.",
+    "The fixture suite supplies synthetic rule evidence. Semantic model evaluation and hosted eligibility are unqualified.",
+    "Self-reference and shaming inferred solely from external context go to review."
+  ]
+}

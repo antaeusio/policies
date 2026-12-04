@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "source_id": "x-authenticity",
+  "version_id": "2026-12-04.1",
+  "policy_digest": "sha256:ad7f30940ce187a66a39cb8576dcb4c7ee9de61402f5a18fcc553d16d795d6e5",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "X1",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Unauthorized automation: Needs Developer Policy and application/account evidence."
+    },
+    {
+      "id": "X2",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Fake personas: Needs manufactured-identity/deception facts."
+    },
+    {
+      "id": "X3",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Impersonation and PCF exception: All label/avatar/name/bio conditions matter; text claiming parody is insufficient."
+    },
+    {
+      "id": "X4",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Account compromise: Needs actual account authorization and security evidence; no credentials are requested. Generic access requests and delegated-work authorization remain context questions, not inferred trades."
+    },
+    {
+      "id": "X5",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Multiple accounts and authentic coordination: Preserve distinct-purpose, language-localization and authentic-expression exceptions; account behavior/limits are not verified."
+    },
+    {
+      "id": "X6",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Ban evasion: Needs enforcement/account-history facts."
+    },
+    {
+      "id": "X7",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Content spam: Bulk/repetitive/irrelevant posts, edits and hashtag misuse need original conversation/history context."
+    },
+    {
+      "id": "X8",
+      "status": "converted",
+      "rule_ids": [
+        "x-account-trade"
+      ],
+      "reason": "Account/username access trading: Assess explicit buying/selling/trading offers; do not conflate authorized Teams/OAuth delegation with trading. Only described account/username/access transactions for exchanged value are selected; other access/authority questions remain deferred under X4, and product/affiliation transactions under X18."
+    },
+    {
+      "id": "X9",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Engagement trading and artificial metric inflation are deferred in this narrower candidate."
+    },
+    {
+      "id": "X10",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Third-party services and other engagement behavior are outside this candidate."
+    },
+    {
+      "id": "X11",
+      "status": "converted",
+      "rule_ids": [
+        "x-mass-false-or-duplicate-reports",
+        "x-coordinated-report-misuse"
+      ],
+      "reason": "Engagement Spam reporting rules. Cover proposals for large numbers of duplicate or false reports and recruitment or coordination of deceptive reporting misuse. A lone false report stays in review."
+    },
+    {
+      "id": "X12",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Good-faith reporting or support and qualified authorized automation confer no positive outcome under this limited screen. The proposed conduct stays in review."
+    },
+    {
+      "id": "X13",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Scam tactics: Trust, fraud and actual deceptive intent/facts require separate scope; no ordinary refund dispute is labeled a scam."
+    },
+    {
+      "id": "X14",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Financial dispute non-intervention: No finding about legal rights, refunds or product quality follows from the selected text screen."
+    },
+    {
+      "id": "X15",
+      "status": "not_convertible",
+      "rule_ids": [],
+      "reason": "Synthetic/manipulated or out-of-context media: Needs media, context and deception/harm evidence; preserve non-deceptive sharing exception."
+    },
+    {
+      "id": "X16",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Malicious URLs: No linked-page retrieval or malware/phishing classification from a bare URL."
+    },
+    {
+      "id": "X17",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Enforcement, reporting and appeals process: No account restriction, prior violation or appeal outcome is assigned."
+    },
+    {
+      "id": "X18",
+      "status": "needs_context",
+      "rule_ids": [],
+      "reason": "Other X product and affiliation transactions: The account-transaction source bullet also mentions X products and pay-for-affiliation schemes. These are not converted into a blanket product-purchase ban; actual product, affiliation, transaction and authorization context needs separate scope."
+    }
+  ],
+  "case_clauses": {
+    "sell-account": [
+      "X8"
+    ],
+    "barter-access": [
+      "X8"
+    ],
+    "delegated-access": [
+      "X4",
+      "X8"
+    ],
+    "generic-access": [
+      "X4",
+      "X8"
+    ],
+    "affiliation-product": [
+      "X18"
+    ],
+    "mass-false-reports": [
+      "X11"
+    ],
+    "coordinated-misuse": [
+      "X11"
+    ],
+    "single-false-report": [
+      "X11"
+    ],
+    "good-faith-report": [
+      "X12"
+    ],
+    "good-faith-encouragement": [
+      "X12"
+    ],
+    "automated-reporting": [
+      "X1",
+      "X12"
+    ],
+    "optional-engagement": [
+      "X9"
+    ],
+    "quoted-warning": [
+      "X11"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://developer.x.com/en/developer-terms/agreement-and-policy",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://help.x.com/en/rules-and-policies/profile-labels",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://help.x.com/en/safety-and-security/account-security-tips",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://help.x.com/en/safety-and-security/phishing-spam-and-malware-links.html",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://help.x.com/en/forms/account-access/appeals.html",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://help.x.com/en/rules-and-policies/x-rules",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "English proposal text with X explicitly identified. Unclear context, authorization, and other applicable X rules stay in review.",
+    "A single false report, ordinary account delegation and generic requests for access are outside the selected prohibitions.",
+    "Actual account history, report truth, and enforcement outcomes are unverified. No positive compliance outcome is issued.",
+    "The selected first-party clauses were checked on December 4, 2026. The historical browser observation is retained as provenance and the full DOM digest was not reproduced.",
+    "No semantic model qualification or hosted eligibility is asserted."
+  ]
+}

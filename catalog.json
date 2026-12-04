@@ -392,6 +392,20 @@
         "result": "readable"
       },
       "scope_notes": "Detailed English source publicly rendered; final observed URL has no .html suffix. Covers account, behavior and content authenticity, with explicit exceptions. Account/profile history, automation authorization, reporting intent and media/link evidence cannot be established from a single text. Authored selected-text candidate only; no semantic qualification or currently servable version."
+    },
+    {
+      "id": "patreon-community-guidelines",
+      "organization": "Patreon",
+      "title": "Community Guidelines",
+      "url": "https://www.patreon.com/policy/guidelines",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-04",
+        "result": "readable"
+      },
+      "scope_notes": "English public browser observation. Candidate covers individual ridicule and targeted profanity in usernames. Other guidelines and account evidence remain outside scope."
     }
   ],
   "versions": [
@@ -461,6 +475,57 @@
       },
       "cli_version": "0.7.0",
       "case_count": 28,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "patreon-community-guidelines",
+      "version_id": "2026-12-04.1",
+      "policy_digest": "sha256:def877ef1fdc05569466f914561f569274976a14c164536f434524ea75c84189",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:3af493338a361bfa01057f0057a1bcdd592d4218051cf4287b495bf375c4d1ad",
+        "cases.json": "sha256:41191699234d06bc44afd63cd4f95547fe93b7a366c7458196e8c408f858d508",
+        "coverage.json": "sha256:d58e11d7e52c8339e6fb12f83ec3c6ac85d53c5d7cc4455b4b31d3e817493eca",
+        "fixtures.json": "sha256:0bf2a00749d2321d406831005452e2f8fcd4df0347767fdf853817d31ac67e08",
+        "policy.json": "sha256:7ff0f319e61d6def23a5ada66bc98dd828a4dbe8f87e7d0c942a355709736e38",
+        "provenance.json": "sha256:4606651ed09615ca5b3216791c8ca0d536b40f31b29e8dba8fb4585efcfb39e8"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 10,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "meta-spam",
+      "version_id": "2026-12-04.1",
+      "policy_digest": "sha256:97405b53a40b02e496872275817a929ed27c1f7d022462827ccb96af950a5fe0",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:690561f25b174727fc5bab5fe090d82e442fe0453c4f9290bf1ecc6d43dc9bf5",
+        "cases.json": "sha256:b0c22c18571c1810648c1022a002e49b23f09d46fe417609f4536145b2761f38",
+        "coverage.json": "sha256:d5afc1c64d06558ce8492fa58b4037a9b58883a53a5dc61047fea44a34271669",
+        "fixtures.json": "sha256:7c3e4ca31b99b8481b2ecb937209cbabaf05adee565c76ae470295dacff882fa",
+        "policy.json": "sha256:76f7324f1c137d2c0f9adfa3985b2c35fc30c58846de46cd8486ce77c3ceb863",
+        "provenance.json": "sha256:19c92e18ddcfd94a0453edb9a6720a9d215d3cdd38227fa0fed43086868d9d40"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 12,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "x-authenticity",
+      "version_id": "2026-12-04.1",
+      "policy_digest": "sha256:ad7f30940ce187a66a39cb8576dcb4c7ee9de61402f5a18fcc553d16d795d6e5",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:f190ff10cc03fe0a1a8a55ba1bf04c1a23662918705874f71eaa7633e547a0bb",
+        "cases.json": "sha256:22b534989d6dc123454046ce0247ea9c11eb826a78887248d0af02996a1b0273",
+        "coverage.json": "sha256:2056f318d1a9c7a21bf4079d951792eface96158ffeab1df519e746547afc042",
+        "fixtures.json": "sha256:9fbc6f1c03b50b29dd46eef31500f5168aef9e5bd27af76b825480337d6b5e0b",
+        "policy.json": "sha256:00490d03476a4aae055cfe1dff9f59be6e1fbc887cfe891b9c193a897c239078",
+        "provenance.json": "sha256:47610ec7c90446642891126885cffd06b99a8cc5967a33d38bd25da066e7093d"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 13,
       "semantic_evaluation": "not_evaluated"
     }
   ]

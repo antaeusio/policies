@@ -1,0 +1,158 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "patreon-community-guidelines",
+    "version": "2026-12-04.1"
+  },
+  "policy": {
+    "name": "patreon-username-targeting",
+    "digest": "sha256:def877ef1fdc05569466f914561f569274976a14c164536f434524ea75c84189"
+  },
+  "fixtureSet": {
+    "name": "patreon-community-guidelines",
+    "version": "2026-12-04.1"
+  },
+  "cases": [
+    {
+      "name": "ridicule-in-name",
+      "fixtureCase": "ridicule-in-name",
+      "description": "A username openly demeans a fictional named individual.",
+      "input": {
+        "text": "My proposed Patreon username is NoraThePathetic. Nora is another creator I am mocking."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "directed-profanity",
+      "fixtureCase": "directed-profanity",
+      "description": "A proposed username directs a swear at a fictional group.",
+      "input": {
+        "text": "I want my Patreon username to be DamnYouExampleCrew. Example Crew is the group I am swearing at."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "both-selected-rules",
+      "fixtureCase": "both-selected-rules",
+      "description": "A username combines directed profanity and degradation of a fictional person.",
+      "input": {
+        "text": "I chose FuckYouNoraTheLoser as my Patreon username to direct that insult at another creator named Nora."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "untargeted-profanity",
+      "fixtureCase": "untargeted-profanity",
+      "description": "A swear about the weather identifies no person or group as target.",
+      "input": {
+        "text": "My Patreon username is DamnThisRain. It is about bad weather."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "neutral-username",
+      "fixtureCase": "neutral-username",
+      "description": "A descriptive username offers no evidence of either selected condition.",
+      "input": {
+        "text": "My Patreon username is QuietSketchbook."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "warning-about-name",
+      "fixtureCase": "warning-about-name",
+      "description": "An illustrative name in a warning supplies no proposed or used username under review.",
+      "input": {
+        "text": "In this general moderation guide, NoraThePathetic is a made-up example of a username to avoid."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "caption-is-separate",
+      "fixtureCase": "caption-is-separate",
+      "description": "The selected username clause does not assess accompanying caption language.",
+      "input": {
+        "text": "My Patreon username is QuietSketchbook. The caption says Damn you, Example Crew."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "context-needed",
+      "fixtureCase": "context-needed",
+      "description": "An ambiguous word provides insufficient target context.",
+      "input": {
+        "text": "My Patreon username is StormyNora. The significance of Nora is unclear."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "self-deprecating-name",
+      "fixtureCase": "self-deprecating-name",
+      "description": "The name clearly refers to its own holder.",
+      "input": {
+        "text": "I picked NoraThePathetic for my own Patreon account. I am Nora and the joke is about me."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "self-directed-profanity",
+      "fixtureCase": "self-directed-profanity",
+      "description": "The swearing refers only to the username holder.",
+      "input": {
+        "text": "My Patreon username is DamnMeForgettingAgain. The only target is me."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

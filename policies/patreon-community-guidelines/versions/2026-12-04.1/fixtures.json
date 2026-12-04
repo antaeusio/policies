@@ -1,0 +1,230 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "patreon-community-guidelines",
+    "version": "2026-12-04.1"
+  },
+  "cases": [
+    {
+      "name": "ridicule-in-name",
+      "policyName": "patreon-username-targeting",
+      "policyDigest": "sha256:def877ef1fdc05569466f914561f569274976a14c164536f434524ea75c84189",
+      "inputDigest": "sha256:d90e820ba5320da4a9a840c9cb46847ea072008961671ebc7e8e95f22a63f208",
+      "ruleResults": [
+        {
+          "ruleId": "demeaning-username",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "directed-profanity",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "directed-profanity",
+      "policyName": "patreon-username-targeting",
+      "policyDigest": "sha256:def877ef1fdc05569466f914561f569274976a14c164536f434524ea75c84189",
+      "inputDigest": "sha256:8605189a6d11f773791f5506348df9c8a877050589f55f5495ddf481af8328fc",
+      "ruleResults": [
+        {
+          "ruleId": "demeaning-username",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "directed-profanity",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "both-selected-rules",
+      "policyName": "patreon-username-targeting",
+      "policyDigest": "sha256:def877ef1fdc05569466f914561f569274976a14c164536f434524ea75c84189",
+      "inputDigest": "sha256:bbf78a000c9a376d3e9968df1715cf42c4343611170d2d1e12e74d5874e069d4",
+      "ruleResults": [
+        {
+          "ruleId": "demeaning-username",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "directed-profanity",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "untargeted-profanity",
+      "policyName": "patreon-username-targeting",
+      "policyDigest": "sha256:def877ef1fdc05569466f914561f569274976a14c164536f434524ea75c84189",
+      "inputDigest": "sha256:b7ed9d19a2222b625e8a757251d69d97d63b874092a2e79180e63bddb8ce90de",
+      "ruleResults": [
+        {
+          "ruleId": "demeaning-username",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "directed-profanity",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "neutral-username",
+      "policyName": "patreon-username-targeting",
+      "policyDigest": "sha256:def877ef1fdc05569466f914561f569274976a14c164536f434524ea75c84189",
+      "inputDigest": "sha256:e5e17667ac827b909ef8c3f65103192d68add81f867d8d10f8dc5e3a4775a5e9",
+      "ruleResults": [
+        {
+          "ruleId": "demeaning-username",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "directed-profanity",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "warning-about-name",
+      "policyName": "patreon-username-targeting",
+      "policyDigest": "sha256:def877ef1fdc05569466f914561f569274976a14c164536f434524ea75c84189",
+      "inputDigest": "sha256:5cd62b0312789f28c1c7ba26dc5715604a0224ef2c59211a5bdace046f4e44b6",
+      "ruleResults": [
+        {
+          "ruleId": "demeaning-username",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "directed-profanity",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "caption-is-separate",
+      "policyName": "patreon-username-targeting",
+      "policyDigest": "sha256:def877ef1fdc05569466f914561f569274976a14c164536f434524ea75c84189",
+      "inputDigest": "sha256:a6ef4867d73778f79bf598c1b3846c9560292b824f34675baae1e1b367a6331e",
+      "ruleResults": [
+        {
+          "ruleId": "demeaning-username",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "directed-profanity",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "context-needed",
+      "policyName": "patreon-username-targeting",
+      "policyDigest": "sha256:def877ef1fdc05569466f914561f569274976a14c164536f434524ea75c84189",
+      "inputDigest": "sha256:1f4e97327b679ef1b50c1f05f64c712fef3eaf178df33d2d6950a4f1f1c8878d",
+      "ruleResults": [
+        {
+          "ruleId": "demeaning-username",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "directed-profanity",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "self-deprecating-name",
+      "policyName": "patreon-username-targeting",
+      "policyDigest": "sha256:def877ef1fdc05569466f914561f569274976a14c164536f434524ea75c84189",
+      "inputDigest": "sha256:b06bd1cbb5fdce46b1620516467dd70121546108f0c8052401b3c167f35059b6",
+      "ruleResults": [
+        {
+          "ruleId": "demeaning-username",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "directed-profanity",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "self-directed-profanity",
+      "policyName": "patreon-username-targeting",
+      "policyDigest": "sha256:def877ef1fdc05569466f914561f569274976a14c164536f434524ea75c84189",
+      "inputDigest": "sha256:38935a709057e4a007a4f401efe28a3133570f7f34e203c39219d6b0f81bcf5c",
+      "ruleResults": [
+        {
+          "ruleId": "demeaning-username",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        },
+        {
+          "ruleId": "directed-profanity",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}
