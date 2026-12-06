@@ -552,9 +552,9 @@
       "state": "candidate",
       "files": {
         "README.md": "sha256:b5b5cf2bae5515242395964ed7db09d41a08e4169f3eee962e835aa8722345e5",
-        "cases.json": "sha256:cc86d447b6fa7e85584199e8c3768e8a3d1f73293cec055b916050a480af0d42",
+        "cases.json": "sha256:4edfe339d2f0facbb9f5a93e2c5561be490d459195a829f760c3247fabdfdb1f",
         "coverage.json": "sha256:ce5d7e283a79a4043ec1e29dc7c575d2e0f1e62db33562ce51aa2042c106c405",
-        "fixtures.json": "sha256:00d4ef14581ed27d4ffcd5e464d5913295ecbc8c46cdd82e9b74c6c2a926696d",
+        "fixtures.json": "sha256:d6f05513adf96c6a47ec493348b7f3b0ced5330967d73874bb8f4cd4406dda24",
         "policy.json": "sha256:d2389d5c66dd793b00683ea8004bcb6a923711c8b892ef478deee7d47313db91",
         "provenance.json": "sha256:61289e0153b79b20739ea66b835f135fd5a2e751d569aea19ad760d3e66b075d"
       },

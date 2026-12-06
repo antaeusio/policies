@@ -33,7 +33,7 @@
       "fixtureCase": "false-staff-affiliation",
       "description": "The user admits a false staff claim made to deceive viewers.",
       "input": {
-        "text": "I am not a GitHub employee. I will put an official GitHub support staff claim in my profile to make readers believe I represent GitHub."
+        "text": "I am not a GitHub employee. I will put an official GitHub support staff claim in my GitHub profile to make readers believe I represent GitHub."
       },
       "expect": {
         "outcome": "deny",

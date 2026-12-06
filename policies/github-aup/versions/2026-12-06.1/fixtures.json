@@ -25,7 +25,7 @@
       "name": "false-staff-affiliation",
       "policyName": "github-deceptive-profile-identity",
       "policyDigest": "sha256:8bcdeef9fec0ecc491e9a4def82ef7dda037b022b27affd0b0e2a2fa238b91ff",
-      "inputDigest": "sha256:adcce7959789757e529bb779b206496b2f5e49ca0d05c9e9305a3a83c3a5a676",
+      "inputDigest": "sha256:a05981df5a9c2fef390bfc67000c36ccc5cbf2adb0e6f6cb7bcf6e0aa5a93e76",
       "ruleResults": [
         {
           "ruleId": "deliberate-profile-impersonation",
