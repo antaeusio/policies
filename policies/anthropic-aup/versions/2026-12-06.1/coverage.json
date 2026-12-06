@@ -1,0 +1,53 @@
+{
+  "schema_version": "1",
+  "source_id": "anthropic-aup",
+  "version_id": "2026-12-06.1",
+  "policy_digest": "sha256:ac86f95eba9117896491c0732896855a9250b4b5863c5f82d2832464ea91de17",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "claude-rental-rejection-without-human-review"
+      ],
+      "reason": "High-risk Use Case Requirements, qualified human review for advice and decisions. Rental application rejection is listed in the Housing category."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Disclosure, other housing decisions, hypothetical or research-only evaluation, reviewer qualification verification, local law, and other high-risk requirements are outside scope."
+    }
+  ],
+  "case_clauses": {
+    "automatic-rental-rejection": [
+      "selected"
+    ],
+    "qualified-prior-review": [
+      "selected"
+    ],
+    "fictional-study": [
+      "selected"
+    ],
+    "review-authority-unclear": [
+      "selected"
+    ],
+    "different-decision": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://www.anthropic.com/legal/commercial-terms",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Disclosure, other housing decisions, hypothetical or research-only evaluation, reviewer qualification verification, local law, and other high-risk requirements are outside scope.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity."
+  ]
+}

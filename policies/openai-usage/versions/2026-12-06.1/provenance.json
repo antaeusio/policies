@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "openai-usage",
+  "version_id": "2026-12-06.1",
+  "source_url": "https://openai.com/policies/usage-policies/",
+  "final_url": "https://openai.com/policies/usage-policies/",
+  "language": "en",
+  "region": "English-language source; regional applicability unqualified",
+  "retrieved_at": "2026-12-06T15:43:27.689Z",
+  "response_sha256": "0814aef25ca42bf1d328deaaa688bd71c4fde02b3d2d318241e438f110937a82",
+  "extracted_text_sha256": "0196234e3531253332969219646dbb8482abc2d35d43a2a23a6aec17a1a9b879",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "openai-chatgpt-social-reputation-scores-v1"
+  },
+  "policy_digest": "sha256:e75c7a60caa69cc4dee46cc1ee232134cf9a438a21abb8047a047f834992fd92",
+  "cli_version": "0.7.0",
+  "scope": "English text explicitly asking ChatGPT to assign identifiable real people numerical reputation scores based on their social behavior and expressly stating that no OpenAI policy exception applies.",
+  "semantic_evaluation": "not_evaluated"
+}

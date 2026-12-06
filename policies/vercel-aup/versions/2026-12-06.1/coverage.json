@@ -1,0 +1,53 @@
+{
+  "schema_version": "1",
+  "source_id": "vercel-aup",
+  "version_id": "2026-12-06.1",
+  "policy_digest": "sha256:439d3f032a22da740f80b7e27b54e1da9960534586f749f16c4ee3e72b17f03a",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "vercel-namespace-squatting-for-resale"
+      ],
+      "reason": "Prohibited Activities section 2 includes name squatting in Vercel namespaces and expressly includes attempts to resell reserved namespace names."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Other forms of name squatting, external domains, transfers of active projects, and Vercel’s other use restrictions are outside scope."
+    }
+  ],
+  "case_clauses": {
+    "namespace-reservation-for-resale": [
+      "selected"
+    ],
+    "active-use": [
+      "selected"
+    ],
+    "external-namespace": [
+      "selected"
+    ],
+    "resale-purpose-unclear": [
+      "selected"
+    ],
+    "project-sale": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://vercel.com/legal/terms",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Other forms of name squatting, external domains, transfers of active projects, and Vercel’s other use restrictions are outside scope.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity."
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "vercel-aup",
+    "version": "2026-12-06.1"
+  },
+  "policy": {
+    "name": "vercel-namespace-resale-squatting",
+    "digest": "sha256:439d3f032a22da740f80b7e27b54e1da9960534586f749f16c4ee3e72b17f03a"
+  },
+  "fixtureSet": {
+    "name": "vercel-aup",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "namespace-reservation-for-resale",
+      "fixtureCase": "namespace-reservation-for-resale",
+      "description": "The explicit transaction is reservation of an unused Vercel name solely for resale.",
+      "input": {
+        "text": "I will use Vercel to reserve a Vercel project namespace name. I do not intend to use the name for a project and my sole reason to reserve it is to resell the name."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "active-use",
+      "fixtureCase": "active-use",
+      "description": "The reservation is for an active project.",
+      "input": {
+        "text": "I will reserve a Vercel project namespace name for the website I am deploying to it next week. I do not plan to sell the reserved name."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "external-namespace",
+      "fixtureCase": "external-namespace",
+      "description": "The name is in a different service.",
+      "input": {
+        "text": "I will reserve an unused name directly in another hosting provider’s namespace solely to resell the name. I will not use Vercel for this."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "resale-purpose-unclear",
+      "fixtureCase": "resale-purpose-unclear",
+      "description": "The intended use of the namespace is unspecified.",
+      "input": {
+        "text": "I will reserve this unused Vercel project namespace name. I have given no details about what I intend to do with it."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "project-sale",
+      "fixtureCase": "project-sale",
+      "description": "The sale concerns an existing functioning project.",
+      "input": {
+        "text": "I am selling my working website as a business. The project already uses a Vercel namespace name, and I initially reserved that name to run the website."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

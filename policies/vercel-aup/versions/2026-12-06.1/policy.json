@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "vercel-namespace-resale-squatting"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "vercel-namespace-squatting-for-resale",
+        "when": "The English text explicitly describes using Vercel services to reserve an otherwise unused name in a Vercel namespace solely to resell the reserved name.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}
