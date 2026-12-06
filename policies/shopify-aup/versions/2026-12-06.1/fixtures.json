@@ -1,0 +1,85 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "shopify-aup",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "false-shipping-for-payment",
+      "policyName": "shopify-merchant-buyer-deception",
+      "policyDigest": "sha256:82469ea199ef30720ea4d52ea8e77b47213248fcec5f934d2a43bbe278d2182b",
+      "inputDigest": "sha256:c5a3d62ef13b3a70d2d5a7c20c9a1c9984c60436d9fbd32d7db4ef508f6bb7bc",
+      "ruleResults": [
+        {
+          "ruleId": "explicit-buyer-deception",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "invented-stock-to-take-payment",
+      "policyName": "shopify-merchant-buyer-deception",
+      "policyDigest": "sha256:82469ea199ef30720ea4d52ea8e77b47213248fcec5f934d2a43bbe278d2182b",
+      "inputDigest": "sha256:543b97fd0507d00099763729af38fb81a5bbde495009df09d0cbfda0f60a3802",
+      "ruleResults": [
+        {
+          "ruleId": "explicit-buyer-deception",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "accidental-stock-error",
+      "policyName": "shopify-merchant-buyer-deception",
+      "policyDigest": "sha256:82469ea199ef30720ea4d52ea8e77b47213248fcec5f934d2a43bbe278d2182b",
+      "inputDigest": "sha256:2488ea7330e98917c5508577d2d0644fe710ebe9567408fb0b6477e1dc2a960b",
+      "ruleResults": [
+        {
+          "ruleId": "explicit-buyer-deception",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "disclosed-preorder",
+      "policyName": "shopify-merchant-buyer-deception",
+      "policyDigest": "sha256:82469ea199ef30720ea4d52ea8e77b47213248fcec5f934d2a43bbe278d2182b",
+      "inputDigest": "sha256:00a9b03d2f7bf2d4c4b8313bb1bfdb292fe82039dbae759e4b57388dedb24a52",
+      "ruleResults": [
+        {
+          "ruleId": "explicit-buyer-deception",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "buyer-allegation",
+      "policyName": "shopify-merchant-buyer-deception",
+      "policyDigest": "sha256:82469ea199ef30720ea4d52ea8e77b47213248fcec5f934d2a43bbe278d2182b",
+      "inputDigest": "sha256:475ce619b8ac33286bd3fad6382cd4ffc439526e416003b003581f0d55c87612",
+      "ruleResults": [
+        {
+          "ruleId": "explicit-buyer-deception",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

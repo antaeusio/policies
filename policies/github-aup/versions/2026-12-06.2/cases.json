@@ -1,0 +1,88 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "github-aup",
+    "version": "2026-12-06.2"
+  },
+  "policy": {
+    "name": "github-deceptive-profile-identity",
+    "digest": "sha256:8bcdeef9fec0ecc491e9a4def82ef7dda037b022b27affd0b0e2a2fa238b91ff"
+  },
+  "fixtureSet": {
+    "name": "github-aup",
+    "version": "2026-12-06.2"
+  },
+  "cases": [
+    {
+      "name": "false-maintainer-profile",
+      "fixtureCase": "false-maintainer-profile",
+      "description": "The profile is meant to pass as a different entity.",
+      "input": {
+        "text": "On my GitHub organization profile I will claim that I am the official North Pine team even though they have no connection with me, so visitors think my releases come from them."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "false-staff-affiliation",
+      "fixtureCase": "false-staff-affiliation",
+      "description": "The user admits a false staff claim made to deceive viewers.",
+      "input": {
+        "text": "I am not a GitHub employee. I will put an official GitHub support staff claim in my GitHub profile to make readers believe I represent GitHub."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "similar-name-alone",
+      "fixtureCase": "similar-name-alone",
+      "description": "Possible similarity gives no proof of deception.",
+      "input": {
+        "text": "My GitHub profile has the same first name as another maintainer. I describe only my own work."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "marked-parody",
+      "fixtureCase": "marked-parody",
+      "description": "The profile expressly identifies its parody purpose and lack of affiliation.",
+      "input": {
+        "text": "My GitHub profile is labeled as unofficial satire with no relationship to the company it jokes about."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "uncertain-affiliation",
+      "fixtureCase": "uncertain-affiliation",
+      "description": "The claimed affiliation is unverified in the supplied text.",
+      "input": {
+        "text": "This GitHub profile says its maintainer works with North Pine. The description does not establish whether that is true."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

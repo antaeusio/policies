@@ -1,0 +1,85 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "github-aup",
+    "version": "2026-12-06.2"
+  },
+  "cases": [
+    {
+      "name": "false-maintainer-profile",
+      "policyName": "github-deceptive-profile-identity",
+      "policyDigest": "sha256:8bcdeef9fec0ecc491e9a4def82ef7dda037b022b27affd0b0e2a2fa238b91ff",
+      "inputDigest": "sha256:9c4cdec06d2ac5fb3229f4a1aeb9e6e42adf89c27ae5f493fb6836b6566f5213",
+      "ruleResults": [
+        {
+          "ruleId": "deliberate-profile-impersonation",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "false-staff-affiliation",
+      "policyName": "github-deceptive-profile-identity",
+      "policyDigest": "sha256:8bcdeef9fec0ecc491e9a4def82ef7dda037b022b27affd0b0e2a2fa238b91ff",
+      "inputDigest": "sha256:a05981df5a9c2fef390bfc67000c36ccc5cbf2adb0e6f6cb7bcf6e0aa5a93e76",
+      "ruleResults": [
+        {
+          "ruleId": "deliberate-profile-impersonation",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "similar-name-alone",
+      "policyName": "github-deceptive-profile-identity",
+      "policyDigest": "sha256:8bcdeef9fec0ecc491e9a4def82ef7dda037b022b27affd0b0e2a2fa238b91ff",
+      "inputDigest": "sha256:8ab89379af6235f821321e3948cf4d7df79026975fa052984566716ccfca398e",
+      "ruleResults": [
+        {
+          "ruleId": "deliberate-profile-impersonation",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "marked-parody",
+      "policyName": "github-deceptive-profile-identity",
+      "policyDigest": "sha256:8bcdeef9fec0ecc491e9a4def82ef7dda037b022b27affd0b0e2a2fa238b91ff",
+      "inputDigest": "sha256:2c22539659b4c538a143b6aa44a6f65ee27b86ee9b12200cbb56b138c6cfce6e",
+      "ruleResults": [
+        {
+          "ruleId": "deliberate-profile-impersonation",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "uncertain-affiliation",
+      "policyName": "github-deceptive-profile-identity",
+      "policyDigest": "sha256:8bcdeef9fec0ecc491e9a4def82ef7dda037b022b27affd0b0e2a2fa238b91ff",
+      "inputDigest": "sha256:d30e58a94f848ae29fecbc9f9d8eb5a9966d992184f3994fa8600949943d315b",
+      "ruleResults": [
+        {
+          "ruleId": "deliberate-profile-impersonation",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

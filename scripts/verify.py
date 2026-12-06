@@ -326,6 +326,20 @@ def verify_repository(root=ROOT, cli=None, base_ref=None):
     actual = {p.relative_to(root).as_posix() for p in (root / "policies").glob("*/versions/*")}
     if actual != {p.relative_to(root).as_posix() for p in folders}:
         raise ValueError("unindexed version")
+    intake_path = root / "registry-intake.json"
+    if intake_path.exists() or intake_path.is_symlink():
+        intake = load_json(intake_path)
+        exact(intake, "schema_version candidates")
+        if intake["schema_version"] != "1" or not isinstance(intake["candidates"], list) or len(intake["candidates"]) > 1024:
+            raise ValueError("registry intake format")
+        intake_sources = set()
+        for candidate in intake["candidates"]:
+            exact(candidate, "source_id version_id")
+            source_id, version_id = candidate["source_id"], candidate["version_id"]
+            if (not isinstance(source_id, str) or not isinstance(version_id, str)
+                    or (source_id, version_id) not in seen or source_id in intake_sources):
+                raise ValueError("registry intake candidate must identify one indexed initial edition per source")
+            intake_sources.add(source_id)
     if base_ref:
         old = json.loads(subprocess.check_output(["git", "show", base_ref + ":catalog.json"], cwd=root),
                          object_pairs_hook=unique_object)

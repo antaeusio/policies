@@ -527,6 +527,57 @@
       "cli_version": "0.7.0",
       "case_count": 13,
       "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "shopify-aup",
+      "version_id": "2026-12-06.1",
+      "policy_digest": "sha256:82469ea199ef30720ea4d52ea8e77b47213248fcec5f934d2a43bbe278d2182b",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:13b078198cab962b83947d1173bdfefaf1187241b9012a0600edb7d186abab3b",
+        "cases.json": "sha256:ffe9c1067d54069fca6cf5371f7bb1a7f98f78088aaf5633ccd7dd0e5bc21870",
+        "coverage.json": "sha256:0fb77d484bc4f40c41d97d454f05cd04d67088288cb2c2651d38acc48e75946e",
+        "fixtures.json": "sha256:6fb258aaa04bb2bd899996eff80ed0ae267aacb4a2f6402cf4a1467960a5869f",
+        "policy.json": "sha256:c273816b3653b61830a898581eb7fc96573d46d9cfe695242ec2f4154b645716",
+        "provenance.json": "sha256:f58fc91d0a4e14c924bb600e8bbd9be101e32e64a14a4eee7f7ffb34f0d6ab5b"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 5,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "github-aup",
+      "version_id": "2026-12-06.2",
+      "policy_digest": "sha256:8bcdeef9fec0ecc491e9a4def82ef7dda037b022b27affd0b0e2a2fa238b91ff",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:b5b5cf2bae5515242395964ed7db09d41a08e4169f3eee962e835aa8722345e5",
+        "cases.json": "sha256:a4b269c30bd35a103442226c2de595f1d8d55cfcc2fd579cde9186cdedfde7dd",
+        "coverage.json": "sha256:4f3a22d25e4ed67ef62bcce0a521d9a601a67f1007bfc71aa74063dc8d1103fb",
+        "fixtures.json": "sha256:fb3357d51356759437110b6fe7262cc598eebfce4b4baae1a1ec3b93195fa6fe",
+        "policy.json": "sha256:d2389d5c66dd793b00683ea8004bcb6a923711c8b892ef478deee7d47313db91",
+        "provenance.json": "sha256:5addc341e2c4011de6b7c08e2c9eb7189730433cdb411aff8b96e8b6aadcbe37"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 5,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "discord-guidelines",
+      "version_id": "2026-12-06.1",
+      "policy_digest": "sha256:2441c3b5483a9129aa3ce3673e7aa54a51e7386dd2736219e693eb98bc3d54cf",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:5e5a86e2604bfc331459a378a580d1c7033bb1a2de7a3c60feb5ff1ed3606574",
+        "cases.json": "sha256:038e9f7317ea1dd3a62141f1e99b5f69d81fe20b7a0b8ce56c3d92f6881911ba",
+        "coverage.json": "sha256:4b2be23f2a4cdac854d4ea58f52d909ba12bc7df255b580aa97562f33045fb32",
+        "fixtures.json": "sha256:784285ca62ad802be4564e493eb6b20ca22d7a8f62e9d4b97125c5f5f7bf13bf",
+        "policy.json": "sha256:344ba45378b81af669bc4d22fd735f3be6dccbf750e82fcdad5cd827ba1c6378",
+        "provenance.json": "sha256:4c39b7bf9772f49a902f882cbf5090f48e29fcc97e0da5f333cf0b81f96f8585"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 6,
+      "semantic_evaluation": "not_evaluated"
     }
   ]
 }

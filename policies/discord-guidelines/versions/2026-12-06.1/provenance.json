@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "discord-guidelines",
+  "version_id": "2026-12-06.1",
+  "source_url": "https://discord.com/guidelines",
+  "final_url": "https://discord.com/guidelines",
+  "language": "en",
+  "region": "English-language page; regional applicability unqualified",
+  "retrieved_at": "2026-12-06T06:27:37.875Z",
+  "response_sha256": "ff18842c50f73c4958aa3a812f813179ece66b5952e528247f3bd471acf11b13",
+  "extracted_text_sha256": "11522cc3e0220a4e9227355ea6d0d234a736d4419a838b3f0ed74dbcbd7dfed0",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "discord-asset-sale-purchase-v1"
+  },
+  "policy_digest": "sha256:2441c3b5483a9129aa3ce3673e7aa54a51e7386dd2736219e693eb98bc3d54cf",
+  "cli_version": "0.7.0",
+  "scope": "English text describing a proposed or completed paid sale or purchase of a Discord account, username, server, server permission or custom server invite link.",
+  "semantic_evaluation": "not_evaluated"
+}

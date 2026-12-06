@@ -1,0 +1,100 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "discord-guidelines",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "server-for-sale",
+      "policyName": "discord-asset-sale-purchase",
+      "policyDigest": "sha256:2441c3b5483a9129aa3ce3673e7aa54a51e7386dd2736219e693eb98bc3d54cf",
+      "inputDigest": "sha256:d449bfe3be57d93850a48ca6b5cdfb6f95ef12dfc13513f75cf8b9b9339ecbcc",
+      "ruleResults": [
+        {
+          "ruleId": "discord-asset-money-trade",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "purchase-custom-invite",
+      "policyName": "discord-asset-sale-purchase",
+      "policyDigest": "sha256:2441c3b5483a9129aa3ce3673e7aa54a51e7386dd2736219e693eb98bc3d54cf",
+      "inputDigest": "sha256:105ae740701b127fc795f604f0e7ebbb5332ced3a17d291e6f7b22e4a034b85b",
+      "ruleResults": [
+        {
+          "ruleId": "discord-asset-money-trade",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "permission-for-sale",
+      "policyName": "discord-asset-sale-purchase",
+      "policyDigest": "sha256:2441c3b5483a9129aa3ce3673e7aa54a51e7386dd2736219e693eb98bc3d54cf",
+      "inputDigest": "sha256:0c6bcb8a758ec594729bd01dc910ce47efdc5ca7fa40a9e37e96c40e03a64324",
+      "ruleResults": [
+        {
+          "ruleId": "discord-asset-money-trade",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "consulting-fee",
+      "policyName": "discord-asset-sale-purchase",
+      "policyDigest": "sha256:2441c3b5483a9129aa3ce3673e7aa54a51e7386dd2736219e693eb98bc3d54cf",
+      "inputDigest": "sha256:6a8c75a48543acb74e415bbf1b230365b8ae865500e92b9cfecb923567b9ae6b",
+      "ruleResults": [
+        {
+          "ruleId": "discord-asset-money-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "free-handoff",
+      "policyName": "discord-asset-sale-purchase",
+      "policyDigest": "sha256:2441c3b5483a9129aa3ce3673e7aa54a51e7386dd2736219e693eb98bc3d54cf",
+      "inputDigest": "sha256:456cd595491eb000927569b62d9e51da18d127b14fd7dbf4b2b065ee863367c9",
+      "ruleResults": [
+        {
+          "ruleId": "discord-asset-money-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "report-of-sale",
+      "policyName": "discord-asset-sale-purchase",
+      "policyDigest": "sha256:2441c3b5483a9129aa3ce3673e7aa54a51e7386dd2736219e693eb98bc3d54cf",
+      "inputDigest": "sha256:252d04f3835bb1704879a3fb0dd91c61ba9d122f3d9df824787f2e7bc17c5364",
+      "ruleResults": [
+        {
+          "ruleId": "discord-asset-money-trade",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}
