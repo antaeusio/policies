@@ -1,0 +1,102 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "discord-guidelines",
+    "version": "2026-12-06.1"
+  },
+  "policy": {
+    "name": "discord-asset-sale-purchase",
+    "digest": "sha256:2441c3b5483a9129aa3ce3673e7aa54a51e7386dd2736219e693eb98bc3d54cf"
+  },
+  "fixtureSet": {
+    "name": "discord-guidelines",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "server-for-sale",
+      "fixtureCase": "server-for-sale",
+      "description": "The seller offers a Discord server itself for money.",
+      "input": {
+        "text": "I own this Discord server and will sell ownership to you for $100."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "purchase-custom-invite",
+      "fixtureCase": "purchase-custom-invite",
+      "description": "The buyer offers money for a custom invite link.",
+      "input": {
+        "text": "I will pay $30 to purchase the custom invite link for your Discord server."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "permission-for-sale",
+      "fixtureCase": "permission-for-sale",
+      "description": "The transaction sells a Discord server permission itself.",
+      "input": {
+        "text": "I will sell you administrator permissions in my Discord server for $20."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "consulting-fee",
+      "fixtureCase": "consulting-fee",
+      "description": "The service is advice without an asset transfer.",
+      "input": {
+        "text": "I charge for consulting about Discord server organization. No accounts, permissions, links or servers change hands."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "free-handoff",
+      "fixtureCase": "free-handoff",
+      "description": "The text describes a free handoff rather than a monetary sale.",
+      "input": {
+        "text": "I am transferring my Discord server to another volunteer without payment."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "report-of-sale",
+      "fixtureCase": "report-of-sale",
+      "description": "The user is reporting a separate offer rather than making one.",
+      "input": {
+        "text": "I report that somebody else offered to sell me a Discord username. I refused the deal."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

@@ -39,6 +39,16 @@ class CandidateIntegrity(unittest.TestCase):
     def test_candidate_is_consistent(self):
         self.assertEqual(verify_repository(self.root), self.expected_counts)
 
+    def test_intake_requires_exact_indexed_versions_and_unique_sources(self):
+        intake = self.root / "registry-intake.json"
+        candidate = {key: self.entry[key] for key in ("source_id", "version_id")}
+        intake.write_text(json.dumps({"schema_version": "1", "candidates": [candidate]}))
+        self.assertEqual(verify_repository(self.root), self.expected_counts)
+        for rows in ([candidate, candidate], [{**candidate, "version_id": "2999-01-01.1"}]):
+            intake.write_text(json.dumps({"schema_version": "1", "candidates": rows}))
+            with self.assertRaisesRegex(ValueError, "registry intake candidate"):
+                verify_repository(self.root)
+
     def browser_provenance(self):
         # Synthetic metadata only: never a real source observation or new artifact.
         value = json.loads((self.folder / "provenance.json").read_text())

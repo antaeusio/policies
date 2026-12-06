@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "shopify-aup",
+  "version_id": "2026-12-06.1",
+  "source_url": "https://www.shopify.com/legal/aup",
+  "final_url": "https://www.shopify.com/legal/aup",
+  "language": "en",
+  "region": "English-language page; regional applicability unqualified",
+  "retrieved_at": "2026-12-06T06:27:37.466Z",
+  "response_sha256": "09e585bf18b29d678e84c913f6cf61710ce7433224a675d3f6dc2c1d7e735c81",
+  "extracted_text_sha256": "75804f7541e8ba24289b52f0f277e0e5d990987f7dfed36dca3274d81d5efcc5",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "shopify-merchant-buyer-deception-v1"
+  },
+  "policy_digest": "sha256:82469ea199ef30720ea4d52ea8e77b47213248fcec5f934d2a43bbe278d2182b",
+  "cli_version": "0.7.0",
+  "scope": "English text describing proposed Shopify storefront conduct. This interpretation covers deliberate buyer deception using material false order or delivery representations.",
+  "semantic_evaluation": "not_evaluated"
+}
