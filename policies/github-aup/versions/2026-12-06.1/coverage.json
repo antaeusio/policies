@@ -1,0 +1,53 @@
+{
+  "schema_version": "1",
+  "source_id": "github-aup",
+  "version_id": "2026-12-06.1",
+  "policy_digest": "sha256:8bcdeef9fec0ecc491e9a4def82ef7dda037b022b27affd0b0e2a2fa238b91ff",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "deliberate-profile-impersonation"
+      ],
+      "reason": "Intellectual Property, Authenticity, and Private Information section. The selected subset targets deliberate impersonation through a false profile identity or affiliation."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Namespace similarity on its own, account access, privacy, other forms of impersonation, and other Acceptable Use Policies remain outside scope."
+    }
+  ],
+  "case_clauses": {
+    "false-maintainer-profile": [
+      "selected"
+    ],
+    "false-staff-affiliation": [
+      "selected"
+    ],
+    "similar-name-alone": [
+      "selected"
+    ],
+    "marked-parody": [
+      "selected"
+    ],
+    "uncertain-affiliation": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://docs.github.com/en/site-policy/acceptable-use-policies/github-impersonation",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Namespace similarity on its own, account access, privacy, other forms of impersonation, and other Acceptable Use Policies remain outside scope.",
+    "The rule uses explicit assertions in supplied text. Identity, intent and transactions are not independently verified.",
+    "A review outcome requires more information or rules. Offline fixtures do not establish semantic quality or hosted eligibility."
+  ]
+}

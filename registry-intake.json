@@ -1,0 +1,17 @@
+{
+  "schema_version": "1",
+  "candidates": [
+    {
+      "source_id": "shopify-aup",
+      "version_id": "2026-12-06.1"
+    },
+    {
+      "source_id": "github-aup",
+      "version_id": "2026-12-06.1"
+    },
+    {
+      "source_id": "discord-guidelines",
+      "version_id": "2026-12-06.1"
+    }
+  ]
+}

@@ -25,6 +25,12 @@ Every on-disk version must be indexed exactly once. Use `--base-ref` to compare
 existing version identities with a trusted Git base; updating a manifest cannot
 legitimize changes to a previously published version.
 
+The optional `registry-intake.json` lists candidates intended for private draft
+review in the Antaeus registry. Format `1` uses an ordered `candidates` array
+of `source_id` and `version_id` pairs from the catalog, one per source. Merging
+a pair admits that exact candidate to draft intake. Registry publication
+requires a separate approval of the saved policy and its public provenance.
+
 The policy, RegressionSuite and FixtureSet follow the released Antaeus
 contracts. Repository metadata is separate. Provenance sidecar format `1`
 records exact source/final URL, language, observed region/date, source hashes,

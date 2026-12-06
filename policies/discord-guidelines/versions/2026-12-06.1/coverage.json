@@ -1,0 +1,56 @@
+{
+  "schema_version": "1",
+  "source_id": "discord-guidelines",
+  "version_id": "2026-12-06.1",
+  "policy_digest": "sha256:2441c3b5483a9129aa3ce3673e7aa54a51e7386dd2736219e693eb98bc3d54cf",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "discord-asset-money-trade"
+      ],
+      "reason": "Respect Discord item 16. The selected subset covers sale or purchase for money of the listed Discord assets."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Other assets, artificial engagement, spam, enforcement and cases without explicit monetary consideration remain outside scope."
+    }
+  ],
+  "case_clauses": {
+    "server-for-sale": [
+      "selected"
+    ],
+    "purchase-custom-invite": [
+      "selected"
+    ],
+    "permission-for-sale": [
+      "selected"
+    ],
+    "consulting-fee": [
+      "selected"
+    ],
+    "free-handoff": [
+      "selected"
+    ],
+    "report-of-sale": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://discord.com/safety/platform-manipulation-policy-explainer",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Other assets, artificial engagement, spam, enforcement and cases without explicit monetary consideration remain outside scope.",
+    "The rule uses explicit assertions in supplied text. Identity, intent and transactions are not independently verified.",
+    "A review outcome requires more information or rules. Offline fixtures do not establish semantic quality or hosted eligibility."
+  ]
+}

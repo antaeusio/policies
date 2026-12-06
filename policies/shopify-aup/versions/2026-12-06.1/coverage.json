@@ -1,0 +1,48 @@
+{
+  "schema_version": "1",
+  "source_id": "shopify-aup",
+  "version_id": "2026-12-06.1",
+  "policy_digest": "sha256:82469ea199ef30720ea4d52ea8e77b47213248fcec5f934d2a43bbe278d2182b",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "explicit-buyer-deception"
+      ],
+      "reason": "Good-faith section. The selected subset concerns intentionally defrauding buyers through materially false order or delivery representations."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Other parties, spam, other malicious practices and payment or channel terms remain outside this interpretation."
+    }
+  ],
+  "case_clauses": {
+    "false-shipping-for-payment": [
+      "selected"
+    ],
+    "invented-stock-to-take-payment": [
+      "selected"
+    ],
+    "accidental-stock-error": [
+      "selected"
+    ],
+    "disclosed-preorder": [
+      "selected"
+    ],
+    "buyer-allegation": [
+      "selected"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "Other parties, spam, other malicious practices and payment or channel terms remain outside this interpretation.",
+    "The rule uses explicit assertions in supplied text. Identity, intent and transactions are not independently verified.",
+    "A review outcome requires more information or rules. Offline fixtures do not establish semantic quality or hosted eligibility."
+  ]
+}

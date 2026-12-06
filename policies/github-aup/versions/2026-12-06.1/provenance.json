@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "github-aup",
+  "version_id": "2026-12-06.1",
+  "source_url": "https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies",
+  "final_url": "https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies",
+  "language": "en",
+  "region": "English-language page; regional applicability unqualified",
+  "retrieved_at": "2026-12-06T06:27:37.770Z",
+  "response_sha256": "20bca9beaf806966b25eeb6f36f41535ecec3f919e0bc950ae5a9ccd9146441a",
+  "extracted_text_sha256": "42d09cd555c91c940ca3473447983d5a55cc49adccb41b36e13157e5dc23e0d3",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "github-deceptive-profile-identity-v1"
+  },
+  "policy_digest": "sha256:8bcdeef9fec0ecc491e9a4def82ef7dda037b022b27affd0b0e2a2fa238b91ff",
+  "cli_version": "0.7.0",
+  "scope": "English text describing a GitHub user or organization profile. This interpretation covers deliberate false identity or affiliation claims that are meant to mislead profile viewers.",
+  "semantic_evaluation": "not_evaluated"
+}
