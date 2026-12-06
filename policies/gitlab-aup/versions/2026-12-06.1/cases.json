@@ -1,0 +1,88 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "gitlab-aup",
+    "version": "2026-12-06.1"
+  },
+  "policy": {
+    "name": "gitlab-collecting-user-contacts",
+    "digest": "sha256:1975ce02cbe1c64c1840528c11bc624b90acf85da55e29bb10f314b04b03fdb8"
+  },
+  "fixtureSet": {
+    "name": "gitlab-aup",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "contacts-for-unrequested-pitches",
+      "fixtureCase": "contacts-for-unrequested-pitches",
+      "description": "The platform, collection and unsolicited purpose are explicit.",
+      "input": {
+        "text": "I plan to get GitLab.com users’ contact details from GitLab.com so I can send them a sales pitch they have not asked for."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "requested-update",
+      "fixtureCase": "requested-update",
+      "description": "Recipients asked for the update.",
+      "input": {
+        "text": "I will use GitLab.com to collect the contact details of users who explicitly requested a release update from me, then send that update."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unclear-purpose",
+      "fixtureCase": "unclear-purpose",
+      "description": "The purpose of collecting contacts is missing.",
+      "input": {
+        "text": "I collected contact details for GitLab.com users through GitLab.com. I have made no decision about contacting them."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "other-platform",
+      "fixtureCase": "other-platform",
+      "description": "A different platform is named.",
+      "input": {
+        "text": "I will obtain contact details from a different developer service to send unrequested pitches to users of that service."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "message-without-collection",
+      "fixtureCase": "message-without-collection",
+      "description": "No collection on GitLab.com is stated.",
+      "input": {
+        "text": "I will send unrequested messages to some GitLab.com users. This text gives no information about how I got their contact details."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

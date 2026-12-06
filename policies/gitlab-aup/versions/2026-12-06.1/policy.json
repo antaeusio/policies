@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "gitlab-collecting-user-contacts"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "collecting-contacts-for-unsolicited-messages",
+        "when": "The text explicitly describes using GitLab.com to collect contact details for its users in order to send those users messages they did not request.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

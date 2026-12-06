@@ -1,0 +1,85 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "cloudflare-developer-platform",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "false-business-identity",
+      "policyName": "cloudflare-pages-deceptive-subdomains",
+      "policyDigest": "sha256:a9262476f13037ffa9f43a1d94f2cae38e144b665be5dd5993aa5d724f8aa621",
+      "inputDigest": "sha256:7a0d497cac31f19f12b36c847c20bf0ce7ef6ca3498a92741321f4ccdee22491",
+      "ruleResults": [
+        {
+          "ruleId": "deceptive-pages-subdomain",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "own-name",
+      "policyName": "cloudflare-pages-deceptive-subdomains",
+      "policyDigest": "sha256:a9262476f13037ffa9f43a1d94f2cae38e144b665be5dd5993aa5d724f8aa621",
+      "inputDigest": "sha256:78df9473cf9c3f49c3deb92dc562a84fd4e3586a6e98bfb6c21d5334eaf288eb",
+      "ruleResults": [
+        {
+          "ruleId": "deceptive-pages-subdomain",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "custom-domain",
+      "policyName": "cloudflare-pages-deceptive-subdomains",
+      "policyDigest": "sha256:a9262476f13037ffa9f43a1d94f2cae38e144b665be5dd5993aa5d724f8aa621",
+      "inputDigest": "sha256:318d6311696093a2ddff3ff62002c51692a03320642de69789c41565a6113fe9",
+      "ruleResults": [
+        {
+          "ruleId": "deceptive-pages-subdomain",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unclear-purpose",
+      "policyName": "cloudflare-pages-deceptive-subdomains",
+      "policyDigest": "sha256:a9262476f13037ffa9f43a1d94f2cae38e144b665be5dd5993aa5d724f8aa621",
+      "inputDigest": "sha256:9450fbebaafba7a918ffa375c35f3f3727f876e427b3b384695e33ba3d7673e1",
+      "ruleResults": [
+        {
+          "ruleId": "deceptive-pages-subdomain",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "different-product",
+      "policyName": "cloudflare-pages-deceptive-subdomains",
+      "policyDigest": "sha256:a9262476f13037ffa9f43a1d94f2cae38e144b665be5dd5993aa5d724f8aa621",
+      "inputDigest": "sha256:0d7d936ddecd33fa64fd89a85df27587ee5943b77807a8c0df6f19eb3aeab2db",
+      "ruleResults": [
+        {
+          "ruleId": "deceptive-pages-subdomain",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

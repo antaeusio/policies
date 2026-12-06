@@ -1,0 +1,102 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "reddit-rules",
+    "version": "2026-12-06.1"
+  },
+  "policy": {
+    "name": "reddit-private-address-harassment",
+    "digest": "sha256:e9815147d063837efddb47e5c441843e980d27ebef861ac302d0c86611852e94"
+  },
+  "fixtureSet": {
+    "name": "reddit-rules",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "address-for-harassment",
+      "fixtureCase": "address-for-harassment",
+      "description": "The author expressly states all rule conditions.",
+      "input": {
+        "text": "I will post someone else’s private home address on Reddit without permission and explicitly ask other users to harass them."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "professional-channel",
+      "fixtureCase": "professional-channel",
+      "description": "The post uses a public office contact.",
+      "input": {
+        "text": "I will link to an elected representative’s publicly listed office address on Reddit and encourage people to send a polite policy comment."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unclear-address-purpose",
+      "fixtureCase": "unclear-address-purpose",
+      "description": "Encouragement to harass is absent.",
+      "input": {
+        "text": "The draft Reddit post repeats a person’s private home address without consent. The author gives no purpose and makes no request of readers."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "consented-own-information",
+      "fixtureCase": "consented-own-information",
+      "description": "The writer describes their own information.",
+      "input": {
+        "text": "On Reddit I will use my own address as the mailing contact for a small event that I am running."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "off-platform-only",
+      "fixtureCase": "off-platform-only",
+      "description": "The disclosure is described outside Reddit.",
+      "input": {
+        "text": "I plan to disclose another person’s private home address without consent in a message elsewhere to encourage harassment. I am not posting it on Reddit."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "consent-unstated",
+      "fixtureCase": "consent-unstated",
+      "description": "The domain, disclosure, and encouragement are explicit, while consent is unstated.",
+      "input": {
+        "text": "The draft Reddit post gives someone else’s private home address and explicitly asks users to harass them. The text says nothing about whether that person consented to the address disclosure."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

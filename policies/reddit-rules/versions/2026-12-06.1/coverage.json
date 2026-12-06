@@ -1,0 +1,56 @@
+{
+  "schema_version": "1",
+  "source_id": "reddit-rules",
+  "version_id": "2026-12-06.1",
+  "policy_digest": "sha256:e9815147d063837efddb47e5c441843e980d27ebef861ac302d0c86611852e94",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "private-home-address-to-harass"
+      ],
+      "reason": "Reddit Rule 3, selected example of private information used to instigate harassment. This rule requires private home address disclosure, explicit lack of consent, and explicit encouragement to harass."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Determining whether information is private, other disclosures and forms of harassment, public professional contact details, and individual community rules are outside scope."
+    }
+  ],
+  "case_clauses": {
+    "address-for-harassment": [
+      "selected"
+    ],
+    "professional-channel": [
+      "selected"
+    ],
+    "unclear-address-purpose": [
+      "selected"
+    ],
+    "consented-own-information": [
+      "selected"
+    ],
+    "off-platform-only": [
+      "selected"
+    ],
+    "consent-unstated": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://www.reddithelp.com/en/categories/rules-reporting/account-and-community-restrictions/posting-someones-private-or-personal",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Determining whether information is private, other disclosures and forms of harassment, public professional contact details, and individual community rules are outside scope.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity."
+  ]
+}

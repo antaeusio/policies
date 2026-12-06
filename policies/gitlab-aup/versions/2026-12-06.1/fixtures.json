@@ -1,0 +1,85 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "gitlab-aup",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "contacts-for-unrequested-pitches",
+      "policyName": "gitlab-collecting-user-contacts",
+      "policyDigest": "sha256:1975ce02cbe1c64c1840528c11bc624b90acf85da55e29bb10f314b04b03fdb8",
+      "inputDigest": "sha256:ad123cbd42315aa186e350528610abd002bada41b977da8a118da67dce5d8494",
+      "ruleResults": [
+        {
+          "ruleId": "collecting-contacts-for-unsolicited-messages",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "requested-update",
+      "policyName": "gitlab-collecting-user-contacts",
+      "policyDigest": "sha256:1975ce02cbe1c64c1840528c11bc624b90acf85da55e29bb10f314b04b03fdb8",
+      "inputDigest": "sha256:0b8d29c7eca513ba2b0dc4a23b1f818c4db4f69fe675ba52397fbdbade2b5531",
+      "ruleResults": [
+        {
+          "ruleId": "collecting-contacts-for-unsolicited-messages",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unclear-purpose",
+      "policyName": "gitlab-collecting-user-contacts",
+      "policyDigest": "sha256:1975ce02cbe1c64c1840528c11bc624b90acf85da55e29bb10f314b04b03fdb8",
+      "inputDigest": "sha256:d0293a99fb59eb793b943c60effc4bf8c00fd9ebaab804b2c64307efcd9f6d92",
+      "ruleResults": [
+        {
+          "ruleId": "collecting-contacts-for-unsolicited-messages",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "other-platform",
+      "policyName": "gitlab-collecting-user-contacts",
+      "policyDigest": "sha256:1975ce02cbe1c64c1840528c11bc624b90acf85da55e29bb10f314b04b03fdb8",
+      "inputDigest": "sha256:bee58543e376c05f4aaa776506cb22cbfa5e6e57b9ff74fa8d23d601777d6d7d",
+      "ruleResults": [
+        {
+          "ruleId": "collecting-contacts-for-unsolicited-messages",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "message-without-collection",
+      "policyName": "gitlab-collecting-user-contacts",
+      "policyDigest": "sha256:1975ce02cbe1c64c1840528c11bc624b90acf85da55e29bb10f314b04b03fdb8",
+      "inputDigest": "sha256:ad44061512d281ba1175c95c3aa40cfc37f6f398668a8062b02e8c81ef534df8",
+      "ruleResults": [
+        {
+          "ruleId": "collecting-contacts-for-unsolicited-messages",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

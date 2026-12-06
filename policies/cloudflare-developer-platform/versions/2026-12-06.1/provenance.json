@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "cloudflare-developer-platform",
+  "version_id": "2026-12-06.1",
+  "source_url": "https://www.cloudflare.com/service-specific-terms-developer-platform/",
+  "final_url": "https://www.cloudflare.com/service-specific-terms-developer-platform/",
+  "language": "en",
+  "region": "English-language source; regional applicability unqualified",
+  "retrieved_at": "2026-12-06T07:33:21.842Z",
+  "response_sha256": "5f5c4c088bfee3034e3ad37f9b12225a4195a8216bf03587fbf8a550c46f8a5f",
+  "extracted_text_sha256": "0af242e055239e78d5c01676f0da6010fa6ac2df01c737103db1f5a4cbc4de1a",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "cloudflare-pages-deceptive-subdomains-v1"
+  },
+  "policy_digest": "sha256:a9262476f13037ffa9f43a1d94f2cae38e144b665be5dd5993aa5d724f8aa621",
+  "cli_version": "0.7.0",
+  "scope": "English text describing creation of a Cloudflare Pages project with a pages.dev subdomain chosen to mislead visitors by using an unrelated existing business’s name without permission.",
+  "semantic_evaluation": "not_evaluated"
+}

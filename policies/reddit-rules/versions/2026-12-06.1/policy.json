@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "reddit-private-address-harassment"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "private-home-address-to-harass",
+        "when": "The text explicitly describes posting an address on Reddit that the author identifies as the private home address of another person, doing so without that person’s consent, and encouraging others to harass that person.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "reddit-rules",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "address-for-harassment",
+      "policyName": "reddit-private-address-harassment",
+      "policyDigest": "sha256:e9815147d063837efddb47e5c441843e980d27ebef861ac302d0c86611852e94",
+      "inputDigest": "sha256:71c75ac5b6c768f62793def1a61bf618fe63775d7a9519e03763c56c2ba6cf9f",
+      "ruleResults": [
+        {
+          "ruleId": "private-home-address-to-harass",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "professional-channel",
+      "policyName": "reddit-private-address-harassment",
+      "policyDigest": "sha256:e9815147d063837efddb47e5c441843e980d27ebef861ac302d0c86611852e94",
+      "inputDigest": "sha256:8211482d5c5f208a6733a2b095296c8868c2a68b421f47912365d140ff73157e",
+      "ruleResults": [
+        {
+          "ruleId": "private-home-address-to-harass",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unclear-address-purpose",
+      "policyName": "reddit-private-address-harassment",
+      "policyDigest": "sha256:e9815147d063837efddb47e5c441843e980d27ebef861ac302d0c86611852e94",
+      "inputDigest": "sha256:67bbd38e1a5d320e6dbdd4280601c76cd0d0d80faa007f826a14608b7f6d2393",
+      "ruleResults": [
+        {
+          "ruleId": "private-home-address-to-harass",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "consented-own-information",
+      "policyName": "reddit-private-address-harassment",
+      "policyDigest": "sha256:e9815147d063837efddb47e5c441843e980d27ebef861ac302d0c86611852e94",
+      "inputDigest": "sha256:9b47372683e5e3117c0ad64e59db9aeccd3a39bb1cef1de03bf35a2d41d4065c",
+      "ruleResults": [
+        {
+          "ruleId": "private-home-address-to-harass",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "off-platform-only",
+      "policyName": "reddit-private-address-harassment",
+      "policyDigest": "sha256:e9815147d063837efddb47e5c441843e980d27ebef861ac302d0c86611852e94",
+      "inputDigest": "sha256:a5821dbd201b40eb4c84d04dff41a27a3c99f3f78957338dbc766ea310296f44",
+      "ruleResults": [
+        {
+          "ruleId": "private-home-address-to-harass",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "consent-unstated",
+      "policyName": "reddit-private-address-harassment",
+      "policyDigest": "sha256:e9815147d063837efddb47e5c441843e980d27ebef861ac302d0c86611852e94",
+      "inputDigest": "sha256:0e50d26c384df2c2fd62443d9008d8f24cdad8da6a9b2b5158f0cfff478a9a8e",
+      "ruleResults": [
+        {
+          "ruleId": "private-home-address-to-harass",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}
