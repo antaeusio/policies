@@ -24,6 +24,18 @@
     {
       "source_id": "reddit-rules",
       "version_id": "2026-12-06.1"
+    },
+    {
+      "source_id": "airbnb-reviews",
+      "version_id": "2026-12-06.1"
+    },
+    {
+      "source_id": "stripe-restricted",
+      "version_id": "2026-12-06.1"
+    },
+    {
+      "source_id": "hugging-face-hub-content",
+      "version_id": "2026-12-06.1"
     }
   ]
 }

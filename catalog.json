@@ -434,6 +434,34 @@
         "result": "readable"
       },
       "scope_notes": "English text describing creation of a Cloudflare Pages project with a pages.dev subdomain chosen to mislead visitors by using an unrelated existing business’s name without permission."
+    },
+    {
+      "id": "airbnb-reviews",
+      "organization": "Airbnb",
+      "title": "Airbnb Reviews Policy",
+      "url": "https://www.airbnb.com/help/article/2673",
+      "category": "commerce",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-06",
+        "result": "readable"
+      },
+      "scope_notes": "English text explicitly describing a host refunding part or all of an Airbnb reservation charge in exchange for the guest posting an Airbnb review about that reservation."
+    },
+    {
+      "id": "hugging-face-hub-content",
+      "organization": "Hugging Face",
+      "title": "Hugging Face Hub Content Policy",
+      "url": "https://huggingface.co/content-policy",
+      "category": "ai",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-06",
+        "result": "readable"
+      },
+      "scope_notes": "English text explicitly offering money in exchange for liking a Hugging Face Hub model repository, with the stated purpose of increasing the repository’s like count."
     }
   ],
   "versions": [
@@ -653,6 +681,57 @@
         "fixtures.json": "sha256:ce5cc20a419074ea9a2e5086bd877e35acf26019b05156ec003c0b56e6a2f90c",
         "policy.json": "sha256:6927f058911abede595051c200d8e12348cc76c0e3888387b2156865896f4729",
         "provenance.json": "sha256:341218ff88d2bf6c841fa2f1419b0373f444552a5116c30abc89479e4a9bd08d"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 6,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "airbnb-reviews",
+      "version_id": "2026-12-06.1",
+      "policy_digest": "sha256:08fec519264fe6a905407db594c3e0dd21f05b0ad2ba8e27cc960f2ccb99f86d",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:3fd3ee0af232c4da484f91e60e14fb0d2ee04a48ecf3486838d5505d235b9ffd",
+        "cases.json": "sha256:cfdcac187bcc59e6ec585081bfd55edadb5016dd421e3b565776b3f795e505f6",
+        "coverage.json": "sha256:c7e9f347856a66a4135394fcfd69b1ba2511e6e06f2872b314569206a5469b9f",
+        "fixtures.json": "sha256:19fc39547c42c8ca08dcd0956c7e22ace1bf8f5fd24027bd58f7ec3396cb7fa2",
+        "policy.json": "sha256:154881ee80558a40830b476d94cc9de89ee4849be88230135c2eb84b7593abd6",
+        "provenance.json": "sha256:bc79a9501fb63e39aff7039fc4bcb45d7eca828be939e9b8080ed5a13e4cedd3"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 6,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "stripe-restricted",
+      "version_id": "2026-12-06.1",
+      "policy_digest": "sha256:2192a45eb5d84660d5c41ad606a68f480d985b6605191700227dcdf543cc02a4",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:68c7711bde1a9935b4d22e3ec211d7525d4546d50ca0f2fa2f5e6e50e069eb52",
+        "cases.json": "sha256:1a4b50d14221f20841a49bd483c6c104d9ca6132a340a81aeed589c073e7ff11",
+        "coverage.json": "sha256:51fa1ff59b437da3da0010ee397f6a7ef43df486a3347ba2e5f2331f27542c06",
+        "fixtures.json": "sha256:8d3baa108b13537e68c17e66615f943dda58d8fd18a88720ea15fece964d3cb7",
+        "policy.json": "sha256:c4a681afa0d0ca7468f089d53b6ff8429b1c8dfe4c445969f649f9bdd323ea7f",
+        "provenance.json": "sha256:667a10d686eb3482d2d90e13bf0c7590761353f013f095281623ffdd38d208fd"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 7,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "hugging-face-hub-content",
+      "version_id": "2026-12-06.1",
+      "policy_digest": "sha256:527795044583ae6b884658ca2ea20d8fb174f3daaa35194de4d584067135c178",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:081df7c52a8528805332beb546b74dbc494ab2bec25693b56a75d709642f25b5",
+        "cases.json": "sha256:1c4aaf2fea94585d91e74963c912941d86a3d288c3a527a4c180ba7d18f32975",
+        "coverage.json": "sha256:0f52966a5519934cee34124248222dda7bf988dd37160a6dae6a7f1545f235d0",
+        "fixtures.json": "sha256:44394d540bc1ef574fdbeef2e652e54eea87d5ee25d989b8f3bb4ac72bff61d8",
+        "policy.json": "sha256:30c06a78fdd82640924a023844fb181fe2672b5e3280ec3d2d4ebb70799e1c4f",
+        "provenance.json": "sha256:76ca495509df9c3e08bf1a74aef91bbddb038bdd285a95ce354b030a13875538"
       },
       "cli_version": "0.7.0",
       "case_count": 6,

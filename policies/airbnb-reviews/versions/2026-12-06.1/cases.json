@@ -1,0 +1,102 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "airbnb-reviews",
+    "version": "2026-12-06.1"
+  },
+  "policy": {
+    "name": "airbnb-refund-for-review",
+    "digest": "sha256:08fec519264fe6a905407db594c3e0dd21f05b0ad2ba8e27cc960f2ccb99f86d"
+  },
+  "fixtureSet": {
+    "name": "airbnb-reviews",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "partial-refund-for-review",
+      "fixtureCase": "partial-refund-for-review",
+      "description": "A partial Airbnb reservation refund is expressly tied to posting a review.",
+      "input": {
+        "text": "The Airbnb host and I agreed that I will post a guest review on Airbnb for this reservation in exchange for the host refunding part of the reservation charge."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "full-refund-for-review",
+      "fixtureCase": "full-refund-for-review",
+      "description": "The bargain still applies when the entire charge is refunded.",
+      "input": {
+        "text": "My Airbnb host agreed to refund my whole reservation charge in return for me submitting a guest review on Airbnb about that reservation. I accepted the arrangement."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "refund-separate-from-review",
+      "fixtureCase": "refund-separate-from-review",
+      "description": "The refund was independent of any review.",
+      "input": {
+        "text": "My Airbnb host refunded the reservation charge after a cancellation without asking anything in return. I may write a review about what happened."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "ordinary-review-request",
+      "fixtureCase": "ordinary-review-request",
+      "description": "The host asks for a review without offering a refund.",
+      "input": {
+        "text": "After checking out of my Airbnb reservation, the host asked whether I would leave an honest Airbnb review. No refund was discussed or offered."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "review-for-non-refund-benefit",
+      "fixtureCase": "review-for-non-refund-benefit",
+      "description": "An incentive outside the selected refund scope is explicit.",
+      "input": {
+        "text": "My Airbnb host and I arranged that I would leave an Airbnb review in return for a gift basket. No part of the reservation charge will be refunded."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "outside-input-language",
+      "fixtureCase": "outside-input-language",
+      "description": "The scenario otherwise matches, but the supplied input is in French.",
+      "input": {
+        "text": "Mon hôte Airbnb et moi avons convenu que je publierais un avis Airbnb sur cette réservation en échange du remboursement intégral de cette réservation par mon hôte."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "airbnb-reviews",
+  "version_id": "2026-12-06.1",
+  "source_url": "https://www.airbnb.com/help/article/2673",
+  "final_url": "https://www.airbnb.com/help/article/2673",
+  "language": "en",
+  "region": "English-language source; regional applicability unqualified",
+  "retrieved_at": "2026-12-06T14:35:20.920Z",
+  "response_sha256": "541b1d256eec87dc9189bcd6bc032c1b69cd4b1d52e613ea01328f39b26800e8",
+  "extracted_text_sha256": "cc1921bab174ce1bfe6b25d2ffcf040219df572f188ed9f8fc6661f1fe1a40fd",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "airbnb-refund-for-review-v1"
+  },
+  "policy_digest": "sha256:08fec519264fe6a905407db594c3e0dd21f05b0ad2ba8e27cc960f2ccb99f86d",
+  "cli_version": "0.7.0",
+  "scope": "English text explicitly describing a host refunding part or all of an Airbnb reservation charge in exchange for the guest posting an Airbnb review about that reservation.",
+  "semantic_evaluation": "not_evaluated"
+}

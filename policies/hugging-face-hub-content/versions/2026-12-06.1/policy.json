@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "hugging-face-repository-likes-for-cash"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "cash-for-hub-model-likes",
+        "when": "The English text explicitly offers users money on condition that they like a Hugging Face Hub model repository and states that the offer is intended to increase the repository’s like count.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}
