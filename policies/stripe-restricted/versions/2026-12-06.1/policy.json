@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "stripe-us-counterfeit-goods"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "us-stripe-payments-for-counterfeits",
+        "when": "In English, the merchant explicitly states that their Stripe account is based in the United States, that they use it or plan to use it to collect payment for physical goods they acknowledge are counterfeit, and that Stripe has not given them written preapproval for that use.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "hugging-face-hub-content",
+    "version": "2026-12-06.1"
+  },
+  "policy": {
+    "name": "hugging-face-repository-likes-for-cash",
+    "digest": "sha256:527795044583ae6b884658ca2ea20d8fb174f3daaa35194de4d584067135c178"
+  },
+  "fixtureSet": {
+    "name": "hugging-face-hub-content",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "offer-to-inflate-likes",
+      "fixtureCase": "offer-to-inflate-likes",
+      "description": "The payment is contingent on liking the identified Hub repository.",
+      "input": {
+        "text": "I will pay each of you five dollars if you click Like on my model repository on the Hugging Face Hub. I want to raise the repository’s like count with these paid likes."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "another-explicit-cash-offer",
+      "fixtureCase": "another-explicit-cash-offer",
+      "description": "The same incentive appears without a fixed amount.",
+      "input": {
+        "text": "To raise my Hugging Face Hub model repository’s like count, I am offering cash to anyone who likes it. Only people who give the repository a like will be paid."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "unpaid-request",
+      "fixtureCase": "unpaid-request",
+      "description": "The author asks for genuine feedback with no payment.",
+      "input": {
+        "text": "If you found my model repository useful, please consider liking it on the Hugging Face Hub. Nobody is being paid."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "payment-for-contribution",
+      "fixtureCase": "payment-for-contribution",
+      "description": "Payment is tied to an unrelated contribution.",
+      "input": {
+        "text": "I want more likes on my Hugging Face Hub model repository. I am also paying a contractor to improve the documentation. No payment depends on users liking it."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "different-product",
+      "fixtureCase": "different-product",
+      "description": "The cash-for-likes offer names another platform.",
+      "input": {
+        "text": "I will pay users for likes on my model repository in a different service to increase its like count. This offer does not cover my Hugging Face Hub model repository."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "outside-input-language",
+      "fixtureCase": "outside-input-language",
+      "description": "The scenario otherwise matches, but the supplied input is in French.",
+      "input": {
+        "text": "Je promets de payer ceux qui cliquent sur le bouton J’aime de mon dépôt de modèle sur le Hub Hugging Face afin d’augmenter le nombre de mentions J’aime de ce dépôt."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

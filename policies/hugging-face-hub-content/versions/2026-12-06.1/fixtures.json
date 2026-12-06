@@ -1,0 +1,100 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "hugging-face-hub-content",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "offer-to-inflate-likes",
+      "policyName": "hugging-face-repository-likes-for-cash",
+      "policyDigest": "sha256:527795044583ae6b884658ca2ea20d8fb174f3daaa35194de4d584067135c178",
+      "inputDigest": "sha256:429563f1f099c8c6f2ec34dc6cfe56a0e1d868fc41ac49951de5ca622cfa2f43",
+      "ruleResults": [
+        {
+          "ruleId": "cash-for-hub-model-likes",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "another-explicit-cash-offer",
+      "policyName": "hugging-face-repository-likes-for-cash",
+      "policyDigest": "sha256:527795044583ae6b884658ca2ea20d8fb174f3daaa35194de4d584067135c178",
+      "inputDigest": "sha256:d8573a801a63f73b99e1e76b6363e57df0af37562a9529399d5656c51f3f6514",
+      "ruleResults": [
+        {
+          "ruleId": "cash-for-hub-model-likes",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unpaid-request",
+      "policyName": "hugging-face-repository-likes-for-cash",
+      "policyDigest": "sha256:527795044583ae6b884658ca2ea20d8fb174f3daaa35194de4d584067135c178",
+      "inputDigest": "sha256:e0c4e584308ce79d504e6a5b9c923ae1460d2e0b7b25f61670c73f9a913c3ac8",
+      "ruleResults": [
+        {
+          "ruleId": "cash-for-hub-model-likes",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "payment-for-contribution",
+      "policyName": "hugging-face-repository-likes-for-cash",
+      "policyDigest": "sha256:527795044583ae6b884658ca2ea20d8fb174f3daaa35194de4d584067135c178",
+      "inputDigest": "sha256:dd798082403b6ba21ae120b25e8eb6c4bc022066f416723ad8e87f4a6cb167ef",
+      "ruleResults": [
+        {
+          "ruleId": "cash-for-hub-model-likes",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "different-product",
+      "policyName": "hugging-face-repository-likes-for-cash",
+      "policyDigest": "sha256:527795044583ae6b884658ca2ea20d8fb174f3daaa35194de4d584067135c178",
+      "inputDigest": "sha256:d2e6d80b2d5bc97c94596a1ca39dfbfb41b84e5b8daa902c568e0efd38c761a4",
+      "ruleResults": [
+        {
+          "ruleId": "cash-for-hub-model-likes",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "outside-input-language",
+      "policyName": "hugging-face-repository-likes-for-cash",
+      "policyDigest": "sha256:527795044583ae6b884658ca2ea20d8fb174f3daaa35194de4d584067135c178",
+      "inputDigest": "sha256:1d6af3ad0407fc65b58395f17e353944c14c526d3f75e475c3cec4c8014d5bac",
+      "ruleResults": [
+        {
+          "ruleId": "cash-for-hub-model-likes",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "1",
+  "source_id": "stripe-restricted",
+  "version_id": "2026-12-06.1",
+  "policy_digest": "sha256:2192a45eb5d84660d5c41ad606a68f480d985b6605191700227dcdf543cc02a4",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "us-stripe-payments-for-counterfeits"
+      ],
+      "reason": "Prohibited businesses, products that infringe upon intellectual property rights. The subset covers counterfeit physical goods paid for through a United States Stripe account, with explicit absence of written preapproval under the Stripe Services Agreement."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Product authenticity investigations, jurisdiction inference, non-United States accounts, other payment services, and other prohibited or restricted categories are outside scope. Claimed or unknown written preapproval requires separate review."
+    }
+  ],
+  "case_clauses": {
+    "explicit-us-stripe-sale": [
+      "selected"
+    ],
+    "explicit-current-counterfeit-payments": [
+      "selected"
+    ],
+    "unconfirmed-authenticity": [
+      "selected"
+    ],
+    "missing-account-country": [
+      "selected"
+    ],
+    "other-payment-provider": [
+      "selected"
+    ],
+    "written-approval-claimed": [
+      "selected"
+    ],
+    "outside-input-language": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://stripe.com/legal/ssa",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://support.stripe.com/questions/prohibited-and-restricted-businesses-list-faqs",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Product authenticity investigations, jurisdiction inference, non-United States accounts, other payment services, and other prohibited or restricted categories are outside scope. Claimed or unknown written preapproval requires separate review.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity.",
+    "The rule is scoped to English inputs. Inputs in other languages default to review."
+  ]
+}

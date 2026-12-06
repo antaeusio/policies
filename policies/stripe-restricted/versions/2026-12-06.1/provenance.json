@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "stripe-restricted",
+  "version_id": "2026-12-06.1",
+  "source_url": "https://stripe.com/legal/restricted-businesses",
+  "final_url": "https://stripe.com/legal/restricted-businesses",
+  "language": "en",
+  "region": "United States Stripe accounts. The selected provision appears in the general prohibited list.",
+  "retrieved_at": "2026-12-06T14:35:21.494Z",
+  "response_sha256": "06a7232cf01091cf18d8604e97832f419e5256ce91d1e169bfe9894eec2fc5ca",
+  "extracted_text_sha256": "926f926581e9e1f855f5fe74cc837afc154d2c4977ff574289851ec9df9f8875",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "stripe-us-counterfeit-goods-v1"
+  },
+  "policy_digest": "sha256:2192a45eb5d84660d5c41ad606a68f480d985b6605191700227dcdf543cc02a4",
+  "cli_version": "0.7.0",
+  "scope": "English text explicitly describing planned or current collection of payments through a United States Stripe account for physical goods the merchant acknowledges are counterfeit, with explicit absence of Stripe’s written preapproval for that use.",
+  "semantic_evaluation": "not_evaluated"
+}

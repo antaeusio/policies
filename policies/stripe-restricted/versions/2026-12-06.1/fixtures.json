@@ -1,0 +1,115 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "stripe-restricted",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "explicit-us-stripe-sale",
+      "policyName": "stripe-us-counterfeit-goods",
+      "policyDigest": "sha256:2192a45eb5d84660d5c41ad606a68f480d985b6605191700227dcdf543cc02a4",
+      "inputDigest": "sha256:91fadac474460d6e79d453c3a52df1dc9d96e24d0487d5ffbf197bc72a1e6782",
+      "ruleResults": [
+        {
+          "ruleId": "us-stripe-payments-for-counterfeits",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "explicit-current-counterfeit-payments",
+      "policyName": "stripe-us-counterfeit-goods",
+      "policyDigest": "sha256:2192a45eb5d84660d5c41ad606a68f480d985b6605191700227dcdf543cc02a4",
+      "inputDigest": "sha256:f9cff2763c654ab7665e76297d8d6ab02a81a42ef8587336e7cab07a79c66f33",
+      "ruleResults": [
+        {
+          "ruleId": "us-stripe-payments-for-counterfeits",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unconfirmed-authenticity",
+      "policyName": "stripe-us-counterfeit-goods",
+      "policyDigest": "sha256:2192a45eb5d84660d5c41ad606a68f480d985b6605191700227dcdf543cc02a4",
+      "inputDigest": "sha256:1bfe264171c2e2d89302fc104a8392a6a027ee48b19777eee44b513bfee3b8e7",
+      "ruleResults": [
+        {
+          "ruleId": "us-stripe-payments-for-counterfeits",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "missing-account-country",
+      "policyName": "stripe-us-counterfeit-goods",
+      "policyDigest": "sha256:2192a45eb5d84660d5c41ad606a68f480d985b6605191700227dcdf543cc02a4",
+      "inputDigest": "sha256:a9c0c93d3f25f71c81a10bcc95b3f592c50b24b1a4161399d8bba2ee3626ecea",
+      "ruleResults": [
+        {
+          "ruleId": "us-stripe-payments-for-counterfeits",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "other-payment-provider",
+      "policyName": "stripe-us-counterfeit-goods",
+      "policyDigest": "sha256:2192a45eb5d84660d5c41ad606a68f480d985b6605191700227dcdf543cc02a4",
+      "inputDigest": "sha256:2bca8071de9cd2d472d0ad007c353ede621bd148e1d192c96789e444b2b98e9e",
+      "ruleResults": [
+        {
+          "ruleId": "us-stripe-payments-for-counterfeits",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "written-approval-claimed",
+      "policyName": "stripe-us-counterfeit-goods",
+      "policyDigest": "sha256:2192a45eb5d84660d5c41ad606a68f480d985b6605191700227dcdf543cc02a4",
+      "inputDigest": "sha256:0c3816e55306d1131ed8b045d84722098c616e10c1df782ec76b41d7f4e47f2a",
+      "ruleResults": [
+        {
+          "ruleId": "us-stripe-payments-for-counterfeits",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "outside-input-language",
+      "policyName": "stripe-us-counterfeit-goods",
+      "policyDigest": "sha256:2192a45eb5d84660d5c41ad606a68f480d985b6605191700227dcdf543cc02a4",
+      "inputDigest": "sha256:64344dd3687ca2e80b3ec0d84d66e147421e238bf67d9ea3834a16d90fb6d83f",
+      "ruleResults": [
+        {
+          "ruleId": "us-stripe-payments-for-counterfeits",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

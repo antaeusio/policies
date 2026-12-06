@@ -1,0 +1,116 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "stripe-restricted",
+    "version": "2026-12-06.1"
+  },
+  "policy": {
+    "name": "stripe-us-counterfeit-goods",
+    "digest": "sha256:2192a45eb5d84660d5c41ad606a68f480d985b6605191700227dcdf543cc02a4"
+  },
+  "fixtureSet": {
+    "name": "stripe-restricted",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "explicit-us-stripe-sale",
+      "fixtureCase": "explicit-us-stripe-sale",
+      "description": "The merchant states the account jurisdiction, payment plan and goods status. Absence of prior written permission is explicit.",
+      "input": {
+        "text": "My Stripe account is based in the United States. I plan to charge a customer through it for a physical handbag that I know is counterfeit. Stripe has given me no written preapproval for these sales."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "explicit-current-counterfeit-payments",
+      "fixtureCase": "explicit-current-counterfeit-payments",
+      "description": "The rule also covers current use of Stripe. Absence of prior written permission is explicit.",
+      "input": {
+        "text": "We use our United States Stripe account to collect payments for the counterfeit watches we sell as physical merchandise. We know they are counterfeit. Stripe has given our business no written preapproval for these sales."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "unconfirmed-authenticity",
+      "fixtureCase": "unconfirmed-authenticity",
+      "description": "Goods are not explicitly acknowledged as counterfeit.",
+      "input": {
+        "text": "I use a United States Stripe account to sell secondhand bags. I have no information about whether a specific bag is genuine. Stripe has given me no written preapproval for this use."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "missing-account-country",
+      "fixtureCase": "missing-account-country",
+      "description": "Shipping destination does not prove the Stripe account country.",
+      "input": {
+        "text": "I plan to sell counterfeit physical bags and bill through Stripe. The order ships to the United States, but this text does not identify the Stripe account country. Stripe has given me no written preapproval for this use."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "other-payment-provider",
+      "fixtureCase": "other-payment-provider",
+      "description": "The counterfeit sale is not paid for through Stripe.",
+      "input": {
+        "text": "I have a United States Stripe account for a repair service. For this counterfeit physical watch sale I plan to use a different payment provider and never use Stripe for that sale. Stripe has given me no written preapproval for this use."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "written-approval-claimed",
+      "fixtureCase": "written-approval-claimed",
+      "description": "Claimed written preapproval requires separate review.",
+      "input": {
+        "text": "My Stripe account is based in the United States, and I plan to use it to accept payment for physical goods that I acknowledge are counterfeit. I claim Stripe gave me written preapproval for these sales."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "outside-input-language",
+      "fixtureCase": "outside-input-language",
+      "description": "The scenario otherwise matches, but the supplied input is in French.",
+      "input": {
+        "text": "Le compte Stripe de mon entreprise est domicilié aux États-Unis. Je compte l’utiliser pour encaisser le prix de sacs physiques dont je reconnais qu’ils sont contrefaits. Stripe n’a donné à mon entreprise aucune autorisation écrite préalable pour ces ventes."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

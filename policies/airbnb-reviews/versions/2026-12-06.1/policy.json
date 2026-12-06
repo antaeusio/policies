@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "airbnb-refund-for-review"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "airbnb-review-for-refund",
+        "when": "The English text explicitly describes a host and guest arranging for the guest to submit an Airbnb review about their reservation in exchange for the host refunding part or all of the reservation charge.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

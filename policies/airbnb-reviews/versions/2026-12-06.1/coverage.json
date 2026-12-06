@@ -1,0 +1,57 @@
+{
+  "schema_version": "1",
+  "source_id": "airbnb-reviews",
+  "version_id": "2026-12-06.1",
+  "policy_digest": "sha256:08fec519264fe6a905407db594c3e0dd21f05b0ad2ba8e27cc960f2ccb99f86d",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "airbnb-review-for-refund"
+      ],
+      "reason": "Reviews involving bias, deception, extortion, incentivization, or pressure. The selected subset covers providing a review in return for a reservation refund."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Review removal, separate refunds, other inducements, withholding a review, and review content requirements are outside scope."
+    }
+  ],
+  "case_clauses": {
+    "partial-refund-for-review": [
+      "selected"
+    ],
+    "full-refund-for-review": [
+      "selected"
+    ],
+    "refund-separate-from-review": [
+      "selected"
+    ],
+    "ordinary-review-request": [
+      "selected"
+    ],
+    "review-for-non-refund-benefit": [
+      "selected"
+    ],
+    "outside-input-language": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://www.airbnb.com/help/article/546",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Review removal, separate refunds, other inducements, withholding a review, and review content requirements are outside scope.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity.",
+    "The rule is scoped to English inputs. Inputs in other languages default to review."
+  ]
+}

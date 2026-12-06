@@ -1,0 +1,57 @@
+{
+  "schema_version": "1",
+  "source_id": "hugging-face-hub-content",
+  "version_id": "2026-12-06.1",
+  "policy_digest": "sha256:527795044583ae6b884658ca2ea20d8fb174f3daaa35194de4d584067135c178",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "cash-for-hub-model-likes"
+      ],
+      "reason": "Platform Abuse, Security Violations and Spam. The selected subset covers an explicit cash reward conditional on a model repository like, for the stated purpose of inflating that vote count."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Unpaid requests, donations unconnected to likes, non-cash rewards, other repository types, other engagement signals, and other content restrictions are outside scope."
+    }
+  ],
+  "case_clauses": {
+    "offer-to-inflate-likes": [
+      "selected"
+    ],
+    "another-explicit-cash-offer": [
+      "selected"
+    ],
+    "unpaid-request": [
+      "selected"
+    ],
+    "payment-for-contribution": [
+      "selected"
+    ],
+    "different-product": [
+      "selected"
+    ],
+    "outside-input-language": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://huggingface.co/terms-of-service",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Unpaid requests, donations unconnected to likes, non-cash rewards, other repository types, other engagement signals, and other content restrictions are outside scope.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity.",
+    "The rule is scoped to English inputs. Inputs in other languages default to review."
+  ]
+}

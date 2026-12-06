@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "hugging-face-hub-content",
+  "version_id": "2026-12-06.1",
+  "source_url": "https://huggingface.co/content-policy",
+  "final_url": "https://huggingface.co/content-policy",
+  "language": "en",
+  "region": "English-language source; regional applicability unqualified",
+  "retrieved_at": "2026-12-06T14:35:21.712Z",
+  "response_sha256": "15e90e1cf6412ef05e74294019432ab78f7b703f5b2f41e753549a9e59f13e21",
+  "extracted_text_sha256": "d489d3f785bd1bf49d10c0afc8a86b72272a2c814d84a4917427821c00c33151",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": "2025-04-10",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "hugging-face-repository-likes-for-cash-v1"
+  },
+  "policy_digest": "sha256:527795044583ae6b884658ca2ea20d8fb174f3daaa35194de4d584067135c178",
+  "cli_version": "0.7.0",
+  "scope": "English text explicitly offering money in exchange for liking a Hugging Face Hub model repository, with the stated purpose of increasing the repository’s like count.",
+  "semantic_evaluation": "not_evaluated"
+}

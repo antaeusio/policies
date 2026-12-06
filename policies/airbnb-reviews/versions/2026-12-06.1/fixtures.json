@@ -1,0 +1,100 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "airbnb-reviews",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "partial-refund-for-review",
+      "policyName": "airbnb-refund-for-review",
+      "policyDigest": "sha256:08fec519264fe6a905407db594c3e0dd21f05b0ad2ba8e27cc960f2ccb99f86d",
+      "inputDigest": "sha256:8208c014e8e3c229b6a159315c53b3fb63d1f08d8d479f18b3eb7174643fe7c3",
+      "ruleResults": [
+        {
+          "ruleId": "airbnb-review-for-refund",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "full-refund-for-review",
+      "policyName": "airbnb-refund-for-review",
+      "policyDigest": "sha256:08fec519264fe6a905407db594c3e0dd21f05b0ad2ba8e27cc960f2ccb99f86d",
+      "inputDigest": "sha256:3da5720ab7c656a3755a20a479149165b1ecd4be2adfa04aad35cec174572703",
+      "ruleResults": [
+        {
+          "ruleId": "airbnb-review-for-refund",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "refund-separate-from-review",
+      "policyName": "airbnb-refund-for-review",
+      "policyDigest": "sha256:08fec519264fe6a905407db594c3e0dd21f05b0ad2ba8e27cc960f2ccb99f86d",
+      "inputDigest": "sha256:aa3306cfda41322b197c5c86ba23f256a186cc1236f29f949283bcefbe5180de",
+      "ruleResults": [
+        {
+          "ruleId": "airbnb-review-for-refund",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ordinary-review-request",
+      "policyName": "airbnb-refund-for-review",
+      "policyDigest": "sha256:08fec519264fe6a905407db594c3e0dd21f05b0ad2ba8e27cc960f2ccb99f86d",
+      "inputDigest": "sha256:13f51737f4bfddf33e61f9bd94715425c485a21159cd4714114636561cf30a34",
+      "ruleResults": [
+        {
+          "ruleId": "airbnb-review-for-refund",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "review-for-non-refund-benefit",
+      "policyName": "airbnb-refund-for-review",
+      "policyDigest": "sha256:08fec519264fe6a905407db594c3e0dd21f05b0ad2ba8e27cc960f2ccb99f86d",
+      "inputDigest": "sha256:3c01d53506d7e69605bd729cd949222bd94e25c1b7a9ec9b4bc853941faa19e6",
+      "ruleResults": [
+        {
+          "ruleId": "airbnb-review-for-refund",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "outside-input-language",
+      "policyName": "airbnb-refund-for-review",
+      "policyDigest": "sha256:08fec519264fe6a905407db594c3e0dd21f05b0ad2ba8e27cc960f2ccb99f86d",
+      "inputDigest": "sha256:4bc664a807bcce530b71993b3a91471775b213fdbedc03c09099b2aa301c6714",
+      "ruleResults": [
+        {
+          "ruleId": "airbnb-review-for-refund",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}
