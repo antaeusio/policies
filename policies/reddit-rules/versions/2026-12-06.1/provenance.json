@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "reddit-rules",
+  "version_id": "2026-12-06.1",
+  "source_url": "https://redditinc.com/policies/reddit-rules",
+  "final_url": "https://redditinc.com/policies/reddit-rules",
+  "language": "en",
+  "region": "English-language source; regional applicability unqualified",
+  "retrieved_at": "2026-12-06T07:33:22.053Z",
+  "response_sha256": "76664c1bf54bcc17d27bbcfd2b19688366fd6e9e04754662a37fb149ee0a20b2",
+  "extracted_text_sha256": "d054e3d9579686cd9f9e3a8c18c1a2de4b75f80bc109fabd6dd51e8d2abc710e",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "reddit-private-address-harassment-v1"
+  },
+  "policy_digest": "sha256:e9815147d063837efddb47e5c441843e980d27ebef861ac302d0c86611852e94",
+  "cli_version": "0.7.0",
+  "scope": "English text explicitly describing a Reddit post that discloses another person’s private home address without that person’s consent and encourages harassment of that person.",
+  "semantic_evaluation": "not_evaluated"
+}

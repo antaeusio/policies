@@ -1,0 +1,53 @@
+{
+  "schema_version": "1",
+  "source_id": "gitlab-aup",
+  "version_id": "2026-12-06.1",
+  "policy_digest": "sha256:1975ce02cbe1c64c1840528c11bc624b90acf85da55e29bb10f314b04b03fdb8",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "collecting-contacts-for-unsolicited-messages"
+      ],
+      "reason": "Section 2, the information collection restriction. This subset covers collection directed at sending unsolicited messages to GitLab.com users."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Selling user data, merely sending messages, other GitLab services, and other acceptable-use clauses are outside scope."
+    }
+  ],
+  "case_clauses": {
+    "contacts-for-unrequested-pitches": [
+      "selected"
+    ],
+    "requested-update": [
+      "selected"
+    ],
+    "unclear-purpose": [
+      "selected"
+    ],
+    "other-platform": [
+      "selected"
+    ],
+    "message-without-collection": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://about.gitlab.com/terms/",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Selling user data, merely sending messages, other GitLab services, and other acceptable-use clauses are outside scope.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity."
+  ]
+}

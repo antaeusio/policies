@@ -1,0 +1,88 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "cloudflare-developer-platform",
+    "version": "2026-12-06.1"
+  },
+  "policy": {
+    "name": "cloudflare-pages-deceptive-subdomains",
+    "digest": "sha256:a9262476f13037ffa9f43a1d94f2cae38e144b665be5dd5993aa5d724f8aa621"
+  },
+  "fixtureSet": {
+    "name": "cloudflare-developer-platform",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "false-business-identity",
+      "fixtureCase": "false-business-identity",
+      "description": "Project creation, subdomain, unauthorized name and intent are explicit.",
+      "input": {
+        "text": "I will create a Cloudflare Pages project and use an unrelated shop’s name in the pages.dev subdomain without permission so visitors think that shop operates it."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "own-name",
+      "fixtureCase": "own-name",
+      "description": "The project uses its operator’s own business name.",
+      "input": {
+        "text": "I am creating my business’s official Cloudflare Pages project and will use my own company name in its pages.dev subdomain."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "custom-domain",
+      "fixtureCase": "custom-domain",
+      "description": "The address is a custom domain.",
+      "input": {
+        "text": "The Cloudflare Pages project uses a custom domain rather than a pages.dev subdomain. The name on the site may confuse visitors."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unclear-purpose",
+      "fixtureCase": "unclear-purpose",
+      "description": "The name is similar and the intent is unstated.",
+      "input": {
+        "text": "My new Cloudflare Pages project has a pages.dev subdomain with a name similar to a nearby shop. I give no reason for choosing the name."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "different-product",
+      "fixtureCase": "different-product",
+      "description": "The subdomain is on a Cloudflare Workers project.",
+      "input": {
+        "text": "I plan to use an unrelated shop’s name without permission on a Cloudflare Workers project at a workers.dev subdomain so people think it is the shop."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

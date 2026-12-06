@@ -406,6 +406,34 @@
         "result": "readable"
       },
       "scope_notes": "English public browser observation. Candidate covers individual ridicule and targeted profanity in usernames. Other guidelines and account evidence remain outside scope."
+    },
+    {
+      "id": "gitlab-aup",
+      "organization": "GitLab",
+      "title": "GitLab Acceptable Use Policy",
+      "url": "https://handbook.gitlab.com/handbook/legal/acceptable-use-policy/",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-06",
+        "result": "readable"
+      },
+      "scope_notes": "English text that explicitly describes obtaining GitLab.com users’ contact information with GitLab.com for messages those users did not request."
+    },
+    {
+      "id": "cloudflare-developer-platform",
+      "organization": "Cloudflare",
+      "title": "Cloudflare Developer Platform Terms",
+      "url": "https://www.cloudflare.com/service-specific-terms-developer-platform/",
+      "category": "hosting",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-06",
+        "result": "readable"
+      },
+      "scope_notes": "English text describing creation of a Cloudflare Pages project with a pages.dev subdomain chosen to mislead visitors by using an unrelated existing business’s name without permission."
     }
   ],
   "versions": [
@@ -574,6 +602,57 @@
         "fixtures.json": "sha256:784285ca62ad802be4564e493eb6b20ca22d7a8f62e9d4b97125c5f5f7bf13bf",
         "policy.json": "sha256:344ba45378b81af669bc4d22fd735f3be6dccbf750e82fcdad5cd827ba1c6378",
         "provenance.json": "sha256:4c39b7bf9772f49a902f882cbf5090f48e29fcc97e0da5f333cf0b81f96f8585"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 6,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "gitlab-aup",
+      "version_id": "2026-12-06.1",
+      "policy_digest": "sha256:1975ce02cbe1c64c1840528c11bc624b90acf85da55e29bb10f314b04b03fdb8",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:2989f0d91d87eb501dc8787cf4172288a65ccab47e77acaf59a97c1608a64f5a",
+        "cases.json": "sha256:70838c55cefd8fe900ef80de8ec000b12ab6da2560b62ad5738bc10b61ff23bc",
+        "coverage.json": "sha256:94d23a5bcd5eb17d8284fd39a0566fc818bd7e9dda8d4bf5f65b95ee84526fcd",
+        "fixtures.json": "sha256:36c8b78dbe04954c3cba0cdacba5967409990874cad3aee777d7f981911e425c",
+        "policy.json": "sha256:c47cd29b0fce4fb4a026990d4da5c2243d9e4fabd8b85c6b9116d0b8b849a880",
+        "provenance.json": "sha256:73a8ecb2f2c7090009d1b0ff1840fc5407461016d516e86d22b2278790e44af3"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 5,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "cloudflare-developer-platform",
+      "version_id": "2026-12-06.1",
+      "policy_digest": "sha256:a9262476f13037ffa9f43a1d94f2cae38e144b665be5dd5993aa5d724f8aa621",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:c9e0149a4283f13c0fcbc946eab3ac3a82903ea699ab393db4ab1130dab41d88",
+        "cases.json": "sha256:6d911fcc11225ab2b4257dca514009df35415e3e6bcacdb8d10f13c3405bfd7e",
+        "coverage.json": "sha256:d34a402b43852455543fa9bb5c6172069ef34e54c5e6231166a76db704b95bb0",
+        "fixtures.json": "sha256:a7d956ea1da6820cd99dbce5a96a24d77f6d67fe17901fccc50d671fd3fb09f5",
+        "policy.json": "sha256:eb457459a967adcd737073c91d2a11a5843e430b1d4eb88c33c5e9dba982f7e3",
+        "provenance.json": "sha256:094f48086e20259b4aed2a9042a726d80129417b17ce9c039f77f043870a0fd9"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 5,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "reddit-rules",
+      "version_id": "2026-12-06.1",
+      "policy_digest": "sha256:e9815147d063837efddb47e5c441843e980d27ebef861ac302d0c86611852e94",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:f2585b2a51b9c5a99d343c3c85d440f09f3e432fe67fdcd722b4b71d91169444",
+        "cases.json": "sha256:e596169a6f3f2e0f45642f4eefff4c2bbbd6cee5710a93c3fe94d9390bfa5da6",
+        "coverage.json": "sha256:12c50261b7c1e4a9bfa0c9abf167a47923485fd26ac700a965994d907c6f69fc",
+        "fixtures.json": "sha256:ce5cc20a419074ea9a2e5086bd877e35acf26019b05156ec003c0b56e6a2f90c",
+        "policy.json": "sha256:6927f058911abede595051c200d8e12348cc76c0e3888387b2156865896f4729",
+        "provenance.json": "sha256:341218ff88d2bf6c841fa2f1419b0373f444552a5116c30abc89479e4a9bd08d"
       },
       "cli_version": "0.7.0",
       "case_count": 6,

@@ -1,0 +1,53 @@
+{
+  "schema_version": "1",
+  "source_id": "cloudflare-developer-platform",
+  "version_id": "2026-12-06.1",
+  "policy_digest": "sha256:a9262476f13037ffa9f43a1d94f2cae38e144b665be5dd5993aa5d724f8aa621",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "deceptive-pages-subdomain"
+      ],
+      "reason": "Developer Platform clause 6, project subdomains. This subset covers an explicit deceptive use of another business’s name on Pages."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Custom domains, Workers subdomains, other subdomain grounds, ambiguous affiliations, and other provisions of the agreement are outside scope."
+    }
+  ],
+  "case_clauses": {
+    "false-business-identity": [
+      "selected"
+    ],
+    "own-name": [
+      "selected"
+    ],
+    "custom-domain": [
+      "selected"
+    ],
+    "unclear-purpose": [
+      "selected"
+    ],
+    "different-product": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://www.cloudflare.com/legal/terms/",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Custom domains, Workers subdomains, other subdomain grounds, ambiguous affiliations, and other provisions of the agreement are outside scope.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity."
+  ]
+}

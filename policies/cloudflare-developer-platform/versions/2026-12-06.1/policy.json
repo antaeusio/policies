@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "cloudflare-pages-deceptive-subdomains"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "deceptive-pages-subdomain",
+        "when": "The text explicitly describes creating a Cloudflare Pages project and choosing a pages.dev subdomain using an unrelated existing business’s name without its permission so visitors will believe the project is operated by that business.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

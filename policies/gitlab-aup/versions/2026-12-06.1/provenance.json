@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "gitlab-aup",
+  "version_id": "2026-12-06.1",
+  "source_url": "https://handbook.gitlab.com/handbook/legal/acceptable-use-policy/",
+  "final_url": "https://handbook.gitlab.com/handbook/legal/acceptable-use-policy/",
+  "language": "en",
+  "region": "English-language source; regional applicability unqualified",
+  "retrieved_at": "2026-12-06T07:33:21.217Z",
+  "response_sha256": "4f8dd99c0c1e1800703970262d55e9b939e6d6521021c4b3cd1b441d3088d9bb",
+  "extracted_text_sha256": "6b750b81bdf85a36bd63e70fce6d1992798869599d3d3b8549f63068cb55a33d",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "gitlab-collecting-user-contacts-v1"
+  },
+  "policy_digest": "sha256:1975ce02cbe1c64c1840528c11bc624b90acf85da55e29bb10f314b04b03fdb8",
+  "cli_version": "0.7.0",
+  "scope": "English text that explicitly describes obtaining GitLab.com users’ contact information with GitLab.com for messages those users did not request.",
+  "semantic_evaluation": "not_evaluated"
+}
