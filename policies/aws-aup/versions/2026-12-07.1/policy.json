@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "aws-unsolicited-bulk-promotional-email"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "aws-explicit-unsolicited-bulk-promotional-email",
+        "when": "The English text expressly describes using or planning to use an AWS service to send a promotional email in bulk, and says the recipients covered by the input have neither requested the promotion nor agreed to receive it. The text contains no conflicting evidence about the recipients’ request or agreement.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

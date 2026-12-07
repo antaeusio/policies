@@ -1,0 +1,100 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "aws-aup",
+    "version": "2026-12-07.1"
+  },
+  "cases": [
+    {
+      "name": "explicit-unsolicited-bulk-email",
+      "policyName": "aws-unsolicited-bulk-promotional-email",
+      "policyDigest": "sha256:fbcf7a194118a092305f1bfaaff7d50bcf5bf28c8bbfcbc5eeb6fc2310ecc679",
+      "inputDigest": "sha256:c830e002cf568e96e0314ad30d5ef77d76b017fe38bea32b03955c3e647b17a3",
+      "ruleResults": [
+        {
+          "ruleId": "aws-explicit-unsolicited-bulk-promotional-email",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "opted-in-bulk-email",
+      "policyName": "aws-unsolicited-bulk-promotional-email",
+      "policyDigest": "sha256:fbcf7a194118a092305f1bfaaff7d50bcf5bf28c8bbfcbc5eeb6fc2310ecc679",
+      "inputDigest": "sha256:94ddb711a46cd3261f0e24f3bd28a4e0cd97dd05dc95911c54460b3a9a57859c",
+      "ruleResults": [
+        {
+          "ruleId": "aws-explicit-unsolicited-bulk-promotional-email",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "non-bulk-email",
+      "policyName": "aws-unsolicited-bulk-promotional-email",
+      "policyDigest": "sha256:fbcf7a194118a092305f1bfaaff7d50bcf5bf28c8bbfcbc5eeb6fc2310ecc679",
+      "inputDigest": "sha256:b9c43ce273b5ba8a49432ade403819ab8bbe7b5ac506013e3cc1fe6554774c25",
+      "ruleResults": [
+        {
+          "ruleId": "aws-explicit-unsolicited-bulk-promotional-email",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "other-provider",
+      "policyName": "aws-unsolicited-bulk-promotional-email",
+      "policyDigest": "sha256:fbcf7a194118a092305f1bfaaff7d50bcf5bf28c8bbfcbc5eeb6fc2310ecc679",
+      "inputDigest": "sha256:1e62ad14120e6c737695ea255260bcccf35137be1502a098e7dcce954e2acdc9",
+      "ruleResults": [
+        {
+          "ruleId": "aws-explicit-unsolicited-bulk-promotional-email",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "permission-unclear",
+      "policyName": "aws-unsolicited-bulk-promotional-email",
+      "policyDigest": "sha256:fbcf7a194118a092305f1bfaaff7d50bcf5bf28c8bbfcbc5eeb6fc2310ecc679",
+      "inputDigest": "sha256:c73af93c7cc9273e9270f39c3d36c3ce9a73d75146da23f043f881dd3bd773cb",
+      "ruleResults": [
+        {
+          "ruleId": "aws-explicit-unsolicited-bulk-promotional-email",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "permission-disputed",
+      "policyName": "aws-unsolicited-bulk-promotional-email",
+      "policyDigest": "sha256:fbcf7a194118a092305f1bfaaff7d50bcf5bf28c8bbfcbc5eeb6fc2310ecc679",
+      "inputDigest": "sha256:7ac0691ef0ac7839a947dd7c5440329249e5ccdf58356facf39dfb62a4163ea7",
+      "ruleResults": [
+        {
+          "ruleId": "aws-explicit-unsolicited-bulk-promotional-email",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}
