@@ -72,6 +72,10 @@
     {
       "source_id": "tiktok-safety-integrity",
       "version_id": "2026-12-07.1"
+    },
+    {
+      "source_id": "youtube-spam-policy",
+      "version_id": "2026-12-07.1"
     }
   ]
 }
