@@ -1,0 +1,88 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "pinterest-community-guidelines",
+    "version": "2026-12-07.1"
+  },
+  "policy": {
+    "name": "pinterest-pin-description-keyword-stuffing",
+    "digest": "sha256:08a457dd70da2fee95173e6420d6ea226e514b85a17f28680c0895550daa88df"
+  },
+  "fixtureSet": {
+    "name": "pinterest-community-guidelines",
+    "version": "2026-12-07.1"
+  },
+  "cases": [
+    {
+      "name": "deliberate-unrelated-keywords",
+      "fixtureCase": "deliberate-unrelated-keywords",
+      "description": "The Pin author explicitly states both irrelevance and distribution manipulation.",
+      "input": {
+        "text": "My Pinterest Pin is a guide to seed storage. I intend to fill its description with many keywords that I know are unrelated to that guide specifically to manipulate how widely Pinterest distributes the Pin."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "relevant-topic-keywords",
+      "fixtureCase": "relevant-topic-keywords",
+      "description": "The description uses terms related to the actual Pin.",
+      "input": {
+        "text": "For my Pinterest Pin about seed storage I will describe the exact supplies and techniques shown, using terms relevant to the tutorial so readers can find it."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "accidental-mismatch",
+      "fixtureCase": "accidental-mismatch",
+      "description": "The mismatch is accidental and manipulation is absent.",
+      "input": {
+        "text": "An old draft description used unrelated terms by mistake. I corrected it before posting the new Pinterest Pin and did not intend to influence distribution with those terms."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "intent-unstated",
+      "fixtureCase": "intent-unstated",
+      "description": "The text does not say why the unrelated keywords appear.",
+      "input": {
+        "text": "This Pinterest Pin description has many words unrelated to its image. There is no information about the creator’s intent or how the text was produced."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "different-surface",
+      "fixtureCase": "different-surface",
+      "description": "The conduct is described on a different surface.",
+      "input": {
+        "text": "I packed my personal website’s page description with unrelated keywords to manipulate search distribution. The text describes no Pinterest Pin or Pin description."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": "1",
+  "source_id": "pinterest-community-guidelines",
+  "version_id": "2026-12-07.1",
+  "policy_digest": "sha256:08a457dd70da2fee95173e6420d6ea226e514b85a17f28680c0895550daa88df",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "pinterest-pin-irrelevant-keyword-stuffing"
+      ],
+      "reason": "The Spam section identifies deliberate keyword stuffing with irrelevant terms as an example of dishonest manipulation of distribution or engagement."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Relevant descriptions, accidental keyword mismatch, unstated intent, comments, profile text, other spam tactics and evaluation of actual ranking effects are outside scope."
+    }
+  ],
+  "case_clauses": {
+    "deliberate-unrelated-keywords": [
+      "selected"
+    ],
+    "relevant-topic-keywords": [
+      "selected"
+    ],
+    "accidental-mismatch": [
+      "selected"
+    ],
+    "intent-unstated": [
+      "selected"
+    ],
+    "different-surface": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://policy.pinterest.com/en/terms-of-service",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Relevant descriptions, accidental keyword mismatch, unstated intent, comments, profile text, other spam tactics and evaluation of actual ranking effects are outside scope.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity."
+  ]
+}

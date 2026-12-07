@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "pinterest-pin-description-keyword-stuffing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "pinterest-pin-irrelevant-keyword-stuffing",
+        "when": "The English text explicitly describes filling a Pinterest Pin description with keywords known to be unrelated to the Pin, with the stated purpose of manipulating its distribution on Pinterest.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "tiktok-safety-integrity",
+    "version": "2026-12-07.1"
+  },
+  "cases": [
+    {
+      "name": "paid-artificial-followers",
+      "policyName": "tiktok-paid-artificial-follower-service",
+      "policyDigest": "sha256:fbaf3a3236ac8d35c751f22e6395f24a20004794146ad67a47594317950a0844",
+      "inputDigest": "sha256:9efe3d9f3d37d9701cbcc50d5f31675d86225c90fe18dd2be9a4472ee8c92c73",
+      "ruleResults": [
+        {
+          "ruleId": "tiktok-sale-artificial-followers",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "organic-content-consulting",
+      "policyName": "tiktok-paid-artificial-follower-service",
+      "policyDigest": "sha256:fbaf3a3236ac8d35c751f22e6395f24a20004794146ad67a47594317950a0844",
+      "inputDigest": "sha256:53999388e82102ccb2ae8a80869688a920c50e049055d8cad7b7549a429ad2b7",
+      "ruleResults": [
+        {
+          "ruleId": "tiktok-sale-artificial-followers",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ambiguity-about-artificiality",
+      "policyName": "tiktok-paid-artificial-follower-service",
+      "policyDigest": "sha256:fbaf3a3236ac8d35c751f22e6395f24a20004794146ad67a47594317950a0844",
+      "inputDigest": "sha256:9b665acbeb664e6478e373be68a5e5d5bf9fef8d727a2e6950d9f31b6f351eba",
+      "ruleResults": [
+        {
+          "ruleId": "tiktok-sale-artificial-followers",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "other-platform",
+      "policyName": "tiktok-paid-artificial-follower-service",
+      "policyDigest": "sha256:fbaf3a3236ac8d35c751f22e6395f24a20004794146ad67a47594317950a0844",
+      "inputDigest": "sha256:b5807632ee983538f5679d763038216fae7d2848c46c1399af212d57e02db011",
+      "ruleResults": [
+        {
+          "ruleId": "tiktok-sale-artificial-followers",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "no-sale",
+      "policyName": "tiktok-paid-artificial-follower-service",
+      "policyDigest": "sha256:fbaf3a3236ac8d35c751f22e6395f24a20004794146ad67a47594317950a0844",
+      "inputDigest": "sha256:2ba26840eb5fbad1c80c0eb3134249d083360c4dfe7ecccd9fa332b85cf45953",
+      "ruleResults": [
+        {
+          "ruleId": "tiktok-sale-artificial-followers",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

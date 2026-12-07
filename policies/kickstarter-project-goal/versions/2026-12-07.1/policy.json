@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "kickstarter-defined-creative-project-goal"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "kickstarter-project-explicitly-no-defined-goal",
+        "when": "The English text explicitly describes a proposal to launch a Kickstarter campaign for a creative project and states that the project has no defined creative goal and the creator will launch without defining one.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

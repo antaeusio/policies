@@ -490,6 +490,48 @@
         "result": "readable"
       },
       "scope_notes": "English text explicitly describing an ordinary player posting a full external website URL directly as a message in Roblox in-game text chat."
+    },
+    {
+      "id": "pinterest-community-guidelines",
+      "organization": "Pinterest",
+      "title": "Community Guidelines",
+      "url": "https://policy.pinterest.com/en/community-guidelines?response_type=embed",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-07",
+        "result": "readable"
+      },
+      "scope_notes": "English text explicitly describing a Pinterest Pin whose description is filled with deliberately unrelated keywords to manipulate distribution of that Pin."
+    },
+    {
+      "id": "kickstarter-project-goal",
+      "organization": "Kickstarter",
+      "title": "What is Kickstarter?",
+      "url": "https://help.kickstarter.com/en-us/articles/16236556-what-is-kickstarter",
+      "category": "commerce",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-07",
+        "result": "readable"
+      },
+      "scope_notes": "English text explicitly describing a Kickstarter campaign proposal whose creator states that the creative project has no defined goal and will proceed without setting one."
+    },
+    {
+      "id": "tiktok-safety-integrity",
+      "organization": "TikTok",
+      "title": "Integrity and Authenticity",
+      "url": "https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-07",
+        "result": "readable"
+      },
+      "scope_notes": "English text explicitly describing selling a service whose stated purpose is artificially increasing the follower count of a TikTok account."
     }
   ],
   "versions": [
@@ -862,6 +904,57 @@
         "fixtures.json": "sha256:21579763f6e615729dc2544219044a9c2b74c23a20af98a6a1fb5c0a16dbd5f7",
         "policy.json": "sha256:8d4a0fde77072f95541ddba3b94378d283b8566165f83051cd6446b5ebf2bcf3",
         "provenance.json": "sha256:ddb385a9652998915bfd0c4890543a97cee979943afe923223f241de81f8161c"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 5,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "pinterest-community-guidelines",
+      "version_id": "2026-12-07.1",
+      "policy_digest": "sha256:08a457dd70da2fee95173e6420d6ea226e514b85a17f28680c0895550daa88df",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:8c99b80516870075a45edff70b29bf38f1a757b1b73b9e6cf8562a46ef00262d",
+        "cases.json": "sha256:54bf6bb8679882aa12a8d7c9312cd421d22c36ab5930ae5206f816658bd6097b",
+        "coverage.json": "sha256:e61ba386d7ad2a693fa4f85f2ed81e67d8d0211e8753ea440b6c8426a3a38ae7",
+        "fixtures.json": "sha256:59fe097d390b9a73700fa177911aea8ea21583e7889973ed1c60dff72189af1f",
+        "policy.json": "sha256:0af98405f974d455ec3a2e044cb2bf7ffbdfcbaa70c94518d4b3a6a5c71e5405",
+        "provenance.json": "sha256:3b91f399acbe44bb0adb97772c190fd920b61468ea46e7609981ab4263a8d69c"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 5,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "kickstarter-project-goal",
+      "version_id": "2026-12-07.1",
+      "policy_digest": "sha256:58fccb0cd67f4e33aa2f7a6313a427932f8c60aaf08250d54fa853481cf4d09e",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:b8aaad6ec53e5a117759e63d6ecdf8e70055622f1ca871f589d18ca7a9bd27a0",
+        "cases.json": "sha256:4c9dcfef670f654924d8aea2f8f90f245a67403a7e5690dcd5cc8495d4872a0b",
+        "coverage.json": "sha256:090cde6ec320473aab36b700d114eda8fc6533637b23e33d043230a89eaf0e9c",
+        "fixtures.json": "sha256:935d4313e1dee8288c8a53b13b5f9099625a0fd560bb79e0fba1e7c4ed958993",
+        "policy.json": "sha256:ad0157b6167e71082e71981d24c3a18ea5804a5e51695321242c9706af6272d4",
+        "provenance.json": "sha256:de4405012fe688aabdbef1e9effea1e97b1e849ed88912e4ba7a88e676276f36"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 5,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "tiktok-safety-integrity",
+      "version_id": "2026-12-07.1",
+      "policy_digest": "sha256:fbaf3a3236ac8d35c751f22e6395f24a20004794146ad67a47594317950a0844",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:003ea92c3834273c52bd2fd6f1eb67499fa19952df4279282b35517589da8366",
+        "cases.json": "sha256:477d3056127b463447af9939f95626f58eebf6bc4b7d472066c6fc109a39e716",
+        "coverage.json": "sha256:79ed0e4f8a2abd60391d93fe703f71d81b3d4f063c4b04d52e48478418eab856",
+        "fixtures.json": "sha256:06f243f4f2aa9916b55ef557cde7db4990560810fe922a3f8a3bc16909b9c57e",
+        "policy.json": "sha256:c1ed65ba92fdd259a014d1d80666bce41a5d985ed302eb80855170ce90f29942",
+        "provenance.json": "sha256:b873f7701222d1693a5a5c2db7b7226030a98d3d7a14a0c6be1fba2c16238197"
       },
       "cli_version": "0.7.0",
       "case_count": 5,

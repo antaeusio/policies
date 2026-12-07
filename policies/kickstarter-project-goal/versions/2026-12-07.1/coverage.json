@@ -1,0 +1,54 @@
+{
+  "schema_version": "1",
+  "source_id": "kickstarter-project-goal",
+  "version_id": "2026-12-07.1",
+  "policy_digest": "sha256:58fccb0cd67f4e33aa2f7a6313a427932f8c60aaf08250d54fa853481cf4d09e",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "kickstarter-project-explicitly-no-defined-goal"
+      ],
+      "reason": "The For creators section states that every project must have a defined goal. The rule addresses the creative objective expressed in the campaign proposal."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Missing description details, funding targets, fundraising deadlines, eligibility categories, originality, reward terms and platform approval are outside scope."
+    }
+  ],
+  "case_clauses": {
+    "explicitly-goal-free": [
+      "selected"
+    ],
+    "concrete-goal": [
+      "selected"
+    ],
+    "funding-goal-only-is-unclear": [
+      "selected"
+    ],
+    "still-in-preparation": [
+      "selected"
+    ],
+    "other-platform": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://www.kickstarter.com/rules/",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Missing description details, funding targets, fundraising deadlines, eligibility categories, originality, reward terms and platform approval are outside scope.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity.",
+    "The separate Kickstarter rules link was indexed but returned HTTP 403 on direct observation, and remains unresolved."
+  ]
+}

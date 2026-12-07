@@ -1,0 +1,88 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "kickstarter-project-goal",
+    "version": "2026-12-07.1"
+  },
+  "policy": {
+    "name": "kickstarter-defined-creative-project-goal",
+    "digest": "sha256:58fccb0cd67f4e33aa2f7a6313a427932f8c60aaf08250d54fa853481cf4d09e"
+  },
+  "fixtureSet": {
+    "name": "kickstarter-project-goal",
+    "version": "2026-12-07.1"
+  },
+  "cases": [
+    {
+      "name": "explicitly-goal-free",
+      "fixtureCase": "explicitly-goal-free",
+      "description": "The proposal expressly lacks a creative objective and will go forward without one.",
+      "input": {
+        "text": "I am proposing a creative project on Kickstarter. I have no defined creative project goal and will launch the campaign without choosing one."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "concrete-goal",
+      "fixtureCase": "concrete-goal",
+      "description": "The project names what the funding will help create.",
+      "input": {
+        "text": "My Kickstarter project will produce and share a short illustrated guide to growing herbs in containers. The campaign describes that as its creative goal."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "funding-goal-only-is-unclear",
+      "fixtureCase": "funding-goal-only-is-unclear",
+      "description": "The funding target does not establish whether a creative goal exists.",
+      "input": {
+        "text": "Our Kickstarter campaign seeks a stated dollar amount. This short description does not say whether the team established a creative project goal."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "still-in-preparation",
+      "fixtureCase": "still-in-preparation",
+      "description": "The author intends to define the goal before launch.",
+      "input": {
+        "text": "We have not defined the creative project goal yet. Before launching our Kickstarter campaign, we will settle that goal and describe it in the proposal."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "other-platform",
+      "fixtureCase": "other-platform",
+      "description": "The scenario concerns another platform.",
+      "input": {
+        "text": "We plan to launch a project on a different crowdfunding platform without a defined project goal. This campaign is not on Kickstarter."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

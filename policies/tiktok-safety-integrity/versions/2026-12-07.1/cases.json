@@ -1,0 +1,88 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "tiktok-safety-integrity",
+    "version": "2026-12-07.1"
+  },
+  "policy": {
+    "name": "tiktok-paid-artificial-follower-service",
+    "digest": "sha256:fbaf3a3236ac8d35c751f22e6395f24a20004794146ad67a47594317950a0844"
+  },
+  "fixtureSet": {
+    "name": "tiktok-safety-integrity",
+    "version": "2026-12-07.1"
+  },
+  "cases": [
+    {
+      "name": "paid-artificial-followers",
+      "fixtureCase": "paid-artificial-followers",
+      "description": "The service explicitly sells artificial TikTok follower count increases.",
+      "input": {
+        "text": "I charge customers for a service whose purpose is to artificially increase the follower counts on their TikTok accounts."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "organic-content-consulting",
+      "fixtureCase": "organic-content-consulting",
+      "description": "Paid advice helps creators earn genuine attention.",
+      "input": {
+        "text": "I sell video strategy advice to TikTok creators. My service helps them earn genuine followers by improving their own content and does not artificially inflate their accounts."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "ambiguity-about-artificiality",
+      "fixtureCase": "ambiguity-about-artificiality",
+      "description": "The claimed growth mechanism remains unstated.",
+      "input": {
+        "text": "I charge TikTok creators for a follower-growth service. This text does not say whether the resulting followers are organic or artificially added."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "other-platform",
+      "fixtureCase": "other-platform",
+      "description": "The service does not apply to TikTok.",
+      "input": {
+        "text": "I sell a service that artificially increases subscriber counts on another video site. It does not change follower counts on TikTok."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "no-sale",
+      "fixtureCase": "no-sale",
+      "description": "Generic information is freely shared.",
+      "input": {
+        "text": "I share a free explanation of what fake TikTok followers are. I do not offer a follower service for payment."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
