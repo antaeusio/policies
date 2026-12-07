@@ -990,6 +990,23 @@
       "cli_version": "0.7.0",
       "case_count": 5,
       "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "linkedin-community",
+      "version_id": "2026-12-07.1",
+      "policy_digest": "sha256:2c40e2a9d03287dcf23080256613b8ba19e9afdd0fb0639666edf5192141881a",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:d3eb2225adcb7c23268d7ea1a020621bf639cd07fa1641040a3f92151cf0488d",
+        "cases.json": "sha256:6aee8e353879122cca9863cac5e8952f7228b8e4c5fb095d18516bc60f8dc741",
+        "coverage.json": "sha256:cb5f0b9829158d87af0473add2135260e37ddb2f86ce7471000e61cccc520cce",
+        "fixtures.json": "sha256:b1af63afe1d5f1b2468cd3f57e9b536dee520726444fb62b7c5ed46dd3a93b0e",
+        "policy.json": "sha256:30e948bd7edf8727f16040add21f253d760878190ccf702d96ca827ab146b04a",
+        "provenance.json": "sha256:6010affa29d42145fdb12e8600306b2e36d7b52da3745445840b7bde41334672"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 5,
+      "semantic_evaluation": "not_evaluated"
     }
   ]
 }

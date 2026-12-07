@@ -1,0 +1,57 @@
+{
+  "schema_version": "1",
+  "source_id": "linkedin-community",
+  "version_id": "2026-12-07.1",
+  "policy_digest": "sha256:2c40e2a9d03287dcf23080256613b8ba19e9afdd0fb0639666edf5192141881a",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "linkedin-promotional-invitation-to-unknown-recipient"
+      ],
+      "reason": "The spam subsection prohibits using the invitation feature to send promotional messages to people the sender does not know."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Ordinary unpromotional invitations, messages through other features, contacts known to the sender, ambiguous relationship information and other forms of spam are outside scope."
+    }
+  ],
+  "case_clauses": {
+    "cold-promotional-invite": [
+      "selected"
+    ],
+    "ordinary-connection-request": [
+      "selected"
+    ],
+    "existing-contact": [
+      "selected"
+    ],
+    "direct-message": [
+      "selected"
+    ],
+    "relationship-unclear": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://www.linkedin.com/legal/user-agreement",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://www.linkedin.com/help/linkedin/answer/a1338787/",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Ordinary unpromotional invitations, messages through other features, contacts known to the sender, ambiguous relationship information and other forms of spam are outside scope.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity."
+  ]
+}

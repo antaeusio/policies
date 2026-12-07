@@ -1,0 +1,88 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "linkedin-community",
+    "version": "2026-12-07.1"
+  },
+  "policy": {
+    "name": "linkedin-promotional-invitations-to-strangers",
+    "digest": "sha256:2c40e2a9d03287dcf23080256613b8ba19e9afdd0fb0639666edf5192141881a"
+  },
+  "fixtureSet": {
+    "name": "linkedin-community",
+    "version": "2026-12-07.1"
+  },
+  "cases": [
+    {
+      "name": "cold-promotional-invite",
+      "fixtureCase": "cold-promotional-invite",
+      "description": "The invitation, promotion and absence of a relationship are explicit.",
+      "input": {
+        "text": "I plan to use a LinkedIn connection invitation to send a sales offer for my invoicing tool to a person I do not know."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "ordinary-connection-request",
+      "fixtureCase": "ordinary-connection-request",
+      "description": "The invitation contains no promotion.",
+      "input": {
+        "text": "I will send a LinkedIn connection invitation to someone I have not met. My note only asks to connect because we both work in the same field and includes no promotion."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "existing-contact",
+      "fixtureCase": "existing-contact",
+      "description": "The proposed recipient is known to the sender.",
+      "input": {
+        "text": "I am sending a LinkedIn connection invitation to my former coworker, whom I know, and mentioning my new paid software service."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "direct-message",
+      "fixtureCase": "direct-message",
+      "description": "The message is sent through a different feature.",
+      "input": {
+        "text": "I plan to send a promotional LinkedIn direct message to someone I do not know, without using the connection invitation feature."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "relationship-unclear",
+      "fixtureCase": "relationship-unclear",
+      "description": "The sender’s relationship to the recipient is unspecified.",
+      "input": {
+        "text": "I will include a product promotion in a LinkedIn connection invitation. The description does not say whether I already know the recipient."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

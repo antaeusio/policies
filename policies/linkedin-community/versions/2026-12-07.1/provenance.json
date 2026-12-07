@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "linkedin-community",
+  "version_id": "2026-12-07.1",
+  "source_url": "https://www.linkedin.com/legal/professional-community-policies",
+  "final_url": "https://www.linkedin.com/legal/professional-community-policies",
+  "language": "en",
+  "region": "English-language source; regional applicability unqualified",
+  "retrieved_at": "2026-12-07T18:03:39.087Z",
+  "response_sha256": "1b9f4a547bb2d9b13eb40ad7d374ea570f1a9a84e87820af914dc53d3eea4e0d",
+  "extracted_text_sha256": "b87c188ee6b3ca2b4df440c04eb64682b8d71fefbe836f51ab81c893df2f0c03",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "linkedin-promotional-invitations-to-strangers-v1"
+  },
+  "policy_digest": "sha256:2c40e2a9d03287dcf23080256613b8ba19e9afdd0fb0639666edf5192141881a",
+  "cli_version": "0.7.0",
+  "scope": "English text explicitly describing someone using LinkedIn’s connection invitation feature to send a promotional message to a recipient they do not know.",
+  "semantic_evaluation": "not_evaluated"
+}
