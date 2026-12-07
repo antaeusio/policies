@@ -462,6 +462,34 @@
         "result": "readable"
       },
       "scope_notes": "English text explicitly offering money in exchange for liking a Hugging Face Hub model repository, with the stated purpose of increasing the repository’s like count."
+    },
+    {
+      "id": "spotify-creators-custom-urls",
+      "organization": "Spotify",
+      "title": "Customizing your show profile URL",
+      "url": "https://support.spotify.com/us/creators/article/customing-your-show-profile-url/",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-07",
+        "result": "readable"
+      },
+      "scope_notes": "English text explicitly describing the use of a custom Spotify for Creators show profile URL to impersonate a different creator without authorization for a show hosted with Spotify. Source is the US English help page."
+    },
+    {
+      "id": "roblox-community-standards",
+      "organization": "Roblox",
+      "title": "Community Standards",
+      "url": "https://about.roblox.com/community-standards",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-07",
+        "result": "readable"
+      },
+      "scope_notes": "English text explicitly describing an ordinary player posting a full external website URL directly as a message in Roblox in-game text chat."
     }
   ],
   "versions": [
@@ -783,6 +811,57 @@
         "fixtures.json": "sha256:7b383da244d7a9e8b32327e5ff2781c19256b95cc36819fd72026811c98d83b9",
         "policy.json": "sha256:c0267e6aeea271b9dd2d1be167f03577ed9ae5b9c028ac80dad16f6decd0b6d9",
         "provenance.json": "sha256:8860e10922346af069cae183dbaa68fef480f33e90ab6cea61d7aa7240be2a0a"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 5,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "netlify-aup",
+      "version_id": "2026-12-07.1",
+      "policy_digest": "sha256:8aeba145833b94f59884d6e23aeea510d24d3af8b319f251faa83644e9a9a945",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:adcbd886c5898ed198dc6e81f726cca0dac67ea68d6e8b22609f67c3f4d95c6f",
+        "cases.json": "sha256:f52f4f4d6cde72aba5d993d58f3a91887b1607cda3458042fa66aff7bae00fbd",
+        "coverage.json": "sha256:0eeb46e8ec44d12ecc509678cd0ff20c28c130c478fb3dd2ea5a0d1379db6db7",
+        "fixtures.json": "sha256:3096d7ec153fd2681591dd61bb6cec6cb5b7c76ff532a667c75fbce4fc3fc5f8",
+        "policy.json": "sha256:c32fe30a7d52631dbfc3bb5cbe5078feaf838952072d82d46ed5030274272b16",
+        "provenance.json": "sha256:27a8f8448a60ac49f053d5dde6d00c6cc790c3b082b2eab6de4d3cd7f681f666"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 5,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "spotify-creators-custom-urls",
+      "version_id": "2026-12-07.1",
+      "policy_digest": "sha256:9ab7b0c790a99f5b78021751b12f9d030c445d7dca4524d91904d8748a915264",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:a8c5829ee4ff8cc2f8a243c327f6be33bbf0ebf48f4352d81e959a4560bf8915",
+        "cases.json": "sha256:70b0a6e5a219b49cbd3665535e21305567091d1ffcfb0bd14204e02b5e18356c",
+        "coverage.json": "sha256:6abddfa9f1b135f8cbe00bebb24b30a6499ee9c5971614c4ba8e744dfe048232",
+        "fixtures.json": "sha256:7718728e02a4b63abc8efe9bd4977fd8063ded1f085ee0d1dda537ac0be219f5",
+        "policy.json": "sha256:56b5ff9e41b9232a62441a99f7dba88867cb979881531be44268c6c07de95ca9",
+        "provenance.json": "sha256:e59ff2a812b19deb47675fb8219d0a3691de93082c7adb519a2e69d22b66b59e"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 5,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "roblox-community-standards",
+      "version_id": "2026-12-07.1",
+      "policy_digest": "sha256:fc890ff06451bde2feaf7866e62ccd29574f68c09a355554046e3c1ba84b5f31",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:b9e878e5ee7350c2d813ad6d057a143e226dc50035ce4c6ae30f22456b05cd75",
+        "cases.json": "sha256:2ee42b4389d5b4ca93b01fbab2b4a0c8ba32c033c985f7ea9f19fde3eaa9aa13",
+        "coverage.json": "sha256:103638d7e88cc8672db2d64081416c2bd9ef1771e4dd0499cb9d571cd672dae6",
+        "fixtures.json": "sha256:21579763f6e615729dc2544219044a9c2b74c23a20af98a6a1fb5c0a16dbd5f7",
+        "policy.json": "sha256:8d4a0fde77072f95541ddba3b94378d283b8566165f83051cd6446b5ebf2bcf3",
+        "provenance.json": "sha256:ddb385a9652998915bfd0c4890543a97cee979943afe923223f241de81f8161c"
       },
       "cli_version": "0.7.0",
       "case_count": 5,

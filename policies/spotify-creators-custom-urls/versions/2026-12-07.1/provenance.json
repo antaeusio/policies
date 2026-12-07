@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "spotify-creators-custom-urls",
+  "version_id": "2026-12-07.1",
+  "source_url": "https://support.spotify.com/us/creators/article/customing-your-show-profile-url/",
+  "final_url": "https://support.spotify.com/us/creators/article/customing-your-show-profile-url/",
+  "language": "en",
+  "region": "United States English help page; applicability beyond that locale unqualified",
+  "retrieved_at": "2026-12-07T07:08:28.946Z",
+  "response_sha256": "6f22fecaacd862493bf2a3c2156a71a527e1b834c127c3eaea82addbb0de6e57",
+  "extracted_text_sha256": "471fde57438415cbbddc94ae949146746ba3aabcaf1c1524276e78f9b130a81e",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "spotify-creators-custom-url-impersonation-v1"
+  },
+  "policy_digest": "sha256:9ab7b0c790a99f5b78021751b12f9d030c445d7dca4524d91904d8748a915264",
+  "cli_version": "0.7.0",
+  "scope": "English text explicitly describing the use of a custom Spotify for Creators show profile URL to impersonate a different creator without authorization for a show hosted with Spotify. Source is the US English help page.",
+  "semantic_evaluation": "not_evaluated"
+}

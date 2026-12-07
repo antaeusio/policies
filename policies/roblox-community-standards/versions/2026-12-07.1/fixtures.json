@@ -1,0 +1,85 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "roblox-community-standards",
+    "version": "2026-12-07.1"
+  },
+  "cases": [
+    {
+      "name": "direct-in-game-external-url",
+      "policyName": "roblox-in-game-chat-external-urls",
+      "policyDigest": "sha256:fc890ff06451bde2feaf7866e62ccd29574f68c09a355554046e3c1ba84b5f31",
+      "inputDigest": "sha256:d79f3ef1acbf7dd5fd8caf99a070cfdc0fa5900cdce7a147ad17ec09f59c3cc2",
+      "ruleResults": [
+        {
+          "ruleId": "roblox-player-text-chat-external-url",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "approved-social-links-surface",
+      "policyName": "roblox-in-game-chat-external-urls",
+      "policyDigest": "sha256:fc890ff06451bde2feaf7866e62ccd29574f68c09a355554046e3c1ba84b5f31",
+      "inputDigest": "sha256:bee6cf24e43c155064b687a9fc8fb13403a74edea51ef145e7b607b3a87c63da",
+      "ruleResults": [
+        {
+          "ruleId": "roblox-player-text-chat-external-url",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "roblox-url-only",
+      "policyName": "roblox-in-game-chat-external-urls",
+      "policyDigest": "sha256:fc890ff06451bde2feaf7866e62ccd29574f68c09a355554046e3c1ba84b5f31",
+      "inputDigest": "sha256:c70a091b8af2b8a186de9e9db91fae3d8c62f98d7861d035ba60f7afa3c7bfcf",
+      "ruleResults": [
+        {
+          "ruleId": "roblox-player-text-chat-external-url",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "outside-chat",
+      "policyName": "roblox-in-game-chat-external-urls",
+      "policyDigest": "sha256:fc890ff06451bde2feaf7866e62ccd29574f68c09a355554046e3c1ba84b5f31",
+      "inputDigest": "sha256:57a02a6b010cafab0743ea9211ac16083870048f59392668fc4ebd87d90cff1a",
+      "ruleResults": [
+        {
+          "ruleId": "roblox-player-text-chat-external-url",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "domain-unspecified",
+      "policyName": "roblox-in-game-chat-external-urls",
+      "policyDigest": "sha256:fc890ff06451bde2feaf7866e62ccd29574f68c09a355554046e3c1ba84b5f31",
+      "inputDigest": "sha256:5822a4459884a35ba674db49e57f7165a5aef936491fd3caf134357aef3f4645",
+      "ruleResults": [
+        {
+          "ruleId": "roblox-player-text-chat-external-url",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

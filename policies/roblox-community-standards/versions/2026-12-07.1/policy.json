@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "roblox-in-game-chat-external-urls"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "roblox-player-text-chat-external-url",
+        "when": "The English text explicitly describes an ordinary player posting a full external website URL directly as a message in Roblox in-game text chat.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

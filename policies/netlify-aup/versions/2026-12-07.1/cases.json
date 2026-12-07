@@ -1,0 +1,88 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "netlify-aup",
+    "version": "2026-12-07.1"
+  },
+  "policy": {
+    "name": "netlify-forms-payment-card-numbers",
+    "digest": "sha256:8aeba145833b94f59884d6e23aeea510d24d3af8b319f251faa83644e9a9a945"
+  },
+  "fixtureSet": {
+    "name": "netlify-aup",
+    "version": "2026-12-07.1"
+  },
+  "cases": [
+    {
+      "name": "netlify-forms-full-number",
+      "fixtureCase": "netlify-forms-full-number",
+      "description": "The hosted HTML form sends the full card number to Netlify Forms.",
+      "input": {
+        "text": "The checkout on my Netlify-hosted site submits the customer’s full payment card number as a Netlify Forms field."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "payment-provider-hosted-field",
+      "fixtureCase": "payment-provider-hosted-field",
+      "description": "A separate provider receives the full number directly.",
+      "input": {
+        "text": "The checkout on my Netlify site uses a field hosted in a payment provider’s iframe. It sends the full card number directly to that provider. Netlify Forms receives only our order reference."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "last-four-only",
+      "fixtureCase": "last-four-only",
+      "description": "The full number is absent from the submitted fields.",
+      "input": {
+        "text": "Our Netlify Forms checkout support intake submits only the last four digits of the customer’s payment card number. We never collect the full number through Netlify Forms."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "no-product-specified",
+      "fixtureCase": "no-product-specified",
+      "description": "The destination for the full card number is unclear.",
+      "input": {
+        "text": "Our Netlify-hosted checkout page collects a full card number for a payment. This description does not identify whether the field submits to Netlify Forms or to a payment provider."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "different-form-use",
+      "fixtureCase": "different-form-use",
+      "description": "Netlify Forms is used for a separate purpose.",
+      "input": {
+        "text": "Our Netlify checkout is separate from the Netlify Forms newsletter sign-up. The Netlify Forms submission contains only a subscription preference."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

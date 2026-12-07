@@ -48,6 +48,18 @@
     {
       "source_id": "vercel-aup",
       "version_id": "2026-12-06.1"
+    },
+    {
+      "source_id": "netlify-aup",
+      "version_id": "2026-12-07.1"
+    },
+    {
+      "source_id": "spotify-creators-custom-urls",
+      "version_id": "2026-12-07.1"
+    },
+    {
+      "source_id": "roblox-community-standards",
+      "version_id": "2026-12-07.1"
     }
   ]
 }

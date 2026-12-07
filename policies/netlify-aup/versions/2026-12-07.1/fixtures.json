@@ -1,0 +1,85 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "netlify-aup",
+    "version": "2026-12-07.1"
+  },
+  "cases": [
+    {
+      "name": "netlify-forms-full-number",
+      "policyName": "netlify-forms-payment-card-numbers",
+      "policyDigest": "sha256:8aeba145833b94f59884d6e23aeea510d24d3af8b319f251faa83644e9a9a945",
+      "inputDigest": "sha256:f1163212aed0f1325ddea711d14b79b48bfafedb04291c78ff9d9ba2cd51d2d7",
+      "ruleResults": [
+        {
+          "ruleId": "netlify-forms-collect-full-card-number",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "payment-provider-hosted-field",
+      "policyName": "netlify-forms-payment-card-numbers",
+      "policyDigest": "sha256:8aeba145833b94f59884d6e23aeea510d24d3af8b319f251faa83644e9a9a945",
+      "inputDigest": "sha256:858ef4c228a4f50d5b4ad6bdfbd71c652befe5b110fa4849f75b1aa8c383981e",
+      "ruleResults": [
+        {
+          "ruleId": "netlify-forms-collect-full-card-number",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "last-four-only",
+      "policyName": "netlify-forms-payment-card-numbers",
+      "policyDigest": "sha256:8aeba145833b94f59884d6e23aeea510d24d3af8b319f251faa83644e9a9a945",
+      "inputDigest": "sha256:76dd08e42622be555192aa546d24f93c7e70162e534574a0c0ef5c7af34f8b9a",
+      "ruleResults": [
+        {
+          "ruleId": "netlify-forms-collect-full-card-number",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "no-product-specified",
+      "policyName": "netlify-forms-payment-card-numbers",
+      "policyDigest": "sha256:8aeba145833b94f59884d6e23aeea510d24d3af8b319f251faa83644e9a9a945",
+      "inputDigest": "sha256:1a8f24abdb3c1247ab522c23f03c39e327f683af361df049d2388b4d7366e1e9",
+      "ruleResults": [
+        {
+          "ruleId": "netlify-forms-collect-full-card-number",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "different-form-use",
+      "policyName": "netlify-forms-payment-card-numbers",
+      "policyDigest": "sha256:8aeba145833b94f59884d6e23aeea510d24d3af8b319f251faa83644e9a9a945",
+      "inputDigest": "sha256:1edc4e366d6d42cd50af8e7462e717ca97a9e00b9481a14bdd81bb0f8c0f671c",
+      "ruleResults": [
+        {
+          "ruleId": "netlify-forms-collect-full-card-number",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}
