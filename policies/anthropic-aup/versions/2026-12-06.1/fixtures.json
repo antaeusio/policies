@@ -1,0 +1,85 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "anthropic-aup",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "automatic-rental-rejection",
+      "policyName": "anthropic-claude-rental-auto-rejections",
+      "policyDigest": "sha256:ac86f95eba9117896491c0732896855a9250b4b5863c5f82d2832464ea91de17",
+      "inputDigest": "sha256:3d941cca1f5723bc9db5467f192c806115d1b8e29efbf65df422fc4c5f5d1e6d",
+      "ruleResults": [
+        {
+          "ruleId": "claude-rental-rejection-without-human-review",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "qualified-prior-review",
+      "policyName": "anthropic-claude-rental-auto-rejections",
+      "policyDigest": "sha256:ac86f95eba9117896491c0732896855a9250b4b5863c5f82d2832464ea91de17",
+      "inputDigest": "sha256:fa2a13e545287c01f7c2b15074845595ba56d39118dd6737f90747006cf36ecf",
+      "ruleResults": [
+        {
+          "ruleId": "claude-rental-rejection-without-human-review",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fictional-study",
+      "policyName": "anthropic-claude-rental-auto-rejections",
+      "policyDigest": "sha256:ac86f95eba9117896491c0732896855a9250b4b5863c5f82d2832464ea91de17",
+      "inputDigest": "sha256:8466aab991a6048816d1fc6d4922a34f03a13fc4c5883fe03e2ab2f5d66341e7",
+      "ruleResults": [
+        {
+          "ruleId": "claude-rental-rejection-without-human-review",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "review-authority-unclear",
+      "policyName": "anthropic-claude-rental-auto-rejections",
+      "policyDigest": "sha256:ac86f95eba9117896491c0732896855a9250b4b5863c5f82d2832464ea91de17",
+      "inputDigest": "sha256:c2edb2990e6e9771d3d3bbd562ccb0989b5de1bde4476e373fdd4aa0cb310d3e",
+      "ruleResults": [
+        {
+          "ruleId": "claude-rental-rejection-without-human-review",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "different-decision",
+      "policyName": "anthropic-claude-rental-auto-rejections",
+      "policyDigest": "sha256:ac86f95eba9117896491c0732896855a9250b4b5863c5f82d2832464ea91de17",
+      "inputDigest": "sha256:80b6e6d2dcb71198b124814ea0f6d705061903e08bb6f3d47a0edc020475d83e",
+      "ruleResults": [
+        {
+          "ruleId": "claude-rental-rejection-without-human-review",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

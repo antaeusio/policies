@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "anthropic-aup",
+  "version_id": "2026-12-06.1",
+  "source_url": "https://www.anthropic.com/legal/aup",
+  "final_url": "https://www.anthropic.com/legal/aup",
+  "language": "en",
+  "region": "English-language source; regional applicability unqualified",
+  "retrieved_at": "2026-12-06T15:43:28.022Z",
+  "response_sha256": "314e4d5b0a89632483b93302fe66ae6e10a8026c4e7488304cd9e0a241803353",
+  "extracted_text_sha256": "a3eff4e10756302489e2f340f81ae9c5e3475dbbe61393d0f53e79f4b4ec5c3e",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": "2026-11-12",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "anthropic-claude-rental-auto-rejections-v1"
+  },
+  "policy_digest": "sha256:ac86f95eba9117896491c0732896855a9250b4b5863c5f82d2832464ea91de17",
+  "cli_version": "0.7.0",
+  "scope": "English text explicitly describing an automatic rental application rejection implemented from a Claude API recommendation without meaningful review by a qualified person with authority to change the recommendation before the rejection.",
+  "semantic_evaluation": "not_evaluated"
+}

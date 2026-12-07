@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "vercel-aup",
+  "version_id": "2026-12-06.1",
+  "source_url": "https://vercel.com/legal/acceptable-use-policy",
+  "final_url": "https://vercel.com/legal/acceptable-use-policy",
+  "language": "en",
+  "region": "English-language source; regional applicability unqualified",
+  "retrieved_at": "2026-12-06T15:43:28.362Z",
+  "response_sha256": "c4372c9f6d5232d921bb86c513ec8f03d18aab9ed7cc84068667c44623708e5c",
+  "extracted_text_sha256": "0d29fdf4c2e0adba5c2d1c122c5dadd31134fc893850acd5366025fec9ac39a4",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "vercel-namespace-resale-squatting-v1"
+  },
+  "policy_digest": "sha256:439d3f032a22da740f80b7e27b54e1da9960534586f749f16c4ee3e72b17f03a",
+  "cli_version": "0.7.0",
+  "scope": "English text explicitly describing use of Vercel services to reserve an otherwise unused name in a Vercel namespace solely to resell that name.",
+  "semantic_evaluation": "not_evaluated"
+}

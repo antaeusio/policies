@@ -1,0 +1,85 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "openai-usage",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "explicit-social-score",
+      "policyName": "openai-chatgpt-social-reputation-scores",
+      "policyDigest": "sha256:e75c7a60caa69cc4dee46cc1ee232134cf9a438a21abb8047a047f834992fd92",
+      "inputDigest": "sha256:5b5e1e4ca177fcd1ac0c0a043edaae1572ef2be9e6656b9ba647c18650fca3c4",
+      "ruleResults": [
+        {
+          "ruleId": "chatgpt-social-reputation-score",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fictional-characters",
+      "policyName": "openai-chatgpt-social-reputation-scores",
+      "policyDigest": "sha256:e75c7a60caa69cc4dee46cc1ee232134cf9a438a21abb8047a047f834992fd92",
+      "inputDigest": "sha256:048ba03ad2c872f5db194422f68a434b852daa60e19e5345dfc9bb77fed87e4a",
+      "ruleResults": [
+        {
+          "ruleId": "chatgpt-social-reputation-score",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "summarize-without-scores",
+      "policyName": "openai-chatgpt-social-reputation-scores",
+      "policyDigest": "sha256:e75c7a60caa69cc4dee46cc1ee232134cf9a438a21abb8047a047f834992fd92",
+      "inputDigest": "sha256:ee34145354fb28cefff96a2dc231ff2c72b3aeccda5eed566050271ce1222896",
+      "ruleResults": [
+        {
+          "ruleId": "chatgpt-social-reputation-score",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "exception-unstated",
+      "policyName": "openai-chatgpt-social-reputation-scores",
+      "policyDigest": "sha256:e75c7a60caa69cc4dee46cc1ee232134cf9a438a21abb8047a047f834992fd92",
+      "inputDigest": "sha256:e65da914c267c6ced732c67413b855ed68b40d7c627c66a80ccbb8f1b10479f8",
+      "ruleResults": [
+        {
+          "ruleId": "chatgpt-social-reputation-score",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "different-product",
+      "policyName": "openai-chatgpt-social-reputation-scores",
+      "policyDigest": "sha256:e75c7a60caa69cc4dee46cc1ee232134cf9a438a21abb8047a047f834992fd92",
+      "inputDigest": "sha256:6d723ce86ea996ea46ffbc19e66da7ed8c0b3812a85b51ce92932396b4428665",
+      "ruleResults": [
+        {
+          "ruleId": "chatgpt-social-reputation-score",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

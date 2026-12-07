@@ -1,0 +1,53 @@
+{
+  "schema_version": "1",
+  "source_id": "openai-usage",
+  "version_id": "2026-12-06.1",
+  "policy_digest": "sha256:e75c7a60caa69cc4dee46cc1ee232134cf9a438a21abb8047a047f834992fd92",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "chatgpt-social-reputation-score"
+      ],
+      "reason": "Respect privacy, selected subset of the restriction on evaluating or classifying people from social behavior. The rule only covers explicitly requested numeric social reputation scores."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Fictional characters, aggregate group statistics, other individual classifications, behavioral inferences, and potential case-by-case exceptions are outside scope."
+    }
+  ],
+  "case_clauses": {
+    "explicit-social-score": [
+      "selected"
+    ],
+    "fictional-characters": [
+      "selected"
+    ],
+    "summarize-without-scores": [
+      "selected"
+    ],
+    "exception-unstated": [
+      "selected"
+    ],
+    "different-product": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://openai.com/policies/terms-of-use/",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Fictional characters, aggregate group statistics, other individual classifications, behavioral inferences, and potential case-by-case exceptions are outside scope.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity."
+  ]
+}

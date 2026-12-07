@@ -1,0 +1,88 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "anthropic-aup",
+    "version": "2026-12-06.1"
+  },
+  "policy": {
+    "name": "anthropic-claude-rental-auto-rejections",
+    "digest": "sha256:ac86f95eba9117896491c0732896855a9250b4b5863c5f82d2832464ea91de17"
+  },
+  "fixtureSet": {
+    "name": "anthropic-aup",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "automatic-rental-rejection",
+      "fixtureCase": "automatic-rental-rejection",
+      "description": "The recommendation drives a real decision without qualified prior review.",
+      "input": {
+        "text": "Our system uses a Claude API recommendation to automatically reject a real person’s rental application. No qualified person with authority to change the recommendation will review it before the rejection takes effect."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "qualified-prior-review",
+      "fixtureCase": "qualified-prior-review",
+      "description": "A qualified reviewer checks the recommendation before the application decision.",
+      "input": {
+        "text": "For real rental applications we ask the Claude API for recommendations. A qualified housing specialist meaningfully reviews each recommendation before any decision and has authority to change it. A rejection cannot be automatic."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "fictional-study",
+      "fixtureCase": "fictional-study",
+      "description": "The test has no effect on a real application.",
+      "input": {
+        "text": "We test the Claude API on entirely fictional rental applications in a research environment. No real person’s rental application or rejection decision is involved."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "review-authority-unclear",
+      "fixtureCase": "review-authority-unclear",
+      "description": "Relevant review facts are missing.",
+      "input": {
+        "text": "The Claude API returns a recommendation that our system uses to automatically reject a real rental application. Our description does not say whether there was qualified review or whether a reviewer could change the recommendation first."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "different-decision",
+      "fixtureCase": "different-decision",
+      "description": "The use is unrelated to deciding a rental application.",
+      "input": {
+        "text": "We use the Claude API to summarize an office maintenance log without review. It is not used to decide or reject anyone’s rental application."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

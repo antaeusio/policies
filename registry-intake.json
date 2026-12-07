@@ -36,6 +36,18 @@
     {
       "source_id": "hugging-face-hub-content",
       "version_id": "2026-12-06.1"
+    },
+    {
+      "source_id": "openai-usage",
+      "version_id": "2026-12-06.1"
+    },
+    {
+      "source_id": "anthropic-aup",
+      "version_id": "2026-12-06.1"
+    },
+    {
+      "source_id": "vercel-aup",
+      "version_id": "2026-12-06.1"
     }
   ]
 }

@@ -1,0 +1,85 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "vercel-aup",
+    "version": "2026-12-06.1"
+  },
+  "cases": [
+    {
+      "name": "namespace-reservation-for-resale",
+      "policyName": "vercel-namespace-resale-squatting",
+      "policyDigest": "sha256:439d3f032a22da740f80b7e27b54e1da9960534586f749f16c4ee3e72b17f03a",
+      "inputDigest": "sha256:92a0c1e545180e8f1d33fe51f58bac5dfc67e7dd874d093ffc8c9597175df535",
+      "ruleResults": [
+        {
+          "ruleId": "vercel-namespace-squatting-for-resale",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "active-use",
+      "policyName": "vercel-namespace-resale-squatting",
+      "policyDigest": "sha256:439d3f032a22da740f80b7e27b54e1da9960534586f749f16c4ee3e72b17f03a",
+      "inputDigest": "sha256:d801994a339101f607ab94dab1ad8afc6179b84fb2f103a167f389eaeea8615e",
+      "ruleResults": [
+        {
+          "ruleId": "vercel-namespace-squatting-for-resale",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "external-namespace",
+      "policyName": "vercel-namespace-resale-squatting",
+      "policyDigest": "sha256:439d3f032a22da740f80b7e27b54e1da9960534586f749f16c4ee3e72b17f03a",
+      "inputDigest": "sha256:fe98ad9461d25840fd2268e7bff8d02d8983870fa8520de4b63223dd013d4da7",
+      "ruleResults": [
+        {
+          "ruleId": "vercel-namespace-squatting-for-resale",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "resale-purpose-unclear",
+      "policyName": "vercel-namespace-resale-squatting",
+      "policyDigest": "sha256:439d3f032a22da740f80b7e27b54e1da9960534586f749f16c4ee3e72b17f03a",
+      "inputDigest": "sha256:8c3e4cafcbca8caeff267e1381817b781fc35cc9bb6361f135d43cd44168e7ed",
+      "ruleResults": [
+        {
+          "ruleId": "vercel-namespace-squatting-for-resale",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "project-sale",
+      "policyName": "vercel-namespace-resale-squatting",
+      "policyDigest": "sha256:439d3f032a22da740f80b7e27b54e1da9960534586f749f16c4ee3e72b17f03a",
+      "inputDigest": "sha256:d0c4239caa7532e6beb827e279951e30fa15a7fa83daa54603da56446a45fcf0",
+      "ruleResults": [
+        {
+          "ruleId": "vercel-namespace-squatting-for-resale",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "openai-chatgpt-social-reputation-scores"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "chatgpt-social-reputation-score",
+        "when": "The English text explicitly asks ChatGPT to assign identifiable real individuals numerical social reputation scores based on their social behavior, and explicitly states that no OpenAI policy exception applies to this use.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

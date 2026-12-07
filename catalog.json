@@ -736,6 +736,57 @@
       "cli_version": "0.7.0",
       "case_count": 6,
       "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "openai-usage",
+      "version_id": "2026-12-06.1",
+      "policy_digest": "sha256:e75c7a60caa69cc4dee46cc1ee232134cf9a438a21abb8047a047f834992fd92",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:3f90c7dafeb3451254e791b3820a044c83e0df7839f1c014414786485da0cf1b",
+        "cases.json": "sha256:504033ae6d56ef4a2e28257527584bea36f0fcbb3422fc09284e92039f79c0f8",
+        "coverage.json": "sha256:5000c4ab592083dfcdd0fa9d7ed3f0a02c8bfc1fbbfab0ec4e3c39ea87610aed",
+        "fixtures.json": "sha256:5fe770cdb182194433ab552f98b6555efbf4971c20f723faa6968d7914c571fb",
+        "policy.json": "sha256:99527ed919d6422045a3d85e726c3f22e772872161669c601e321687e0c5a1db",
+        "provenance.json": "sha256:8b0a235d71f55373d818f39e609f571fb29d598d5003116fa39a2926b4277608"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 5,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "anthropic-aup",
+      "version_id": "2026-12-06.1",
+      "policy_digest": "sha256:ac86f95eba9117896491c0732896855a9250b4b5863c5f82d2832464ea91de17",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:76115457572aa6ca28b2a16c7d58f610a0a45951e4ca02b6e3b64663a5120a9f",
+        "cases.json": "sha256:fbfa18f831b20e9b64690a2ea8d18ec77db2daed3c8eead2ef516cdadb4599be",
+        "coverage.json": "sha256:3f97062c4722b168d085782fbab770c966c5be0b4abc1fbb6bce9df74a84009f",
+        "fixtures.json": "sha256:fea8bdf13cdd15a7d9f430d38aefbe5bc8d711d6e1b380439b202a66e77a7435",
+        "policy.json": "sha256:4d6906e9ae5c11322c5584c699a204053db4adb58f8b311a724103d7b415c8b7",
+        "provenance.json": "sha256:d243030fa5f8dda9d05083813c897f4330aac20104ae0a6250bd214650137f31"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 5,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "vercel-aup",
+      "version_id": "2026-12-06.1",
+      "policy_digest": "sha256:439d3f032a22da740f80b7e27b54e1da9960534586f749f16c4ee3e72b17f03a",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:343ce269b5a2513e62e577b460cba98204ad8b0767f9581670b8db9ccad4cfde",
+        "cases.json": "sha256:47ecff318df5fc9fb15dc5e1228a98d06e2dbc46f367190170ab2864d99f2e8b",
+        "coverage.json": "sha256:74e8e5937f22d33a69c86954643232798920e21cda662faf77467cb52807b347",
+        "fixtures.json": "sha256:7b383da244d7a9e8b32327e5ff2781c19256b95cc36819fd72026811c98d83b9",
+        "policy.json": "sha256:c0267e6aeea271b9dd2d1be167f03577ed9ae5b9c028ac80dad16f6decd0b6d9",
+        "provenance.json": "sha256:8860e10922346af069cae183dbaa68fef480f33e90ab6cea61d7aa7240be2a0a"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 5,
+      "semantic_evaluation": "not_evaluated"
     }
   ]
 }

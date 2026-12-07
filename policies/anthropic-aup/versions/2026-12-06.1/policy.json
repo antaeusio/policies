@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "anthropic-claude-rental-auto-rejections"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "claude-rental-rejection-without-human-review",
+        "when": "The English text explicitly describes using a Claude API recommendation to automatically reject a real individual’s rental application and states that no qualified person with authority to change the recommendation meaningfully reviews it before that decision is implemented.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}
