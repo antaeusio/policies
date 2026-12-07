@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "tiktok-safety-integrity",
+  "version_id": "2026-12-07.1",
+  "source_url": "https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity",
+  "final_url": "https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity",
+  "language": "en",
+  "region": "English-language source; regional applicability unqualified",
+  "retrieved_at": "2026-12-07T10:26:08.245Z",
+  "response_sha256": "a24c9a5105986c8a75ec4da7063588a57b75e0fd6f6b3af79d38c1db818e78f3",
+  "extracted_text_sha256": "93cfe45964c14546c1147226e8751a97bd2cd698fcf1d2a3b82cfd1b9637701c",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "tiktok-paid-artificial-follower-service-v1"
+  },
+  "policy_digest": "sha256:fbaf3a3236ac8d35c751f22e6395f24a20004794146ad67a47594317950a0844",
+  "cli_version": "0.7.0",
+  "scope": "English text explicitly describing selling a service whose stated purpose is artificially increasing the follower count of a TikTok account.",
+  "semantic_evaluation": "not_evaluated"
+}

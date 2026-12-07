@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "tiktok-paid-artificial-follower-service"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "tiktok-sale-artificial-followers",
+        "when": "The English text explicitly describes offering to sell a service for payment and states that this service artificially increases the follower count of customers’ TikTok accounts.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

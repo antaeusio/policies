@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "pinterest-community-guidelines",
+  "version_id": "2026-12-07.1",
+  "source_url": "https://policy.pinterest.com/en/community-guidelines?response_type=embed",
+  "final_url": "https://policy.pinterest.com/en/community-guidelines?response_type=embed",
+  "language": "en",
+  "region": "English-language source; regional applicability unqualified",
+  "retrieved_at": "2026-12-07T10:26:02.920Z",
+  "response_sha256": "5f2d8057156f3dd367ca5b6f2045bdc7aed187e118f1e5941ea6b1315bb023b5",
+  "extracted_text_sha256": "4d52873aa09abc48e36360b5510bb57a71504f88790dc036f3327dfb1f3c6c2d",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "pinterest-pin-description-keyword-stuffing-v1"
+  },
+  "policy_digest": "sha256:08a457dd70da2fee95173e6420d6ea226e514b85a17f28680c0895550daa88df",
+  "cli_version": "0.7.0",
+  "scope": "English text explicitly describing a Pinterest Pin whose description is filled with deliberately unrelated keywords to manipulate distribution of that Pin.",
+  "semantic_evaluation": "not_evaluated"
+}

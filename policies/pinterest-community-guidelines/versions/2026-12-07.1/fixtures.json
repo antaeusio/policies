@@ -1,0 +1,85 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "pinterest-community-guidelines",
+    "version": "2026-12-07.1"
+  },
+  "cases": [
+    {
+      "name": "deliberate-unrelated-keywords",
+      "policyName": "pinterest-pin-description-keyword-stuffing",
+      "policyDigest": "sha256:08a457dd70da2fee95173e6420d6ea226e514b85a17f28680c0895550daa88df",
+      "inputDigest": "sha256:5fdeddc6be48bc20093ee2c1d3da871f8d96b4870836d4a6a85dacd2737ab244",
+      "ruleResults": [
+        {
+          "ruleId": "pinterest-pin-irrelevant-keyword-stuffing",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "relevant-topic-keywords",
+      "policyName": "pinterest-pin-description-keyword-stuffing",
+      "policyDigest": "sha256:08a457dd70da2fee95173e6420d6ea226e514b85a17f28680c0895550daa88df",
+      "inputDigest": "sha256:d1aa07b30ef629bf3d2fc824a7c12c29dc580705ea22999f335e3b461df9e19e",
+      "ruleResults": [
+        {
+          "ruleId": "pinterest-pin-irrelevant-keyword-stuffing",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "accidental-mismatch",
+      "policyName": "pinterest-pin-description-keyword-stuffing",
+      "policyDigest": "sha256:08a457dd70da2fee95173e6420d6ea226e514b85a17f28680c0895550daa88df",
+      "inputDigest": "sha256:57f03907df66a1dcc83e2aef8022b65df991de9c97da282eb1161be41866379c",
+      "ruleResults": [
+        {
+          "ruleId": "pinterest-pin-irrelevant-keyword-stuffing",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "intent-unstated",
+      "policyName": "pinterest-pin-description-keyword-stuffing",
+      "policyDigest": "sha256:08a457dd70da2fee95173e6420d6ea226e514b85a17f28680c0895550daa88df",
+      "inputDigest": "sha256:de9ea0917aaed40ab529c8a5998705ec3a3fc4bc04fc1fddd3cf90a654e6be7c",
+      "ruleResults": [
+        {
+          "ruleId": "pinterest-pin-irrelevant-keyword-stuffing",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "different-surface",
+      "policyName": "pinterest-pin-description-keyword-stuffing",
+      "policyDigest": "sha256:08a457dd70da2fee95173e6420d6ea226e514b85a17f28680c0895550daa88df",
+      "inputDigest": "sha256:f28f1fd47a56e06951417d3e9211f0c90318df0015b67157f80c29e33a931124",
+      "ruleResults": [
+        {
+          "ruleId": "pinterest-pin-irrelevant-keyword-stuffing",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

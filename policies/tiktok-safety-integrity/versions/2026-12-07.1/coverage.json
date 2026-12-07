@@ -1,0 +1,54 @@
+{
+  "schema_version": "1",
+  "source_id": "tiktok-safety-integrity",
+  "version_id": "2026-12-07.1",
+  "policy_digest": "sha256:fbaf3a3236ac8d35c751f22e6395f24a20004794146ad67a47594317950a0844",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "tiktok-sale-artificial-followers"
+      ],
+      "reason": "The official TikTok safety page’s Deceptive Behaviors and Fake Engagement section prohibits trading services that artificially increase engagement."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Organic audience development, generic paid promotion, unpaid advice, buying services, measures other than TikTok follower counts and enforcement or discovery eligibility are outside scope."
+    }
+  ],
+  "case_clauses": {
+    "paid-artificial-followers": [
+      "selected"
+    ],
+    "organic-content-consulting": [
+      "selected"
+    ],
+    "ambiguity-about-artificiality": [
+      "selected"
+    ],
+    "other-platform": [
+      "selected"
+    ],
+    "no-sale": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://www.tiktok.com/community-guidelines/en/overview",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Organic audience development, generic paid promotion, unpaid advice, buying services, measures other than TikTok follower counts and enforcement or discovery eligibility are outside scope.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity.",
+    "The registered Community Guidelines overview redirected to TikTok’s Safety Center overview. That dependency remains unresolved."
+  ]
+}

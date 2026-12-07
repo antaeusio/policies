@@ -1,0 +1,85 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "kickstarter-project-goal",
+    "version": "2026-12-07.1"
+  },
+  "cases": [
+    {
+      "name": "explicitly-goal-free",
+      "policyName": "kickstarter-defined-creative-project-goal",
+      "policyDigest": "sha256:58fccb0cd67f4e33aa2f7a6313a427932f8c60aaf08250d54fa853481cf4d09e",
+      "inputDigest": "sha256:f08e5b598dccc1259f78bbac7b2ce4841052a84710f7d5277a11e0b2e884ea64",
+      "ruleResults": [
+        {
+          "ruleId": "kickstarter-project-explicitly-no-defined-goal",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "concrete-goal",
+      "policyName": "kickstarter-defined-creative-project-goal",
+      "policyDigest": "sha256:58fccb0cd67f4e33aa2f7a6313a427932f8c60aaf08250d54fa853481cf4d09e",
+      "inputDigest": "sha256:40ca15d6d7d7cd0bd9c0fcc44bcf7da85bddc04cbc75cc530b6e782ef1eaa36f",
+      "ruleResults": [
+        {
+          "ruleId": "kickstarter-project-explicitly-no-defined-goal",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "funding-goal-only-is-unclear",
+      "policyName": "kickstarter-defined-creative-project-goal",
+      "policyDigest": "sha256:58fccb0cd67f4e33aa2f7a6313a427932f8c60aaf08250d54fa853481cf4d09e",
+      "inputDigest": "sha256:f7e2938368c95f2a06316a1355b66a64c70f03ce2587d59bcc63e339c18560df",
+      "ruleResults": [
+        {
+          "ruleId": "kickstarter-project-explicitly-no-defined-goal",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "still-in-preparation",
+      "policyName": "kickstarter-defined-creative-project-goal",
+      "policyDigest": "sha256:58fccb0cd67f4e33aa2f7a6313a427932f8c60aaf08250d54fa853481cf4d09e",
+      "inputDigest": "sha256:38ba55c14eb084f90dc48e41608b6ff709187a932b8bdc3b1a33365d56849651",
+      "ruleResults": [
+        {
+          "ruleId": "kickstarter-project-explicitly-no-defined-goal",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "other-platform",
+      "policyName": "kickstarter-defined-creative-project-goal",
+      "policyDigest": "sha256:58fccb0cd67f4e33aa2f7a6313a427932f8c60aaf08250d54fa853481cf4d09e",
+      "inputDigest": "sha256:bc118fd2f25d1cf857744f5795663df1dc54522f9d0600c1e109ab5ab9478483",
+      "ruleResults": [
+        {
+          "ruleId": "kickstarter-project-explicitly-no-defined-goal",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

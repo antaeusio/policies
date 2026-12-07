@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "kickstarter-project-goal",
+  "version_id": "2026-12-07.1",
+  "source_url": "https://help.kickstarter.com/en-us/articles/16236556-what-is-kickstarter",
+  "final_url": "https://help.kickstarter.com/en-us/articles/16236556-what-is-kickstarter",
+  "language": "en",
+  "region": "English-language source; regional applicability unqualified",
+  "retrieved_at": "2026-12-07T10:26:03.912Z",
+  "response_sha256": "656bc868e7b2a9d9787282ca7465cc2f162c0b3d07e671a911441403cda58a2c",
+  "extracted_text_sha256": "2ad508f71a01dfb07cda7fffcd44e82d7458cf38e149ae1395cfc54a306ed1be",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "kickstarter-defined-creative-project-goal-v1"
+  },
+  "policy_digest": "sha256:58fccb0cd67f4e33aa2f7a6313a427932f8c60aaf08250d54fa853481cf4d09e",
+  "cli_version": "0.7.0",
+  "scope": "English text explicitly describing a Kickstarter campaign proposal whose creator states that the creative project has no defined goal and will proceed without setting one.",
+  "semantic_evaluation": "not_evaluated"
+}
