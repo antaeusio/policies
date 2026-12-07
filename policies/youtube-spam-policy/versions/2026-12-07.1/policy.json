@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "youtube-coordinated-subscription-exchanges"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "youtube-coordinated-reciprocal-subscriptions",
+        "when": "The English text explicitly describes a coordinated plan on YouTube in which a creator offers to subscribe to another channel only on condition that the other creator subscribes back, for the stated purpose of artificially inflating subscriber counts.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

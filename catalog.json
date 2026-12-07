@@ -532,6 +532,20 @@
         "result": "readable"
       },
       "scope_notes": "English text explicitly describing selling a service whose stated purpose is artificially increasing the follower count of a TikTok account."
+    },
+    {
+      "id": "youtube-spam-policy",
+      "organization": "YouTube",
+      "title": "Spam Policy",
+      "url": "https://support.google.com/youtube/answer/2801973?hl=en",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-07",
+        "result": "readable"
+      },
+      "scope_notes": "English text expressly describing a coordinated exchange in which the creator offers to subscribe to another YouTube channel only if its creator subscribes back, to inflate subscriber counts artificially."
     }
   ],
   "versions": [
@@ -955,6 +969,23 @@
         "fixtures.json": "sha256:06f243f4f2aa9916b55ef557cde7db4990560810fe922a3f8a3bc16909b9c57e",
         "policy.json": "sha256:c1ed65ba92fdd259a014d1d80666bce41a5d985ed302eb80855170ce90f29942",
         "provenance.json": "sha256:b873f7701222d1693a5a5c2db7b7226030a98d3d7a14a0c6be1fba2c16238197"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 5,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "youtube-spam-policy",
+      "version_id": "2026-12-07.1",
+      "policy_digest": "sha256:b535cdae1c79dc61e523e71ce13a10ff79d300b31baae344cb12124b22435d3a",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:0104f42e30385ceafd927a3d5eb415d64b452fdd37ed267d86472405543d364e",
+        "cases.json": "sha256:3c0a2dad74d566b81a5fb5d9a5ef08bd2ec794b32e52060e41f509f3d473704e",
+        "coverage.json": "sha256:5e8f9f7fd31c22d25b5752b2bb39aa6454569eab22eb2301ce02deed724478c9",
+        "fixtures.json": "sha256:7007bf8606fb30a33a995058f51515f8ad49b27b98ef1967a317ed6a75c8f37c",
+        "policy.json": "sha256:d99a2a0fe6243da0f2300377982a7dc91bba123805c4b8bccb61c3642a97d210",
+        "provenance.json": "sha256:0c5a86c65bcb6fc1e11c058e2ffd2bf42c37c0a8044fbc770a5eb1c4d32d8e24"
       },
       "cli_version": "0.7.0",
       "case_count": 5,

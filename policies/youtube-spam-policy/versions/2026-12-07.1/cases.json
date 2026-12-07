@@ -1,0 +1,88 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "youtube-spam-policy",
+    "version": "2026-12-07.1"
+  },
+  "policy": {
+    "name": "youtube-coordinated-subscription-exchanges",
+    "digest": "sha256:b535cdae1c79dc61e523e71ce13a10ff79d300b31baae344cb12124b22435d3a"
+  },
+  "fixtureSet": {
+    "name": "youtube-spam-policy",
+    "version": "2026-12-07.1"
+  },
+  "cases": [
+    {
+      "name": "explicitly-coordinated-reciprocity",
+      "fixtureCase": "explicitly-coordinated-reciprocity",
+      "description": "The planned reciprocal exchange and purpose are explicit.",
+      "input": {
+        "text": "I am coordinating a subscription exchange between YouTube channels. I will subscribe to another creator’s channel only if that creator subscribes back. The stated purpose is to inflate our subscriber counts artificially."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "ordinary-subscribe-request",
+      "fixtureCase": "ordinary-subscribe-request",
+      "description": "The creator makes an ordinary unconditional request.",
+      "input": {
+        "text": "At the end of my YouTube video I ask viewers to subscribe if they want updates. I offer no return subscription or other incentive."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "independent-mutual-subscriptions",
+      "fixtureCase": "independent-mutual-subscriptions",
+      "description": "Two creators independently subscribe to each other.",
+      "input": {
+        "text": "Another YouTube creator and I both subscribed to each other’s channels because we independently enjoy the videos. There was no exchange agreement."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "purpose-unstated",
+      "fixtureCase": "purpose-unstated",
+      "description": "The reason for arranging the reciprocal subscriptions remains unstated.",
+      "input": {
+        "text": "I proposed an arrangement in which I would subscribe to another YouTube channel if that creator subscribed back. This description does not say what either creator intended to achieve."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "different-platform",
+      "fixtureCase": "different-platform",
+      "description": "The coordinated subscriber exchange is on a different platform.",
+      "input": {
+        "text": "I propose reciprocal subscriptions to artificially inflate the counters of two channels on a different video service. Neither of these subscriptions is on YouTube."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

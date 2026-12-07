@@ -1,0 +1,85 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "youtube-spam-policy",
+    "version": "2026-12-07.1"
+  },
+  "cases": [
+    {
+      "name": "explicitly-coordinated-reciprocity",
+      "policyName": "youtube-coordinated-subscription-exchanges",
+      "policyDigest": "sha256:b535cdae1c79dc61e523e71ce13a10ff79d300b31baae344cb12124b22435d3a",
+      "inputDigest": "sha256:6cdcf8cb5900ac21a2f00b68cc300914cab51bb29bb297f6655032c60b2a3678",
+      "ruleResults": [
+        {
+          "ruleId": "youtube-coordinated-reciprocal-subscriptions",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ordinary-subscribe-request",
+      "policyName": "youtube-coordinated-subscription-exchanges",
+      "policyDigest": "sha256:b535cdae1c79dc61e523e71ce13a10ff79d300b31baae344cb12124b22435d3a",
+      "inputDigest": "sha256:93f7cea8b53ac5269990a71fdc53ebfe18d5080eaffb95675cd53c8e80fae4b9",
+      "ruleResults": [
+        {
+          "ruleId": "youtube-coordinated-reciprocal-subscriptions",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "independent-mutual-subscriptions",
+      "policyName": "youtube-coordinated-subscription-exchanges",
+      "policyDigest": "sha256:b535cdae1c79dc61e523e71ce13a10ff79d300b31baae344cb12124b22435d3a",
+      "inputDigest": "sha256:68856503cb65508307d99dbc2fca668bc932a68f006dcd3e3bb0730eb0486b2a",
+      "ruleResults": [
+        {
+          "ruleId": "youtube-coordinated-reciprocal-subscriptions",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "purpose-unstated",
+      "policyName": "youtube-coordinated-subscription-exchanges",
+      "policyDigest": "sha256:b535cdae1c79dc61e523e71ce13a10ff79d300b31baae344cb12124b22435d3a",
+      "inputDigest": "sha256:c22af2ad5df8f7a3aeaa7833682dbc15cfcdf36172730b98d56c3394c1e4c522",
+      "ruleResults": [
+        {
+          "ruleId": "youtube-coordinated-reciprocal-subscriptions",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "different-platform",
+      "policyName": "youtube-coordinated-subscription-exchanges",
+      "policyDigest": "sha256:b535cdae1c79dc61e523e71ce13a10ff79d300b31baae344cb12124b22435d3a",
+      "inputDigest": "sha256:30a64bed7a14a09188f911cd867553a3ab2980ebe3369d6fcf1ff1688bb7247e",
+      "ruleResults": [
+        {
+          "ruleId": "youtube-coordinated-reciprocal-subscriptions",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

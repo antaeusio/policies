@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "youtube-spam-policy",
+  "version_id": "2026-12-07.1",
+  "source_url": "https://support.google.com/youtube/answer/2801973?hl=en",
+  "final_url": "https://support.google.com/youtube/answer/2801973?hl=en",
+  "language": "en",
+  "region": "English-language source; regional applicability unqualified",
+  "retrieved_at": "2026-12-07T17:59:19.475Z",
+  "response_sha256": "804b0a891e9b6e0ec7bb8c05e7f6d5422d04f5a3b6c9928e6518a6055eafa494",
+  "extracted_text_sha256": "c5d61121e07efb425d9f64988a4ff7d50c636d792ed90754a3601cbb878c2cf0",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "youtube-coordinated-subscription-exchanges-v1"
+  },
+  "policy_digest": "sha256:b535cdae1c79dc61e523e71ce13a10ff79d300b31baae344cb12124b22435d3a",
+  "cli_version": "0.7.0",
+  "scope": "English text expressly describing a coordinated exchange in which the creator offers to subscribe to another YouTube channel only if its creator subscribes back, to inflate subscriber counts artificially.",
+  "semantic_evaluation": "not_evaluated"
+}

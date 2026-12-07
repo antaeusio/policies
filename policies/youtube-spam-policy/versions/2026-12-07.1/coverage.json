@@ -1,0 +1,57 @@
+{
+  "schema_version": "1",
+  "source_id": "youtube-spam-policy",
+  "version_id": "2026-12-07.1",
+  "policy_digest": "sha256:b535cdae1c79dc61e523e71ce13a10ff79d300b31baae344cb12124b22435d3a",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "youtube-coordinated-reciprocal-subscriptions"
+      ],
+      "reason": "The Engagement manipulation example prohibits coordinated reciprocal subscription schemes while allowing ordinary requests to subscribe."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Unconditional requests to subscribe, independently chosen mutual subscriptions, collaborations, other subscriber incentives, other platforms and verification of actual engagement are outside scope."
+    }
+  ],
+  "case_clauses": {
+    "explicitly-coordinated-reciprocity": [
+      "selected"
+    ],
+    "ordinary-subscribe-request": [
+      "selected"
+    ],
+    "independent-mutual-subscriptions": [
+      "selected"
+    ],
+    "purpose-unstated": [
+      "selected"
+    ],
+    "different-platform": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://support.google.com/youtube/answer/9288567",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://support.google.com/youtube/answer/3399767?hl=en",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Unconditional requests to subscribe, independently chosen mutual subscriptions, collaborations, other subscriber incentives, other platforms and verification of actual engagement are outside scope.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity."
+  ]
+}
