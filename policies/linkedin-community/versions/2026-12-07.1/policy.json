@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "linkedin-promotional-invitations-to-strangers"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "linkedin-promotional-invitation-to-unknown-recipient",
+        "when": "The English text explicitly describes using LinkedIn’s connection invitation feature to send a message promoting a product, service or commercial offer to a person the sender explicitly says they do not know.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

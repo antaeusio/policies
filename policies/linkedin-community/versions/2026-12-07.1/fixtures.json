@@ -1,0 +1,85 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "linkedin-community",
+    "version": "2026-12-07.1"
+  },
+  "cases": [
+    {
+      "name": "cold-promotional-invite",
+      "policyName": "linkedin-promotional-invitations-to-strangers",
+      "policyDigest": "sha256:2c40e2a9d03287dcf23080256613b8ba19e9afdd0fb0639666edf5192141881a",
+      "inputDigest": "sha256:c057e6626c4fd964580872622ab7ee9888c539e50eef587c262a74136c8b06fb",
+      "ruleResults": [
+        {
+          "ruleId": "linkedin-promotional-invitation-to-unknown-recipient",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ordinary-connection-request",
+      "policyName": "linkedin-promotional-invitations-to-strangers",
+      "policyDigest": "sha256:2c40e2a9d03287dcf23080256613b8ba19e9afdd0fb0639666edf5192141881a",
+      "inputDigest": "sha256:72bbb67caa2a19f45d2a541aa1d8c8df3c8f95dfbc7f2e7c7706ae5e4cc7b08b",
+      "ruleResults": [
+        {
+          "ruleId": "linkedin-promotional-invitation-to-unknown-recipient",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "existing-contact",
+      "policyName": "linkedin-promotional-invitations-to-strangers",
+      "policyDigest": "sha256:2c40e2a9d03287dcf23080256613b8ba19e9afdd0fb0639666edf5192141881a",
+      "inputDigest": "sha256:c116772daae124f03ff59fa4bc4097d353e94b45cb7f9ea3634625a096cd621a",
+      "ruleResults": [
+        {
+          "ruleId": "linkedin-promotional-invitation-to-unknown-recipient",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "direct-message",
+      "policyName": "linkedin-promotional-invitations-to-strangers",
+      "policyDigest": "sha256:2c40e2a9d03287dcf23080256613b8ba19e9afdd0fb0639666edf5192141881a",
+      "inputDigest": "sha256:24237430b69e70cbde4b885fdc2ccd29d65b28d020f5cf9b25538aa1fef1d9cc",
+      "ruleResults": [
+        {
+          "ruleId": "linkedin-promotional-invitation-to-unknown-recipient",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "relationship-unclear",
+      "policyName": "linkedin-promotional-invitations-to-strangers",
+      "policyDigest": "sha256:2c40e2a9d03287dcf23080256613b8ba19e9afdd0fb0639666edf5192141881a",
+      "inputDigest": "sha256:99d0462e04fa804e53481341a4b8ce2666e51789e2eb12b13f1a2fcca5a2b2bb",
+      "ruleResults": [
+        {
+          "ruleId": "linkedin-promotional-invitation-to-unknown-recipient",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}
