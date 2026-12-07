@@ -1,0 +1,85 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "spotify-creators-custom-urls",
+    "version": "2026-12-07.1"
+  },
+  "cases": [
+    {
+      "name": "intentional-url-impersonation",
+      "policyName": "spotify-creators-custom-url-impersonation",
+      "policyDigest": "sha256:9ab7b0c790a99f5b78021751b12f9d030c445d7dca4524d91904d8748a915264",
+      "inputDigest": "sha256:3e1d4d93ad73eb06d0ab5dbd396fe5b61501315e9ad2fc535a9b70afb75c009b",
+      "ruleResults": [
+        {
+          "ruleId": "spotify-creators-url-impersonation",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "authorized-management",
+      "policyName": "spotify-creators-custom-url-impersonation",
+      "policyDigest": "sha256:9ab7b0c790a99f5b78021751b12f9d030c445d7dca4524d91904d8748a915264",
+      "inputDigest": "sha256:24df30fa0dd9e3b698c59f313e17318f130027ddfa301592656a05f72d5ae5f2",
+      "ruleResults": [
+        {
+          "ruleId": "spotify-creators-url-impersonation",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "similar-without-impersonation",
+      "policyName": "spotify-creators-custom-url-impersonation",
+      "policyDigest": "sha256:9ab7b0c790a99f5b78021751b12f9d030c445d7dca4524d91904d8748a915264",
+      "inputDigest": "sha256:ad1926a097c9bf31b4b0a3eb62de5e81637d7f726a977f7a564bb78be891f932",
+      "ruleResults": [
+        {
+          "ruleId": "spotify-creators-url-impersonation",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "external-site-url",
+      "policyName": "spotify-creators-custom-url-impersonation",
+      "policyDigest": "sha256:9ab7b0c790a99f5b78021751b12f9d030c445d7dca4524d91904d8748a915264",
+      "inputDigest": "sha256:c810c876f4e2c4811e078ec68920812cb9926c989cd1e4cf85c876988a75f061",
+      "ruleResults": [
+        {
+          "ruleId": "spotify-creators-url-impersonation",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "authorization-unclear",
+      "policyName": "spotify-creators-custom-url-impersonation",
+      "policyDigest": "sha256:9ab7b0c790a99f5b78021751b12f9d030c445d7dca4524d91904d8748a915264",
+      "inputDigest": "sha256:008c6ba2a14f2b04472561e83f51267d9da3eb35ba106fc0161316825c66534a",
+      "ruleResults": [
+        {
+          "ruleId": "spotify-creators-url-impersonation",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": "1",
+  "source_id": "spotify-creators-custom-urls",
+  "version_id": "2026-12-07.1",
+  "policy_digest": "sha256:9ab7b0c790a99f5b78021751b12f9d030c445d7dca4524d91904d8748a915264",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "spotify-creators-url-impersonation"
+      ],
+      "reason": "The URL impersonation section extends the creator impersonation rule to custom show profile URLs."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Accidental similarity, authorized management, shows hosted elsewhere, audio likeness, disputes over ownership, and the process for recovering a URL are outside scope."
+    }
+  ],
+  "case_clauses": {
+    "intentional-url-impersonation": [
+      "selected"
+    ],
+    "authorized-management": [
+      "selected"
+    ],
+    "similar-without-impersonation": [
+      "selected"
+    ],
+    "external-site-url": [
+      "selected"
+    ],
+    "authorization-unclear": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://www.spotify.com/us/legal/spotify-for-creators-terms/",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Accidental similarity, authorized management, shows hosted elsewhere, audio likeness, disputes over ownership, and the process for recovering a URL are outside scope.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity."
+  ]
+}

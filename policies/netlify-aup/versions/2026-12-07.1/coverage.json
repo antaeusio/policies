@@ -1,0 +1,58 @@
+{
+  "schema_version": "1",
+  "source_id": "netlify-aup",
+  "version_id": "2026-12-07.1",
+  "policy_digest": "sha256:8aeba145833b94f59884d6e23aeea510d24d3af8b319f251faa83644e9a9a945",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "netlify-forms-collect-full-card-number"
+      ],
+      "reason": "Item 13 restricts use of Netlify Forms to collect payment card account data. This rule covers direct collection of full card numbers through that product."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Other Netlify services, other card data, separately hosted payment provider fields, last-four-only fields, and verification of provider compliance are outside scope."
+    }
+  ],
+  "case_clauses": {
+    "netlify-forms-full-number": [
+      "selected"
+    ],
+    "payment-provider-hosted-field": [
+      "selected"
+    ],
+    "last-four-only": [
+      "selected"
+    ],
+    "no-product-specified": [
+      "selected"
+    ],
+    "different-form-use": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://www.netlify.com/pdf/self-serve-subscription-agreement.pdf",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://www.netlify.com/legal/enterprise-master-subscription-agreement/",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Other Netlify services, other card data, separately hosted payment provider fields, last-four-only fields, and verification of provider compliance are outside scope.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity.",
+    "The rule does not determine whether the Self-Serve or Enterprise agreement applies to the customer."
+  ]
+}

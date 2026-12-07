@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "spotify-creators-custom-url-impersonation"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "spotify-creators-url-impersonation",
+        "when": "The English text explicitly describes setting a custom Spotify for Creators show profile URL for a show hosted with Spotify and using it to make the show appear to belong to a different creator without that creator’s authorization.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

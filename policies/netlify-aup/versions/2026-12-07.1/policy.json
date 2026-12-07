@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "netlify-forms-payment-card-numbers"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "netlify-forms-collect-full-card-number",
+        "when": "The English text explicitly describes a Netlify-hosted checkout page submitting a customer’s full payment card number to Netlify Forms as a form value.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

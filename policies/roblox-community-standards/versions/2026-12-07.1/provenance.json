@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "roblox-community-standards",
+  "version_id": "2026-12-07.1",
+  "source_url": "https://about.roblox.com/community-standards",
+  "final_url": "https://about.roblox.com/community-standards",
+  "language": "en",
+  "region": "English-language source; regional applicability unqualified",
+  "retrieved_at": "2026-12-07T07:08:29.408Z",
+  "response_sha256": "26c8f99a0dca7073877a74b9e6ffc2baad16365adfc939a1419e38dd2610ae91",
+  "extracted_text_sha256": "18285808a04a0fde6af50d6a5087204584b5d40861eb754b994902d37324537b",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "roblox-in-game-chat-external-urls-v1"
+  },
+  "policy_digest": "sha256:fc890ff06451bde2feaf7866e62ccd29574f68c09a355554046e3c1ba84b5f31",
+  "cli_version": "0.7.0",
+  "scope": "English text explicitly describing an ordinary player posting a full external website URL directly as a message in Roblox in-game text chat.",
+  "semantic_evaluation": "not_evaluated"
+}

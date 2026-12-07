@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "netlify-aup",
+  "version_id": "2026-12-07.1",
+  "source_url": "https://www.netlify.com/legal/acceptable-use-policy/",
+  "final_url": "https://www.netlify.com/legal/acceptable-use-policy/",
+  "language": "en",
+  "region": "English-language source; regional applicability unqualified",
+  "retrieved_at": "2026-12-07T07:08:28.541Z",
+  "response_sha256": "86b47557dac34d924c81a5d0bffaa3d697dae8feeb2d9c0ec222f21b81561543",
+  "extracted_text_sha256": "51241512de41dfdfc89df37765535b636069b7d15d52f7acf4728d471fc29802",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": "2026-12-04",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "netlify-forms-payment-card-numbers-v1"
+  },
+  "policy_digest": "sha256:8aeba145833b94f59884d6e23aeea510d24d3af8b319f251faa83644e9a9a945",
+  "cli_version": "0.7.0",
+  "scope": "English text explicitly describing a Netlify-hosted checkout page that collects a customer’s full payment card number through Netlify Forms.",
+  "semantic_evaluation": "not_evaluated"
+}

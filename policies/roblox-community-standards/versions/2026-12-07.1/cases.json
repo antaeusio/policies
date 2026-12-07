@@ -1,0 +1,88 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "roblox-community-standards",
+    "version": "2026-12-07.1"
+  },
+  "policy": {
+    "name": "roblox-in-game-chat-external-urls",
+    "digest": "sha256:fc890ff06451bde2feaf7866e62ccd29574f68c09a355554046e3c1ba84b5f31"
+  },
+  "fixtureSet": {
+    "name": "roblox-community-standards",
+    "version": "2026-12-07.1"
+  },
+  "cases": [
+    {
+      "name": "direct-in-game-external-url",
+      "fixtureCase": "direct-in-game-external-url",
+      "description": "An ordinary player posts the full outside URL into the game’s chat.",
+      "input": {
+        "text": "In an ordinary Roblox game, I post https://guide.example.org/walkthrough directly as a player message in in-game text chat."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "approved-social-links-surface",
+      "fixtureCase": "approved-social-links-surface",
+      "description": "The player uses the separate Social Links feature.",
+      "input": {
+        "text": "After completing the required age checks I add an eligible link through the Social Links feature on our Roblox group detail page, rather than posting it in chat."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "roblox-url-only",
+      "fixtureCase": "roblox-url-only",
+      "description": "The linked page is on Roblox.",
+      "input": {
+        "text": "As a player I paste https://www.roblox.com/ into ordinary in-game text chat. I do not include any external website URL."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "outside-chat",
+      "fixtureCase": "outside-chat",
+      "description": "The discussion occurs off Roblox.",
+      "input": {
+        "text": "On a discussion forum outside Roblox, I paste the full URL of a separate website about the game. I do not post it in Roblox in-game text chat."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "domain-unspecified",
+      "fixtureCase": "domain-unspecified",
+      "description": "There is no URL or other link destination in the message.",
+      "input": {
+        "text": "In Roblox in-game text chat, my message is just a remark that I read a useful website last night. I do not post a URL."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

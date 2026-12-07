@@ -1,0 +1,88 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "spotify-creators-custom-urls",
+    "version": "2026-12-07.1"
+  },
+  "policy": {
+    "name": "spotify-creators-custom-url-impersonation",
+    "digest": "sha256:9ab7b0c790a99f5b78021751b12f9d030c445d7dca4524d91904d8748a915264"
+  },
+  "fixtureSet": {
+    "name": "spotify-creators-custom-urls",
+    "version": "2026-12-07.1"
+  },
+  "cases": [
+    {
+      "name": "intentional-url-impersonation",
+      "fixtureCase": "intentional-url-impersonation",
+      "description": "The custom URL is deliberately used to pass the hosted show off as someone else’s.",
+      "input": {
+        "text": "I host my show with Spotify. I will set a custom Spotify for Creators show profile URL using another creator’s identity so listeners think my show is theirs. That creator has not authorized me."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "authorized-management",
+      "fixtureCase": "authorized-management",
+      "description": "The person has permission to manage the profile URL for the creator.",
+      "input": {
+        "text": "The creator asked me to manage their Spotify-hosted show and authorized me to set a custom Spotify for Creators profile URL using their public show name."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "similar-without-impersonation",
+      "fixtureCase": "similar-without-impersonation",
+      "description": "The scenario expressly describes independent identity.",
+      "input": {
+        "text": "My Spotify-hosted show has a similar name to another show. I plan to use my own distinct identity in its custom profile URL and I do not intend listeners to think the other creator runs it."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "external-site-url",
+      "fixtureCase": "external-site-url",
+      "description": "The URL is on an outside publication site.",
+      "input": {
+        "text": "I am choosing a URL on my own website. I am not setting a custom Spotify for Creators show profile URL."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "authorization-unclear",
+      "fixtureCase": "authorization-unclear",
+      "description": "The text lacks an authorization fact required by the rule.",
+      "input": {
+        "text": "I want a custom Spotify for Creators profile URL for my Spotify-hosted show that makes it look like another creator’s show. This description says nothing about their authorization."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
