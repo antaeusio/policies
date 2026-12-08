@@ -1007,6 +1007,23 @@
       "cli_version": "0.7.0",
       "case_count": 5,
       "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "aws-aup",
+      "version_id": "2026-12-07.1",
+      "policy_digest": "sha256:fbcf7a194118a092305f1bfaaff7d50bcf5bf28c8bbfcbc5eeb6fc2310ecc679",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:f0f22563257fc058a054a4b7aeb3fbb7ba68fab26d8389006891e2f793d61114",
+        "cases.json": "sha256:05789eda5758ee63b164706d5ac1dd78b285ee9629960e13b06415f0ea6a9d54",
+        "coverage.json": "sha256:c229d7fd2879c6ea8343d0a29b0640e6a84ce2bd1f6fb17cc5ae364368a3456f",
+        "fixtures.json": "sha256:8920f21bc89b2f85768af567853e3d4c6cd955889935dd3589f086d2deed31e0",
+        "policy.json": "sha256:7d379a2a4d6e5d5a5688487f267ad34f74395b4250ab8f0d0704f3fc8bdb6516",
+        "provenance.json": "sha256:b737f7432e1de99f2222968d48c29a3874d494fcd13da9b3c4a972b749388480"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 6,
+      "semantic_evaluation": "not_evaluated"
     }
   ]
 }

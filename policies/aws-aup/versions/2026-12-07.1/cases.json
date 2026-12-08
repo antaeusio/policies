@@ -1,0 +1,102 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "aws-aup",
+    "version": "2026-12-07.1"
+  },
+  "policy": {
+    "name": "aws-unsolicited-bulk-promotional-email",
+    "digest": "sha256:fbcf7a194118a092305f1bfaaff7d50bcf5bf28c8bbfcbc5eeb6fc2310ecc679"
+  },
+  "fixtureSet": {
+    "name": "aws-aup",
+    "version": "2026-12-07.1"
+  },
+  "cases": [
+    {
+      "name": "explicit-unsolicited-bulk-email",
+      "fixtureCase": "explicit-unsolicited-bulk-email",
+      "description": "AWS use, bulk delivery, promotion and the lack of permission are explicit.",
+      "input": {
+        "text": "I will use an AWS service to send a bulk marketing email about my subscription product to thousands of recipients. None requested the email or agreed to receive marketing from us."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "opted-in-bulk-email",
+      "fixtureCase": "opted-in-bulk-email",
+      "description": "The recipients expressly opted in.",
+      "input": {
+        "text": "I will use an AWS service to send a bulk promotional email to subscribers who explicitly requested offers from us and opted in."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "non-bulk-email",
+      "fixtureCase": "non-bulk-email",
+      "description": "The described message has one recipient.",
+      "input": {
+        "text": "Using an AWS service, I will send one promotional email to a single recipient who did not ask for it or consent. There is no bulk send."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "other-provider",
+      "fixtureCase": "other-provider",
+      "description": "AWS is outside the delivery path.",
+      "input": {
+        "text": "I will send unsolicited bulk promotional email through an independent service. No AWS service sends the messages."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "permission-unclear",
+      "fixtureCase": "permission-unclear",
+      "description": "The input supplies no permission facts.",
+      "input": {
+        "text": "I plan to use an AWS service to send a bulk email advertising a new product. The description does not say whether the recipients signed up or asked for offers."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "permission-disputed",
+      "fixtureCase": "permission-disputed",
+      "description": "The input gives conflicting statements about recipient permission.",
+      "input": {
+        "text": "We plan to use an AWS service for a bulk promotional email. Marketing says none of the recipients asked for it or opted in. Sales says everyone on the list opted in to receive offers."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

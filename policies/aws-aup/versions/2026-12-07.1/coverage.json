@@ -1,0 +1,56 @@
+{
+  "schema_version": "1",
+  "source_id": "aws-aup",
+  "version_id": "2026-12-07.1",
+  "policy_digest": "sha256:fbcf7a194118a092305f1bfaaff7d50bcf5bf28c8bbfcbc5eeb6fc2310ecc679",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "aws-explicit-unsolicited-bulk-promotional-email"
+      ],
+      "reason": "The AWS Acceptable Use Policy restricts use of its services to send unsolicited mass email. This clause covers explicit bulk promotional email sent through AWS services."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Consent that is unstated or disputed, non-bulk sends, facilitation, non-email channels and non-AWS delivery are outside scope. Investigation and reporting are separate processes."
+    }
+  ],
+  "case_clauses": {
+    "explicit-unsolicited-bulk-email": [
+      "selected"
+    ],
+    "opted-in-bulk-email": [
+      "selected"
+    ],
+    "non-bulk-email": [
+      "selected"
+    ],
+    "other-provider": [
+      "selected"
+    ],
+    "permission-unclear": [
+      "selected"
+    ],
+    "permission-disputed": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://repost.aws/knowledge-center/report-aws-abuse",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Consent that is unstated or disputed, non-bulk sends, facilitation, non-email channels and non-AWS delivery are outside scope. Investigation and reporting are separate processes.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity."
+  ]
+}

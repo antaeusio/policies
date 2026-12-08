@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "aws-aup",
+  "version_id": "2026-12-07.1",
+  "source_url": "https://aws.amazon.com/aup/",
+  "final_url": "https://aws.amazon.com/aup/",
+  "language": "en",
+  "region": "English-language source; regional applicability unqualified",
+  "retrieved_at": "2026-12-07T18:31:27.813Z",
+  "response_sha256": "87cf4abc380197bf791044a657e59252189ddb738facf438a7de24ff47f86b1a",
+  "extracted_text_sha256": "1f0fb05e8dcdb031ca17ad8465f938f0f04d90f6c7f1ba41575d1a14f48a619c",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "aws-unsolicited-bulk-promotional-email-v1"
+  },
+  "policy_digest": "sha256:fbcf7a194118a092305f1bfaaff7d50bcf5bf28c8bbfcbc5eeb6fc2310ecc679",
+  "cli_version": "0.7.0",
+  "scope": "English text explicitly describing sending or planning to send bulk promotional email through AWS to recipients who have neither requested it nor agreed to receive it, with no conflicting permission evidence.",
+  "semantic_evaluation": "not_evaluated"
+}
