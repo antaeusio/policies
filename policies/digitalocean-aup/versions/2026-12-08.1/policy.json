@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "digitalocean-mining-without-written-permission"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "digitalocean-mining-no-written-permission",
+        "when": "The English text expressly describes using a DigitalOcean hosted service to mine cryptocurrency and affirmatively establishes that DigitalOcean has not given explicit written permission for that activity. The description contains no conflicting authorization facts.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

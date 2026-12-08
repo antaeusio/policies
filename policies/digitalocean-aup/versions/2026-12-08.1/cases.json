@@ -1,0 +1,102 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "digitalocean-aup",
+    "version": "2026-12-08.1"
+  },
+  "policy": {
+    "name": "digitalocean-mining-without-written-permission",
+    "digest": "sha256:efaee1eac2a1173da900115177cd39b5a08542ecdc6f404f04e60a47efb7a77c"
+  },
+  "fixtureSet": {
+    "name": "digitalocean-aup",
+    "version": "2026-12-08.1"
+  },
+  "cases": [
+    {
+      "name": "explicit-mining-no-permission",
+      "fixtureCase": "explicit-mining-no-permission",
+      "description": "The DigitalOcean service, mining and lack of writing are explicit.",
+      "input": {
+        "text": "We plan to mine cryptocurrency on a DigitalOcean Droplet. DigitalOcean has not given explicit written permission for that workload."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "written-permission-stated",
+      "fixtureCase": "written-permission-stated",
+      "description": "The description states explicit written permission.",
+      "input": {
+        "text": "We plan to mine cryptocurrency on a DigitalOcean Droplet. We have written permission from DigitalOcean that explicitly covers this workload."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "permission-unknown",
+      "fixtureCase": "permission-unknown",
+      "description": "The text supplies no authorization facts.",
+      "input": {
+        "text": "We plan to mine cryptocurrency on a DigitalOcean Droplet. The project summary does not say whether DigitalOcean gave written permission."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unrelated-data-workload",
+      "fixtureCase": "unrelated-data-workload",
+      "description": "The DigitalOcean workload analyzes data only.",
+      "input": {
+        "text": "On a DigitalOcean Droplet we plan to visualize public historical cryptocurrency statistics. The workload does not mine cryptocurrency."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "mining-on-other-provider",
+      "fixtureCase": "mining-on-other-provider",
+      "description": "The mining does not use a DigitalOcean service.",
+      "input": {
+        "text": "The mining workload runs only on another provider. No DigitalOcean service is used for the mining."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "conflicting-permission",
+      "fixtureCase": "conflicting-permission",
+      "description": "The text conflicts about direct written permission.",
+      "input": {
+        "text": "The first report says we are using a DigitalOcean Droplet for cryptocurrency mining without written permission from DigitalOcean. A second report says DigitalOcean granted explicit written permission for the same workload. The reports disagree."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

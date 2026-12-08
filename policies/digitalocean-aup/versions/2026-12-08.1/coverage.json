@@ -1,0 +1,60 @@
+{
+  "schema_version": "1",
+  "source_id": "digitalocean-aup",
+  "version_id": "2026-12-08.1",
+  "policy_digest": "sha256:efaee1eac2a1173da900115177cd39b5a08542ecdc6f404f04e60a47efb7a77c",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "digitalocean-mining-no-written-permission"
+      ],
+      "reason": "The AUP lists cryptocurrency mining without explicit written permission among prohibited uses of the services."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Mining with stated written permission, missing or conflicting permission facts, workloads unrelated to mining, work on other providers, and any judgment about whether other terms apply are outside scope."
+    }
+  ],
+  "case_clauses": {
+    "explicit-mining-no-permission": [
+      "selected"
+    ],
+    "written-permission-stated": [
+      "selected"
+    ],
+    "permission-unknown": [
+      "selected"
+    ],
+    "unrelated-data-workload": [
+      "selected"
+    ],
+    "mining-on-other-provider": [
+      "selected"
+    ],
+    "conflicting-permission": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://www.digitalocean.com/legal/terms-of-service-agreement",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://www.digitalocean.com/legal/tos-service-specific-terms",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Mining with stated written permission, missing or conflicting permission facts, workloads unrelated to mining, work on other providers, and any judgment about whether other terms apply are outside scope.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity."
+  ]
+}

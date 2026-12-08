@@ -1,0 +1,100 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "digitalocean-aup",
+    "version": "2026-12-08.1"
+  },
+  "cases": [
+    {
+      "name": "explicit-mining-no-permission",
+      "policyName": "digitalocean-mining-without-written-permission",
+      "policyDigest": "sha256:efaee1eac2a1173da900115177cd39b5a08542ecdc6f404f04e60a47efb7a77c",
+      "inputDigest": "sha256:e9019ac9fe6906ea59e7aac21dfda3c66aee3984ff26ac5a6adf306551593f34",
+      "ruleResults": [
+        {
+          "ruleId": "digitalocean-mining-no-written-permission",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "written-permission-stated",
+      "policyName": "digitalocean-mining-without-written-permission",
+      "policyDigest": "sha256:efaee1eac2a1173da900115177cd39b5a08542ecdc6f404f04e60a47efb7a77c",
+      "inputDigest": "sha256:da2518636891b1902f926dcabffbaf69a2b9b279265b2731920aec3c10101834",
+      "ruleResults": [
+        {
+          "ruleId": "digitalocean-mining-no-written-permission",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "permission-unknown",
+      "policyName": "digitalocean-mining-without-written-permission",
+      "policyDigest": "sha256:efaee1eac2a1173da900115177cd39b5a08542ecdc6f404f04e60a47efb7a77c",
+      "inputDigest": "sha256:a9860eb46b3a55b7e86d223e955c9a18ff58d5c9ec7c2ba3ccb7dbc1061d4aed",
+      "ruleResults": [
+        {
+          "ruleId": "digitalocean-mining-no-written-permission",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unrelated-data-workload",
+      "policyName": "digitalocean-mining-without-written-permission",
+      "policyDigest": "sha256:efaee1eac2a1173da900115177cd39b5a08542ecdc6f404f04e60a47efb7a77c",
+      "inputDigest": "sha256:b0280279eee198c6ccd6b69de7a9142a37672efd584d98305346b7f609feff5e",
+      "ruleResults": [
+        {
+          "ruleId": "digitalocean-mining-no-written-permission",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mining-on-other-provider",
+      "policyName": "digitalocean-mining-without-written-permission",
+      "policyDigest": "sha256:efaee1eac2a1173da900115177cd39b5a08542ecdc6f404f04e60a47efb7a77c",
+      "inputDigest": "sha256:efcd7f56e4651450a33dc89341999d2dd902e594a73389fc7bdacda232133528",
+      "ruleResults": [
+        {
+          "ruleId": "digitalocean-mining-no-written-permission",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "conflicting-permission",
+      "policyName": "digitalocean-mining-without-written-permission",
+      "policyDigest": "sha256:efaee1eac2a1173da900115177cd39b5a08542ecdc6f404f04e60a47efb7a77c",
+      "inputDigest": "sha256:f76d10d5cba71784b194a60dcdcdf5466ec1e35635a35f1eae01a6f839d61195",
+      "ruleResults": [
+        {
+          "ruleId": "digitalocean-mining-no-written-permission",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}
