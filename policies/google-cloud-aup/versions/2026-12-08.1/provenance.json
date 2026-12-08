@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "google-cloud-aup",
+  "version_id": "2026-12-08.1",
+  "source_url": "https://cloud.google.com/terms/aup",
+  "final_url": "https://cloud.google.com/terms/aup",
+  "language": "en",
+  "region": "English-language source; regional applicability unqualified",
+  "retrieved_at": "2026-12-08T12:46:53.408Z",
+  "response_sha256": "f1ab67d3d330cf3f91036e43a654a70f55e39514c7ca1f4bd420cd6b4a3b3646",
+  "extracted_text_sha256": "980b8bf00c82d389ba2200c35f5637be389aa0a6c7f2dee591150199aa379165",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "google-workspace-individual-account-shared-sign-in-v1"
+  },
+  "policy_digest": "sha256:53189addca519af2fea93a963c4a731b40a0380ee4d150aea614ce12329f70ec",
+  "cli_version": "0.7.0",
+  "scope": "Explicit grants of shared direct sign-in to multiple people for a Google Workspace End User Account assigned to one individual.",
+  "semantic_evaluation": "not_evaluated"
+}

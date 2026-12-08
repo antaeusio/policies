@@ -1024,6 +1024,23 @@
       "cli_version": "0.7.0",
       "case_count": 6,
       "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "google-cloud-aup",
+      "version_id": "2026-12-08.1",
+      "policy_digest": "sha256:53189addca519af2fea93a963c4a731b40a0380ee4d150aea614ce12329f70ec",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:204b7d7ca7b2fbb4e19dbb145741b253c655858e21fe28368a6b99c7d2edca4a",
+        "cases.json": "sha256:4623fb0e4bcae4e175245f8a2fec8f49db9825c28ace46a4228d81e5a4086989",
+        "coverage.json": "sha256:4405a54a24c5503d0fa00106a2be6c900e8537eba36b4bdbf7245eafa2604607",
+        "fixtures.json": "sha256:e59b64aca14526ab2c1badf9e4763efe3880186430f52716bc5a04f73739bf8d",
+        "policy.json": "sha256:65dc886942e0c64382257746ab4172bce8d38f728abf4a56a15ff1b20d7bc23c",
+        "provenance.json": "sha256:9812abfca8c4837e0fe3573de07d39b4ef00e996bba5610d4dfe9095cb701983"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 6,
+      "semantic_evaluation": "not_evaluated"
     }
   ]
 }

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1",
+  "source_id": "google-cloud-aup",
+  "version_id": "2026-12-08.1",
+  "policy_digest": "sha256:53189addca519af2fea93a963c4a731b40a0380ee4d150aea614ce12329f70ec",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "selected",
+      "status": "converted",
+      "rule_ids": [
+        "workspace-shared-direct-sign-in"
+      ],
+      "reason": "The Google Workspace section restricts granting multiple individuals access to an individual End User Account outside the delegation features provided within the services."
+    },
+    {
+      "id": "other",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Native delegation, aliases or mailing lists, individual accounts for each person, personal Gmail accounts, and ambiguous or conflicting descriptions are outside scope. Other clauses covering functional accounts and other Google products are outside scope."
+    }
+  ],
+  "case_clauses": {
+    "shared-personal-workspace-account": [
+      "selected"
+    ],
+    "workspace-email-delegation": [
+      "selected"
+    ],
+    "separate-workspace-accounts": [
+      "selected"
+    ],
+    "unclear-access-mechanism": [
+      "selected"
+    ],
+    "personal-gmail": [
+      "selected"
+    ],
+    "conflicting-access-description": [
+      "selected"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://workspace.google.com/terms/premier_terms/",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://support.google.com/mail/answer/138350?hl=en",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "Native delegation, aliases or mailing lists, individual accounts for each person, personal Gmail accounts, and ambiguous or conflicting descriptions are outside scope. Other clauses covering functional accounts and other Google products are outside scope.",
+    "The rule uses explicit statements in supplied text. It cannot confirm external facts.",
+    "A review outcome requires more information or additional rules. Offline fixtures establish decision reduction and artifact identity."
+  ]
+}

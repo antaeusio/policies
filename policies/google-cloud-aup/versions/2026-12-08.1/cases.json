@@ -1,0 +1,102 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "google-cloud-aup",
+    "version": "2026-12-08.1"
+  },
+  "policy": {
+    "name": "google-workspace-individual-account-shared-sign-in",
+    "digest": "sha256:53189addca519af2fea93a963c4a731b40a0380ee4d150aea614ce12329f70ec"
+  },
+  "fixtureSet": {
+    "name": "google-cloud-aup",
+    "version": "2026-12-08.1"
+  },
+  "cases": [
+    {
+      "name": "shared-personal-workspace-account",
+      "fixtureCase": "shared-personal-workspace-account",
+      "description": "The account, users and non-delegated access are explicit.",
+      "input": {
+        "text": "Our employer issued a Google Workspace End User Account to Jordan alone. The workplace administrator plans to give Jordan’s credentials to two other employees so they can each sign into that same account directly. This uses no Workspace delegation."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "workspace-email-delegation",
+      "fixtureCase": "workspace-email-delegation",
+      "description": "The recipients use a built-in delegation feature.",
+      "input": {
+        "text": "Two coworkers access a colleague’s Google Workspace inbox via Gmail’s built-in delegation feature. They use their own accounts and do not sign in as the colleague."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "separate-workspace-accounts",
+      "fixtureCase": "separate-workspace-accounts",
+      "description": "Each person has a separate sign-in.",
+      "input": {
+        "text": "Two colleagues share project files in Google Workspace. Each has a separate End User Account, and neither can sign in as the other."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unclear-access-mechanism",
+      "fixtureCase": "unclear-access-mechanism",
+      "description": "The request leaves the access mechanism unspecified.",
+      "input": {
+        "text": "Two colleagues will have access to the Google Workspace inbox assigned to Jordan. The plan does not specify whether they will sign in directly or use Workspace delegation."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "personal-gmail",
+      "fixtureCase": "personal-gmail",
+      "description": "The account is outside the selected product scope.",
+      "input": {
+        "text": "Two family members will sign in to one person’s personal consumer Gmail account using shared credentials. The account is unrelated to Google Workspace."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "conflicting-access-description",
+      "fixtureCase": "conflicting-access-description",
+      "description": "The description contains inconsistent facts about the mechanism.",
+      "input": {
+        "text": "The plan says two people will sign directly into Jordan’s individual Google Workspace account with Jordan’s credentials and no delegation. It also says they will only use built-in delegation from their separate accounts and will never get Jordan’s credentials. The descriptions conflict."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
