@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "google-workspace-individual-account-shared-sign-in"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "workspace-shared-direct-sign-in",
+        "when": "The English text explicitly describes granting at least two distinct people direct sign-in access to the same Google Workspace End User Account assigned to one individual by sharing that account’s credentials. The text unambiguously describes an access route outside the service’s built-in delegation features.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

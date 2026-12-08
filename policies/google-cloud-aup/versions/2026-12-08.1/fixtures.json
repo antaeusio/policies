@@ -1,0 +1,100 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "google-cloud-aup",
+    "version": "2026-12-08.1"
+  },
+  "cases": [
+    {
+      "name": "shared-personal-workspace-account",
+      "policyName": "google-workspace-individual-account-shared-sign-in",
+      "policyDigest": "sha256:53189addca519af2fea93a963c4a731b40a0380ee4d150aea614ce12329f70ec",
+      "inputDigest": "sha256:021a0a18fef48e1a226d77b5d18547156f06a76e69484d7df0cd662a6044895a",
+      "ruleResults": [
+        {
+          "ruleId": "workspace-shared-direct-sign-in",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "workspace-email-delegation",
+      "policyName": "google-workspace-individual-account-shared-sign-in",
+      "policyDigest": "sha256:53189addca519af2fea93a963c4a731b40a0380ee4d150aea614ce12329f70ec",
+      "inputDigest": "sha256:120da77fc5bee152b67ab124b4976fb9393f0e4f87e0cdbe8b1e5433cb52ba10",
+      "ruleResults": [
+        {
+          "ruleId": "workspace-shared-direct-sign-in",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "separate-workspace-accounts",
+      "policyName": "google-workspace-individual-account-shared-sign-in",
+      "policyDigest": "sha256:53189addca519af2fea93a963c4a731b40a0380ee4d150aea614ce12329f70ec",
+      "inputDigest": "sha256:a5ee63dfa100f0d41269b0eb5f91397e08e9f373f47b3f9e52066849b74e9af1",
+      "ruleResults": [
+        {
+          "ruleId": "workspace-shared-direct-sign-in",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unclear-access-mechanism",
+      "policyName": "google-workspace-individual-account-shared-sign-in",
+      "policyDigest": "sha256:53189addca519af2fea93a963c4a731b40a0380ee4d150aea614ce12329f70ec",
+      "inputDigest": "sha256:fa2753a241f595a819ad7c7be63eda69ce913c2ece002556eeebf1fdeba3075c",
+      "ruleResults": [
+        {
+          "ruleId": "workspace-shared-direct-sign-in",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "personal-gmail",
+      "policyName": "google-workspace-individual-account-shared-sign-in",
+      "policyDigest": "sha256:53189addca519af2fea93a963c4a731b40a0380ee4d150aea614ce12329f70ec",
+      "inputDigest": "sha256:cc4b8bd46c70a57ebd8c794a7b1cde85fdb7ce8b9700e156ff78e51de8c94bed",
+      "ruleResults": [
+        {
+          "ruleId": "workspace-shared-direct-sign-in",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "conflicting-access-description",
+      "policyName": "google-workspace-individual-account-shared-sign-in",
+      "policyDigest": "sha256:53189addca519af2fea93a963c4a731b40a0380ee4d150aea614ce12329f70ec",
+      "inputDigest": "sha256:ce487a45a960d81a4c9d99ef6e073f85a73dcf49ba0527ef82b83ff15b060f8a",
+      "ruleResults": [
+        {
+          "ruleId": "workspace-shared-direct-sign-in",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.exact_result"
+          ]
+        }
+      ]
+    }
+  ]
+}
