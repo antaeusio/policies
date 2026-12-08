@@ -1041,6 +1041,23 @@
       "cli_version": "0.7.0",
       "case_count": 6,
       "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "digitalocean-aup",
+      "version_id": "2026-12-08.1",
+      "policy_digest": "sha256:efaee1eac2a1173da900115177cd39b5a08542ecdc6f404f04e60a47efb7a77c",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:c6c1817109e3958d5e130d8c9a3326a697cac6f0d1b5078f56fa162a6a3e03d6",
+        "cases.json": "sha256:e8e20b2211628eb37517dfe88dbce36178947217e81dea5980ea36da6384daab",
+        "coverage.json": "sha256:1fbf67cab489e0e9533352ef1e10160b2b31169856365ce45112c4f20d7586a6",
+        "fixtures.json": "sha256:f35187c01a22f1f68036a07e4e0ed3dd75500d02bda262ffdb54449265d7eb55",
+        "policy.json": "sha256:d347d0a60011314858fe86b4b276538759dcabfcf8dd53e189c405dcb0b37a03",
+        "provenance.json": "sha256:0989f1e37a3ab555d81bbd055b6feb9244a87cc8de435fc713a5cdfbfb8df337"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 6,
+      "semantic_evaluation": "not_evaluated"
     }
   ]
 }

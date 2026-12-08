@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "digitalocean-aup",
+  "version_id": "2026-12-08.1",
+  "source_url": "https://www.digitalocean.com/legal/acceptable-use-policy",
+  "final_url": "https://www.digitalocean.com/legal/acceptable-use-policy",
+  "language": "en",
+  "region": "English-language source; regional applicability unqualified",
+  "retrieved_at": "2026-12-08T12:51:24.390Z",
+  "response_sha256": "3dc5e2cf6d5486edb5e0b20e4ac678e32877cef712b5572e315c8bba30a569d8",
+  "extracted_text_sha256": "afa6277c2ddcc278331c474593a9c5966feb41a29d90ab560143052b9a27d2f7",
+  "extractor": "python-htmlparser-selected-paragraph-v1; normalized whitespace; exact first-party HTTPS response",
+  "source_effective_date": null,
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Codex",
+    "model": "GPT-6 family; exact serving identifier unavailable",
+    "revision": "digitalocean-mining-without-written-permission-v1"
+  },
+  "policy_digest": "sha256:efaee1eac2a1173da900115177cd39b5a08542ecdc6f404f04e60a47efb7a77c",
+  "cli_version": "0.7.0",
+  "scope": "English text explicitly describing cryptocurrency mining using a DigitalOcean hosted service when the user lacks explicit written permission from DigitalOcean.",
+  "semantic_evaluation": "not_evaluated"
+}
