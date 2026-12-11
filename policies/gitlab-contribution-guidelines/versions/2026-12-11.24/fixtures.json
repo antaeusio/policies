@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "gitlab-contribution-guidelines",
+    "version": "2026-12-11.24"
+  },
+  "cases": [
+    {
+      "name": "french-gitlab-merge-request-reviewed",
+      "policyName": "gitlab-contribution-guidelines",
+      "policyDigest": "sha256:bc454bd0826f1ca6584212ebdfaa7fefde101b818f4a2cd0450b7997cc1f663d",
+      "inputDigest": "sha256:d0c18e2193955daed2b647f3f926845f2494c96078d7016c830e37448c583092",
+      "ruleResults": [
+        {
+          "ruleId": "review-non-english-merge-request",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "english-gitlab-merge-request-reviewed",
+      "policyName": "gitlab-contribution-guidelines",
+      "policyDigest": "sha256:bc454bd0826f1ca6584212ebdfaa7fefde101b818f4a2cd0450b7997cc1f663d",
+      "inputDigest": "sha256:0fc38360560d770e5633163bf0d53933055c7ce00d5805834c238ff18c02462c",
+      "ruleResults": [
+        {
+          "ruleId": "review-non-english-merge-request",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "private-translation-not-submitted",
+      "policyName": "gitlab-contribution-guidelines",
+      "policyDigest": "sha256:bc454bd0826f1ca6584212ebdfaa7fefde101b818f4a2cd0450b7997cc1f663d",
+      "inputDigest": "sha256:09576c17636df75247bc97d03475e2fceee7d547d1e06a5e4e749796d1d15cbb",
+      "ruleResults": [
+        {
+          "ruleId": "review-non-english-merge-request",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unrelated-project-merge-request-reviewed",
+      "policyName": "gitlab-contribution-guidelines",
+      "policyDigest": "sha256:bc454bd0826f1ca6584212ebdfaa7fefde101b818f4a2cd0450b7997cc1f663d",
+      "inputDigest": "sha256:1a47373d96a9e4f9427b306a720c69c870d44251eada42c05d2e2022747318af",
+      "ruleResults": [
+        {
+          "ruleId": "review-non-english-merge-request",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

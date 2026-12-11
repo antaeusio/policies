@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "gitlab-contribution-guidelines",
+  "version_id": "2026-12-11.24",
+  "policy_digest": "sha256:bc454bd0826f1ca6584212ebdfaa7fefde101b818f4a2cd0450b7997cc1f663d",
+  "source_url": "https://raw.githubusercontent.com/gitlabhq/gitlabhq/master/doc/development/contributing/_index.md",
+  "final_url": "https://raw.githubusercontent.com/gitlabhq/gitlabhq/master/doc/development/contributing/_index.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-11T23:10:42.655Z",
+  "source_effective_date": null,
+  "response_sha256": "499a0d6e6d2546fd62d07339c2bf60823afc3641b91a4b85a60f196de0c87aad",
+  "extracted_text_sha256": "499a0d6e6d2546fd62d07339c2bf60823afc3641b91a4b85a60f196de0c87aad",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Review of merge requests submitted in a language other than English as contributions to GitLab development.",
+  "semantic_evaluation": "not_evaluated"
+}

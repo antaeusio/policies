@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "gitlab-contribution-guidelines",
+    "version": "2026-12-11.24"
+  },
+  "policy": {
+    "name": "gitlab-contribution-guidelines",
+    "digest": "sha256:bc454bd0826f1ca6584212ebdfaa7fefde101b818f4a2cd0450b7997cc1f663d"
+  },
+  "fixtureSet": {
+    "name": "gitlab-contribution-guidelines",
+    "version": "2026-12-11.24"
+  },
+  "cases": [
+    {
+      "name": "french-gitlab-merge-request-reviewed",
+      "fixtureCase": "french-gitlab-merge-request-reviewed",
+      "input": {
+        "text": "Mina submits a merge request in French to fix a bug in GitLab. A GitLab reviewer reviews it as part of the contribution process."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "english-gitlab-merge-request-reviewed",
+      "fixtureCase": "english-gitlab-merge-request-reviewed",
+      "input": {
+        "text": "Ravi submits a merge request in English to fix a typo in GitLab's interface. A GitLab reviewer reviews it."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "private-translation-not-submitted",
+      "fixtureCase": "private-translation-not-submitted",
+      "input": {
+        "text": "Luz writes a private Spanish translation of her English GitLab merge request description. She does not submit the translation, and nobody reviews it."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unrelated-project-merge-request-reviewed",
+      "fixtureCase": "unrelated-project-merge-request-reviewed",
+      "input": {
+        "text": "A reviewer uses GitLab to review a Japanese-language merge request for an independent calendar app. The request is not a contribution to GitLab development."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

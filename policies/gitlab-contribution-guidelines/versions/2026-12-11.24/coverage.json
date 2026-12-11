@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "gitlab-contribution-guidelines",
+  "version_id": "2026-12-11.24",
+  "policy_digest": "sha256:bc454bd0826f1ca6584212ebdfaa7fefde101b818f4a2cd0450b7997cc1f663d",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "review-non-english-merge-request",
+      "status": "converted",
+      "rule_ids": [
+        "review-non-english-merge-request"
+      ],
+      "reason": "Reviewing a non-English GitLab contribution merge request: The rule applies at review, based on the language in which the merge request was submitted. It does not require a decision to accept or merge it."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not address submission or acceptance decisions, issues, or reviews of merge requests for unrelated projects hosted on GitLab."
+    }
+  ],
+  "case_clauses": {
+    "french-gitlab-merge-request-reviewed": [
+      "review-non-english-merge-request"
+    ],
+    "english-gitlab-merge-request-reviewed": [
+      "outside-selected-scope"
+    ],
+    "private-translation-not-submitted": [
+      "outside-selected-scope"
+    ],
+    "unrelated-project-merge-request-reviewed": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not address submission or acceptance decisions, issues, or reviews of merge requests for unrelated projects hosted on GitLab.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

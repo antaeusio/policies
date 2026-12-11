@@ -132,6 +132,10 @@
     {
       "source_id": "atlassian-rovo-contributing",
       "version_id": "2026-12-11.23"
+    },
+    {
+      "source_id": "gitlab-contribution-guidelines",
+      "version_id": "2026-12-11.24"
     }
   ]
 }

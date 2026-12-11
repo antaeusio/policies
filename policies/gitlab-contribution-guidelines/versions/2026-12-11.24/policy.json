@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "gitlab-contribution-guidelines"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "review-non-english-merge-request",
+        "when": "A GitLab reviewer reviews a merge request submitted in a language other than English as a contribution to GitLab development.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

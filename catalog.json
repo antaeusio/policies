@@ -700,6 +700,20 @@
         "result": "readable"
       },
       "scope_notes": "Acceptance by Atlassian of contributions to the Rovo MCP Server repository."
+    },
+    {
+      "id": "gitlab-contribution-guidelines",
+      "organization": "GitLab",
+      "title": "Reviewing non-English merge requests for GitLab development",
+      "url": "https://raw.githubusercontent.com/gitlabhq/gitlabhq/master/doc/development/contributing/_index.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-11",
+        "result": "readable"
+      },
+      "scope_notes": "Review of merge requests submitted in a language other than English as contributions to GitLab development."
     }
   ],
   "versions": [
@@ -1378,6 +1392,23 @@
         "fixtures.json": "sha256:3b0969ac93e59ae94b5e2bb41756c526aa96a252cc2b2598f2dbcf7de602b599",
         "policy.json": "sha256:2f90f4e9939211366a62fbb86a14cf8c019015c818c0553dbe6fcc6ac3f6c512",
         "provenance.json": "sha256:ffa789c5be8446187e0c06e1987152c3a7356fabe626b981c1cc034b1782f81d"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "gitlab-contribution-guidelines",
+      "version_id": "2026-12-11.24",
+      "policy_digest": "sha256:bc454bd0826f1ca6584212ebdfaa7fefde101b818f4a2cd0450b7997cc1f663d",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:f4d8d00e8025b0fd6b3158833a8a457f6b105738de4510a28328a5cadb7c84c8",
+        "cases.json": "sha256:ffd9e519e2a7bb749ee9f7b8a05c5c139b8abb68361ce9b72732341f66f01eef",
+        "coverage.json": "sha256:69e2319b56100cffc62096ddefda9bbff40bfc706edfac70bb0f44ff8f58bf2c",
+        "fixtures.json": "sha256:93791f4690bc01c7c8b22dc645b739a62bdcf37d8e4606ffe1134d7f023a7349",
+        "policy.json": "sha256:1a22bdc321c6ecb2b06a3bc19af6343aa6381d08ff6931c25bcd73f57784305d",
+        "provenance.json": "sha256:b49f69dbaa85af5edd2dde8369b4801fc81f00a465faa6caadd221bba3d0f568"
       },
       "cli_version": "0.7.0",
       "case_count": 4,
