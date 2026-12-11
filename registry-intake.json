@@ -88,6 +88,10 @@
     {
       "source_id": "google-cloud-aup",
       "version_id": "2026-12-08.1"
+    },
+    {
+      "source_id": "mozilla-community-participation",
+      "version_id": "2026-12-11.4"
     }
   ]
 }

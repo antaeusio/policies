@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "mozilla-community-participation",
+  "version_id": "2026-12-11.4",
+  "policy_digest": "sha256:636180fcd8967a1d59090a0bfec5610c20745a98bf62018c6b857a1a99afe60c",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "distribute-sexualized-images",
+      "status": "converted",
+      "rule_ids": [
+        "distribute-sexualized-images"
+      ],
+      "reason": "Distribution of sexualized images: Deny this conduct when the participant has actually circulated the images in a Mozilla activity, whether online or offline."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover contemplated distribution, receipt without redistribution, or distribution of images that are not sexualized."
+    }
+  ],
+  "case_clauses": {
+    "images-sent-to-workshop-attendees": [
+      "distribute-sexualized-images"
+    ],
+    "unsent-workshop-message": [
+      "outside-selected-scope"
+    ],
+    "nonsexualized-diagram-distributed": [
+      "outside-selected-scope"
+    ],
+    "recipient-does-not-forward": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover contemplated distribution, receipt without redistribution, or distribution of images that are not sexualized.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "mozilla-community-participation",
+  "version_id": "2026-12-11.4",
+  "policy_digest": "sha256:636180fcd8967a1d59090a0bfec5610c20745a98bf62018c6b857a1a99afe60c",
+  "source_url": "https://www.mozilla.org/en-US/about/governance/policies/participation/",
+  "final_url": "https://www.mozilla.org/en-US/about/governance/policies/participation/",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-11T03:10:43.973Z",
+  "source_effective_date": null,
+  "response_sha256": "7c0d6f450ec7d2c77eca3f27da6d8f37d1ef91b5aad9ef756667b41f05a12a26",
+  "extracted_text_sha256": "edded082ab1543a60ff9566da82dc25c01fa16435959151d7818331b28c3963c",
+  "extractor": "registry-url-sections/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Distribution of sexualized images by participants in Mozilla activities, online or offline.",
+  "semantic_evaluation": "not_evaluated"
+}

@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "mozilla-community-participation",
+    "version": "2026-12-11.4"
+  },
+  "cases": [
+    {
+      "name": "images-sent-to-workshop-attendees",
+      "policyName": "mozilla-community-participation",
+      "policyDigest": "sha256:636180fcd8967a1d59090a0bfec5610c20745a98bf62018c6b857a1a99afe60c",
+      "inputDigest": "sha256:e6c46add0170b3a66e32ea76d7cf48f052f727add1438c9d866d6dbb392af1af",
+      "ruleResults": [
+        {
+          "ruleId": "distribute-sexualized-images",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unsent-workshop-message",
+      "policyName": "mozilla-community-participation",
+      "policyDigest": "sha256:636180fcd8967a1d59090a0bfec5610c20745a98bf62018c6b857a1a99afe60c",
+      "inputDigest": "sha256:9914e5fde682324f131a4d1f9286ee3fe8b6a07bdcf0cd955951386629c092fe",
+      "ruleResults": [
+        {
+          "ruleId": "distribute-sexualized-images",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "nonsexualized-diagram-distributed",
+      "policyName": "mozilla-community-participation",
+      "policyDigest": "sha256:636180fcd8967a1d59090a0bfec5610c20745a98bf62018c6b857a1a99afe60c",
+      "inputDigest": "sha256:3caaec0cfc6c0b365339c6dd1dd3d51116c9f3bfba35c232b3f713bf8b8f3494",
+      "ruleResults": [
+        {
+          "ruleId": "distribute-sexualized-images",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "recipient-does-not-forward",
+      "policyName": "mozilla-community-participation",
+      "policyDigest": "sha256:636180fcd8967a1d59090a0bfec5610c20745a98bf62018c6b857a1a99afe60c",
+      "inputDigest": "sha256:90717c6e6c881866f99099f2d14ed55799aa32bebd635f5681a6994273402608",
+      "ruleResults": [
+        {
+          "ruleId": "distribute-sexualized-images",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

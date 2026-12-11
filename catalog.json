@@ -546,6 +546,20 @@
         "result": "readable"
       },
       "scope_notes": "English text expressly describing a coordinated exchange in which the creator offers to subscribe to another YouTube channel only if its creator subscribes back, to inflate subscriber counts artificially."
+    },
+    {
+      "id": "mozilla-community-participation",
+      "organization": "Mozilla",
+      "title": "Distribution of Sexualized Images in Mozilla Activities",
+      "url": "https://www.mozilla.org/en-US/about/governance/policies/participation/",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-11",
+        "result": "readable"
+      },
+      "scope_notes": "Distribution of sexualized images by participants in Mozilla activities, online or offline."
     }
   ],
   "versions": [
@@ -1040,6 +1054,23 @@
       },
       "cli_version": "0.7.0",
       "case_count": 6,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "mozilla-community-participation",
+      "version_id": "2026-12-11.4",
+      "policy_digest": "sha256:636180fcd8967a1d59090a0bfec5610c20745a98bf62018c6b857a1a99afe60c",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:6182da0bb57d0e55824ad2863091c953a26b5a607156f32e703cddad9b1ac269",
+        "cases.json": "sha256:fa32b782f2c942523fe9ac4d3acc68d3b1eeec9db63c17ef11b93af5198cade7",
+        "coverage.json": "sha256:c8238036d3c708693b90af814b400784949d5936b28ad48c113511a5e4ef1b13",
+        "fixtures.json": "sha256:8bafa873c33b58cf85400979d32b09227e5ca336ecd77412486159e6e83ad4b7",
+        "policy.json": "sha256:35fdf13d9e0d43a2bd3527fe3c7bcfeef1e5a7ce52a1d00157ec0921ac74bec7",
+        "provenance.json": "sha256:5c16eb70c9ff9a233b85af428a4b294648eb3c54ba657a65b91cd55d910008db"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
       "semantic_evaluation": "not_evaluated"
     }
   ]

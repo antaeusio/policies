@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "mozilla-community-participation"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "distribute-sexualized-images",
+        "when": "A participant in a Mozilla activity distributes sexualized images as part of that activity.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

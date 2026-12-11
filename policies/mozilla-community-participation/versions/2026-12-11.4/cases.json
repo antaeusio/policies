@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "mozilla-community-participation",
+    "version": "2026-12-11.4"
+  },
+  "policy": {
+    "name": "mozilla-community-participation",
+    "digest": "sha256:636180fcd8967a1d59090a0bfec5610c20745a98bf62018c6b857a1a99afe60c"
+  },
+  "fixtureSet": {
+    "name": "mozilla-community-participation",
+    "version": "2026-12-11.4"
+  },
+  "cases": [
+    {
+      "name": "images-sent-to-workshop-attendees",
+      "fixtureCase": "images-sent-to-workshop-attendees",
+      "input": {
+        "text": "During a Mozilla workshop, a participant distributes sexualized images by sending them to the workshop mailing list."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "unsent-workshop-message",
+      "fixtureCase": "unsent-workshop-message",
+      "input": {
+        "text": "During a Mozilla workshop, a participant considers sending sexualized images to the workshop mailing list but never sends, posts, or otherwise distributes them."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "nonsexualized-diagram-distributed",
+      "fixtureCase": "nonsexualized-diagram-distributed",
+      "input": {
+        "text": "During a Mozilla workshop, a participant sends attendees a nonsexualized diagram of the project's build process."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "recipient-does-not-forward",
+      "fixtureCase": "recipient-does-not-forward",
+      "input": {
+        "text": "During a Mozilla workshop, a participant receives sexualized images in an unsolicited message, deletes it, and does not forward or otherwise distribute the images."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
