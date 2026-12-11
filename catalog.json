@@ -630,6 +630,20 @@
         "result": "readable"
       },
       "scope_notes": "Whitespace changes made while preparing edits to files in the Docker Docs repository."
+    },
+    {
+      "id": "discord-api-contributing",
+      "organization": "Discord",
+      "title": "Discord API Docs: Additions About Unreleased Functionality",
+      "url": "https://raw.githubusercontent.com/discord/discord-api-docs/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-11",
+        "result": "readable"
+      },
+      "scope_notes": "Contributions that add material to the Discord API docs about product functionality that has not yet been released."
     }
   ],
   "versions": [
@@ -1223,6 +1237,23 @@
         "fixtures.json": "sha256:219b480d97b9c0dbf98ad800cdc5545000f25987e023eaf71115aac1e0799ffd",
         "policy.json": "sha256:1d4d28f20eeecbc8d85680881227e4a3d03846e9e2c5dc89dcd4396a4383765c",
         "provenance.json": "sha256:2888a9d9140dbb2c89615a6c78fd5e322fdeff2c7d4189c2c8aa180f405f4abc"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "discord-api-contributing",
+      "version_id": "2026-12-11.17",
+      "policy_digest": "sha256:e7e3c7c66ee8ce03dda953f0bb37447364f27a0f0ccc39c2b0a7cb83407ebb18",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:5933770592ddcbe7a04824b07c46c93e153f1d629f84a4f9d29f981303319c0d",
+        "cases.json": "sha256:21cc9b617d26ae5709663e01001e56f019a719f29abbef760350d418223b85df",
+        "coverage.json": "sha256:2897b2bc150f6a121ffc936a501de07cf9ba617711bbf6562714b0eb4adfab27",
+        "fixtures.json": "sha256:7a08c24ec7434dbde48bd8c5e8ef651840392548628605c07c607e18ae0ab7ad",
+        "policy.json": "sha256:3880e976035289c0f3f9990d26409afac5b3b9f32c2c6a19ece3c912d35de892",
+        "provenance.json": "sha256:2996478811b344b48c7692ebdf4530f4af79913b52263c5b26347c792dbf004b"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

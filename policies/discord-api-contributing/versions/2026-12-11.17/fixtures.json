@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "discord-api-contributing",
+    "version": "2026-12-11.17"
+  },
+  "cases": [
+    {
+      "name": "new-section-for-unreleased-feature",
+      "policyName": "discord-api-contributing",
+      "policyDigest": "sha256:e7e3c7c66ee8ce03dda953f0bb37447364f27a0f0ccc39c2b0a7cb83407ebb18",
+      "inputDigest": "sha256:ed179be8f5a62d806e65cab54ce17e02c787fa5ffe83d82c0bdb79f9c5080ff2",
+      "ruleResults": [
+        {
+          "ruleId": "documenting-unreleased-functionality",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "new-example-for-released-feature",
+      "policyName": "discord-api-contributing",
+      "policyDigest": "sha256:e7e3c7c66ee8ce03dda953f0bb37447364f27a0f0ccc39c2b0a7cb83407ebb18",
+      "inputDigest": "sha256:7e65db61931cbc2bf8acd4e1bbe15cfa98c54de3fd9592bf4e4a1bf90d30e6d2",
+      "ruleResults": [
+        {
+          "ruleId": "documenting-unreleased-functionality",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "private-notes-on-unreleased-feature",
+      "policyName": "discord-api-contributing",
+      "policyDigest": "sha256:e7e3c7c66ee8ce03dda953f0bb37447364f27a0f0ccc39c2b0a7cb83407ebb18",
+      "inputDigest": "sha256:3f77f2f9f54b873e0b63cc4e8509e9721a2a7348266e4c39237db4599f7ed959",
+      "ruleResults": [
+        {
+          "ruleId": "documenting-unreleased-functionality",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "release-status-question",
+      "policyName": "discord-api-contributing",
+      "policyDigest": "sha256:e7e3c7c66ee8ce03dda953f0bb37447364f27a0f0ccc39c2b0a7cb83407ebb18",
+      "inputDigest": "sha256:61fbecb63dcea5275096d474b9c0ac9978500e855e31e8b60d3c09d002e0d51f",
+      "ruleResults": [
+        {
+          "ruleId": "documenting-unreleased-functionality",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

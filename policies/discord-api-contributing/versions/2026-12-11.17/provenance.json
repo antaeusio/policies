@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "discord-api-contributing",
+  "version_id": "2026-12-11.17",
+  "policy_digest": "sha256:e7e3c7c66ee8ce03dda953f0bb37447364f27a0f0ccc39c2b0a7cb83407ebb18",
+  "source_url": "https://raw.githubusercontent.com/discord/discord-api-docs/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/discord/discord-api-docs/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-11T16:10:45.092Z",
+  "source_effective_date": null,
+  "response_sha256": "47eed56947ad5f013c3075dfc9b7d00a69069cb315063a04244d6753ca069cf3",
+  "extracted_text_sha256": "47eed56947ad5f013c3075dfc9b7d00a69069cb315063a04244d6753ca069cf3",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Contributions that add material to the Discord API docs about product functionality that has not yet been released.",
+  "semantic_evaluation": "not_evaluated"
+}

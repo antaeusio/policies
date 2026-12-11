@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "discord-api-contributing",
+    "version": "2026-12-11.17"
+  },
+  "policy": {
+    "name": "discord-api-contributing",
+    "digest": "sha256:e7e3c7c66ee8ce03dda953f0bb37447364f27a0f0ccc39c2b0a7cb83407ebb18"
+  },
+  "fixtureSet": {
+    "name": "discord-api-contributing",
+    "version": "2026-12-11.17"
+  },
+  "cases": [
+    {
+      "name": "new-section-for-unreleased-feature",
+      "fixtureCase": "new-section-for-unreleased-feature",
+      "input": {
+        "text": "A contributor submits a change to the Discord API docs that adds a section explaining how to use a product feature that has not been released."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "new-example-for-released-feature",
+      "fixtureCase": "new-example-for-released-feature",
+      "input": {
+        "text": "A contributor fills a gap in the Discord API docs by adding a usage example for a product feature that has already been released."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "private-notes-on-unreleased-feature",
+      "fixtureCase": "private-notes-on-unreleased-feature",
+      "input": {
+        "text": "A developer explains how an unreleased Discord product feature works in a private notebook, without contributing the notes to the Discord API docs."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "release-status-question",
+      "fixtureCase": "release-status-question",
+      "input": {
+        "text": "A contributor asks in a project discussion whether a Discord product feature has been released, without documenting how it works or proposing a documentation change."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

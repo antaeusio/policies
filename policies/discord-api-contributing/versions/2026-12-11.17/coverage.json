@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "discord-api-contributing",
+  "version_id": "2026-12-11.17",
+  "policy_digest": "sha256:e7e3c7c66ee8ce03dda953f0bb37447364f27a0f0ccc39c2b0a7cb83407ebb18",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "documenting-unreleased-functionality",
+      "status": "converted",
+      "rule_ids": [
+        "documenting-unreleased-functionality"
+      ],
+      "reason": "Documenting unreleased product functionality: The restriction applies to the new documentation in a contribution; asking about a feature without adding documentation does not trigger it."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover additions about released functionality or material that is not contributed to the Discord API docs."
+    }
+  ],
+  "case_clauses": {
+    "new-section-for-unreleased-feature": [
+      "documenting-unreleased-functionality"
+    ],
+    "new-example-for-released-feature": [
+      "outside-selected-scope"
+    ],
+    "private-notes-on-unreleased-feature": [
+      "outside-selected-scope"
+    ],
+    "release-status-question": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover additions about released functionality or material that is not contributed to the Discord API docs.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

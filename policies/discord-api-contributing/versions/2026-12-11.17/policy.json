@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "discord-api-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "documenting-unreleased-functionality",
+        "when": "A contributor submits a change to the Discord API docs that adds documentation about product functionality that has not been released.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

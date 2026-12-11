@@ -112,6 +112,10 @@
     {
       "source_id": "docker-docs-contributing",
       "version_id": "2026-12-11.16"
+    },
+    {
+      "source_id": "discord-api-contributing",
+      "version_id": "2026-12-11.17"
     }
   ]
 }
