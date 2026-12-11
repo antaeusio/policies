@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "atlassian-rovo-contributing",
+  "version_id": "2026-12-11.23",
+  "policy_digest": "sha256:5d2b4c9bd656db6e8d212a6fba942d1446f10d2681e5e95d6ed109d32bfd702c",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "accept-before-cla-signature",
+      "status": "converted",
+      "rule_ids": [
+        "accept-before-cla-signature"
+      ],
+      "reason": "Acceptance before CLA signature: The signature is a prerequisite for Atlassian to accept a repository contribution, not for the contributor to submit it."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover submissions that have not been accepted, contributions accepted after the contributor signs the CLA, or contributions to other projects."
+    }
+  ],
+  "case_clauses": {
+    "unsigned-documentation-accepted": [
+      "accept-before-cla-signature"
+    ],
+    "signature-before-acceptance": [
+      "outside-selected-scope"
+    ],
+    "unsigned-skill-awaits-review": [
+      "outside-selected-scope"
+    ],
+    "unrelated-project-acceptance": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover submissions that have not been accepted, contributions accepted after the contributor signs the CLA, or contributions to other projects.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

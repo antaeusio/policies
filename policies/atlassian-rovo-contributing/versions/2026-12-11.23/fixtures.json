@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "atlassian-rovo-contributing",
+    "version": "2026-12-11.23"
+  },
+  "cases": [
+    {
+      "name": "unsigned-documentation-accepted",
+      "policyName": "atlassian-rovo-contributing",
+      "policyDigest": "sha256:5d2b4c9bd656db6e8d212a6fba942d1446f10d2681e5e95d6ed109d32bfd702c",
+      "inputDigest": "sha256:1fcc9c7cd76e346977ae6dc42002eebfad45a8886b7951bbc10fe69acc9fdd75",
+      "ruleResults": [
+        {
+          "ruleId": "accept-before-cla-signature",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "signature-before-acceptance",
+      "policyName": "atlassian-rovo-contributing",
+      "policyDigest": "sha256:5d2b4c9bd656db6e8d212a6fba942d1446f10d2681e5e95d6ed109d32bfd702c",
+      "inputDigest": "sha256:c896a5150a8abbbf0151a31889ab7bd31d77415d5e8fefc06d90a86082dfabd2",
+      "ruleResults": [
+        {
+          "ruleId": "accept-before-cla-signature",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unsigned-skill-awaits-review",
+      "policyName": "atlassian-rovo-contributing",
+      "policyDigest": "sha256:5d2b4c9bd656db6e8d212a6fba942d1446f10d2681e5e95d6ed109d32bfd702c",
+      "inputDigest": "sha256:1b40a77311940ff0f09aa34065f3176bc6509405068d9905858d6f301e9face8",
+      "ruleResults": [
+        {
+          "ruleId": "accept-before-cla-signature",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unrelated-project-acceptance",
+      "policyName": "atlassian-rovo-contributing",
+      "policyDigest": "sha256:5d2b4c9bd656db6e8d212a6fba942d1446f10d2681e5e95d6ed109d32bfd702c",
+      "inputDigest": "sha256:a75eeb4e33d4fceb772b63f0451571e851d1baa198102448b4873f1472828e72",
+      "ruleResults": [
+        {
+          "ruleId": "accept-before-cla-signature",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

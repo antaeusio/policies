@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "atlassian-rovo-contributing",
+    "version": "2026-12-11.23"
+  },
+  "policy": {
+    "name": "atlassian-rovo-contributing",
+    "digest": "sha256:5d2b4c9bd656db6e8d212a6fba942d1446f10d2681e5e95d6ed109d32bfd702c"
+  },
+  "fixtureSet": {
+    "name": "atlassian-rovo-contributing",
+    "version": "2026-12-11.23"
+  },
+  "cases": [
+    {
+      "name": "unsigned-documentation-accepted",
+      "fixtureCase": "unsigned-documentation-accepted",
+      "input": {
+        "text": "Atlassian accepts Mira’s documentation correction for the Rovo MCP Server repository before Mira has signed the Contributor License Agreement."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "signature-before-acceptance",
+      "fixtureCase": "signature-before-acceptance",
+      "input": {
+        "text": "Jules signs the Contributor License Agreement before Atlassian accepts Jules’s manifest correction for the Rovo MCP Server repository."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unsigned-skill-awaits-review",
+      "fixtureCase": "unsigned-skill-awaits-review",
+      "input": {
+        "text": "Rina submits a skill update for the Rovo MCP Server repository without having signed the Contributor License Agreement. The pull request is awaiting review and Atlassian has not accepted it."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unrelated-project-acceptance",
+      "fixtureCase": "unrelated-project-acceptance",
+      "input": {
+        "text": "A maintainer of an unrelated open-source project accepts Omar’s documentation patch for that project. Omar has not signed Atlassian’s Contributor License Agreement."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

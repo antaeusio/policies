@@ -128,6 +128,10 @@
     {
       "source_id": "meta-react-conduct",
       "version_id": "2026-12-11.22"
+    },
+    {
+      "source_id": "atlassian-rovo-contributing",
+      "version_id": "2026-12-11.23"
     }
   ]
 }

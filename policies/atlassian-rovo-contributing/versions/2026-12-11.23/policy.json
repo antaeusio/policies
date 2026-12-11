@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "atlassian-rovo-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "accept-before-cla-signature",
+        "when": "Atlassian accepts a contribution to the Rovo MCP Server repository before the contributor has signed the Contributor License Agreement (CLA).",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

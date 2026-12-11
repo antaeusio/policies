@@ -686,6 +686,20 @@
         "result": "readable"
       },
       "scope_notes": "Covers publication by React project participants in project spaces, in public while representing the project or community, and outside project spaces when there is a reasonable belief the behavior may negatively affect the project or community."
+    },
+    {
+      "id": "atlassian-rovo-contributing",
+      "organization": "Atlassian",
+      "title": "Accepting a Rovo MCP Server contribution before CLA signature",
+      "url": "https://raw.githubusercontent.com/atlassian/atlassian-mcp-server/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-11",
+        "result": "readable"
+      },
+      "scope_notes": "Acceptance by Atlassian of contributions to the Rovo MCP Server repository."
     }
   ],
   "versions": [
@@ -1347,6 +1361,23 @@
         "fixtures.json": "sha256:3ce8b736706faee169300b5b63d53a64eb6fadf34218aba5b650f91d7764b626",
         "policy.json": "sha256:4d42b003bbe1859dcf514607d65a03c730810d5c99ff9e71433cac1b13f4d698",
         "provenance.json": "sha256:6d2068f64ef4175bb97cacfc24d90164c64b1d985e76ab63af39635051ab86de"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "atlassian-rovo-contributing",
+      "version_id": "2026-12-11.23",
+      "policy_digest": "sha256:5d2b4c9bd656db6e8d212a6fba942d1446f10d2681e5e95d6ed109d32bfd702c",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:7aadae87c7cfd99448cd1eae9551f56b20ea8acc87da49ca002809fb16f013d4",
+        "cases.json": "sha256:e3a8b2116580d34a22ccde8ed8d558275f95823d74edec2c63e9eaee0cb5f3ee",
+        "coverage.json": "sha256:d28b1d17cd530c37be8085a058f1c6524e02d38935ef9880ddc9675e38ea7267",
+        "fixtures.json": "sha256:3b0969ac93e59ae94b5e2bb41756c526aa96a252cc2b2598f2dbcf7de602b599",
+        "policy.json": "sha256:2f90f4e9939211366a62fbb86a14cf8c019015c818c0553dbe6fcc6ac3f6c512",
+        "provenance.json": "sha256:ffa789c5be8446187e0c06e1987152c3a7356fabe626b981c1cc034b1782f81d"
       },
       "cli_version": "0.7.0",
       "case_count": 4,
