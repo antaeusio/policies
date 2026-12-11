@@ -588,6 +588,20 @@
         "result": "readable"
       },
       "scope_notes": "This rule covers attempts to acquire an npm account name in exchange for payment, whether or not the purchase goes through."
+    },
+    {
+      "id": "openjs-conduct",
+      "organization": "OpenJS Foundation",
+      "title": "Sharing marketing outside OpenJS community norms",
+      "url": "https://raw.githubusercontent.com/openjs-foundation/cross-project-council/main/CODE_OF_CONDUCT.md",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-11",
+        "result": "readable"
+      },
+      "scope_notes": "Sharing marketing content within OpenJS Foundation community spaces or while officially representing the community elsewhere."
     }
   ],
   "versions": [
@@ -1130,6 +1144,23 @@
         "fixtures.json": "sha256:6da1bb56699bdd418772e95f9aab52653b0f58a24f4e264e820fdc07d3eef9ff",
         "policy.json": "sha256:8ef4f4a856d0e689251f2a5e2e541aec3e2467ff82612114389909a0170a43b0",
         "provenance.json": "sha256:eb02f425ae8bd0eefc1117cb43aa6eed0d797a5f050a9173ad93bc53b0ae9ca2"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "openjs-conduct",
+      "version_id": "2026-12-11.8",
+      "policy_digest": "sha256:3542b264be103d5fb39722516970c978981b46df3cefc2d6b1750cb4eb2291c5",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:b20a1c6fc87b4000b1b50bc415ade39a7cfff1e1af310e455a4c0755a7ea9406",
+        "cases.json": "sha256:1884a680c6b978f3ee2409feb993dfd8983dce82f493a42854861238fff7001b",
+        "coverage.json": "sha256:7f9f5c90589a630be18d31f30df6dcc795e694d000ef299629e04843d7276a38",
+        "fixtures.json": "sha256:afe9f7efe0895bae5b3e5b2c5f40317d99b198d67f44f605a212d4108337accf",
+        "policy.json": "sha256:31eb3f81d0653e145db56b23b6d98832d70d31eaa428cef334e8b4c106d62128",
+        "provenance.json": "sha256:eeb8fe7c072356d2fda84828fc1b06b90340fc3dbf6cf6117b61f0a954d97b0b"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

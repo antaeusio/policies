@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "openjs-conduct"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "out-of-norm-marketing",
+        "when": "A person shares marketing content in an OpenJS Foundation community space or while officially representing the community, and the way they share it falls outside that community’s norms.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

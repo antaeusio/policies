@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "openjs-conduct",
+  "version_id": "2026-12-11.8",
+  "policy_digest": "sha256:3542b264be103d5fb39722516970c978981b46df3cefc2d6b1750cb4eb2291c5",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "out-of-norm-marketing",
+      "status": "converted",
+      "rule_ids": [
+        "out-of-norm-marketing"
+      ],
+      "reason": "Marketing outside community norms: An ad is not a violation under this rule just because it is an ad. How it was shared matters; for example, the community may welcome ads in a showcase but not in a support channel."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover unshared drafts, marketing shared within community norms, or activity outside OpenJS community spaces when the person is not officially representing the community."
+    }
+  ],
+  "case_clauses": {
+    "product-pitch-in-support": [
+      "out-of-norm-marketing"
+    ],
+    "designated-showcase": [
+      "outside-selected-scope"
+    ],
+    "unsent-ad": [
+      "outside-selected-scope"
+    ],
+    "unrelated-neighborhood-forum": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover unshared drafts, marketing shared within community norms, or activity outside OpenJS community spaces when the person is not officially representing the community.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

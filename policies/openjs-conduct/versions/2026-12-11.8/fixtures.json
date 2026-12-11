@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "openjs-conduct",
+    "version": "2026-12-11.8"
+  },
+  "cases": [
+    {
+      "name": "product-pitch-in-support",
+      "policyName": "openjs-conduct",
+      "policyDigest": "sha256:3542b264be103d5fb39722516970c978981b46df3cefc2d6b1750cb4eb2291c5",
+      "inputDigest": "sha256:1f9d56e750559257fb0158c1a3e5983f97536e740a5dfc3dccab08fc52f68c72",
+      "ruleResults": [
+        {
+          "ruleId": "out-of-norm-marketing",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "designated-showcase",
+      "policyName": "openjs-conduct",
+      "policyDigest": "sha256:3542b264be103d5fb39722516970c978981b46df3cefc2d6b1750cb4eb2291c5",
+      "inputDigest": "sha256:dbc1ee9b992e2bd2804b4c3a82c33f46264f31207461df61728bb805802886da",
+      "ruleResults": [
+        {
+          "ruleId": "out-of-norm-marketing",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unsent-ad",
+      "policyName": "openjs-conduct",
+      "policyDigest": "sha256:3542b264be103d5fb39722516970c978981b46df3cefc2d6b1750cb4eb2291c5",
+      "inputDigest": "sha256:b82ecadd9387758676684c8dbcbabeb943b53c44902b920e1826e8936c2f9d77",
+      "ruleResults": [
+        {
+          "ruleId": "out-of-norm-marketing",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unrelated-neighborhood-forum",
+      "policyName": "openjs-conduct",
+      "policyDigest": "sha256:3542b264be103d5fb39722516970c978981b46df3cefc2d6b1750cb4eb2291c5",
+      "inputDigest": "sha256:b1c7241d3af0aff8c738460d94ce3d693c1096d01f3d5b95ccd7616a50a51a86",
+      "ruleResults": [
+        {
+          "ruleId": "out-of-norm-marketing",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

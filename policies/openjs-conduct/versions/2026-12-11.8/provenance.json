@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "openjs-conduct",
+  "version_id": "2026-12-11.8",
+  "policy_digest": "sha256:3542b264be103d5fb39722516970c978981b46df3cefc2d6b1750cb4eb2291c5",
+  "source_url": "https://raw.githubusercontent.com/openjs-foundation/cross-project-council/main/CODE_OF_CONDUCT.md",
+  "final_url": "https://raw.githubusercontent.com/openjs-foundation/cross-project-council/main/CODE_OF_CONDUCT.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-11T07:10:43.486Z",
+  "source_effective_date": null,
+  "response_sha256": "2626062caa70e1395aeeb28aeb833967c1896b80759c1233b624dd773d162ba1",
+  "extracted_text_sha256": "2626062caa70e1395aeeb28aeb833967c1896b80759c1233b624dd773d162ba1",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Sharing marketing content within OpenJS Foundation community spaces or while officially representing the community elsewhere.",
+  "semantic_evaluation": "not_evaluated"
+}

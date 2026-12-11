@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "openjs-conduct",
+    "version": "2026-12-11.8"
+  },
+  "policy": {
+    "name": "openjs-conduct",
+    "digest": "sha256:3542b264be103d5fb39722516970c978981b46df3cefc2d6b1750cb4eb2291c5"
+  },
+  "fixtureSet": {
+    "name": "openjs-conduct",
+    "version": "2026-12-11.8"
+  },
+  "cases": [
+    {
+      "name": "product-pitch-in-support",
+      "fixtureCase": "product-pitch-in-support",
+      "input": {
+        "text": "In an OpenJS project’s support channel, a participant posts a product ad with a subscription link. The channel’s norms reserve marketing posts for a separate showcase channel."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "designated-showcase",
+      "fixtureCase": "designated-showcase",
+      "input": {
+        "text": "A participant posts a product ad in an OpenJS project’s showcase channel, where community norms expressly allow that kind of marketing post."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unsent-ad",
+      "fixtureCase": "unsent-ad",
+      "input": {
+        "text": "A participant drafts a product ad intended for an OpenJS project’s support channel, where marketing posts are outside community norms, but keeps the draft private and never shares it."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unrelated-neighborhood-forum",
+      "fixtureCase": "unrelated-neighborhood-forum",
+      "input": {
+        "text": "A participant posts a product ad in an unrelated neighborhood forum that does not normally allow ads. The forum is not an OpenJS community space, and the participant is not officially representing the OpenJS community."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
