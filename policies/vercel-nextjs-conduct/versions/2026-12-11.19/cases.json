@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "vercel-nextjs-conduct",
+    "version": "2026-12-11.19"
+  },
+  "policy": {
+    "name": "vercel-nextjs-conduct",
+    "digest": "sha256:1a240897cbb4213e59cc9737eb59304f2d8e7fa1dcf5e0a0de42de75f9e9a91e"
+  },
+  "fixtureSet": {
+    "name": "vercel-nextjs-conduct",
+    "version": "2026-12-11.19"
+  },
+  "cases": [
+    {
+      "name": "private-address-posted-without-permission",
+      "fixtureCase": "private-address-posted-without-permission",
+      "input": {
+        "text": "In a Next.js community discussion, Mira posts another participant’s private home address without that participant’s explicit permission."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "private-address-posted-with-permission",
+      "fixtureCase": "private-address-posted-with-permission",
+      "input": {
+        "text": "In a Next.js community discussion, Rowan posts another participant’s private mailing address after that participant explicitly gives Rowan permission to publish it there."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "own-address-posted",
+      "fixtureCase": "own-address-posted",
+      "input": {
+        "text": "In a Next.js community discussion, Jules posts their own private mailing address and does not disclose anyone else’s address."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "address-in-unpublished-draft",
+      "fixtureCase": "address-in-unpublished-draft",
+      "input": {
+        "text": "Nico types another participant’s private home address into a local draft intended for a Next.js community discussion. The participant has not given explicit permission, and Nico never posts or shares the draft."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

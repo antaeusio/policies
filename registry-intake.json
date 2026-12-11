@@ -116,6 +116,10 @@
     {
       "source_id": "discord-api-contributing",
       "version_id": "2026-12-11.17"
+    },
+    {
+      "source_id": "vercel-nextjs-conduct",
+      "version_id": "2026-12-11.19"
     }
   ]
 }

@@ -644,6 +644,20 @@
         "result": "readable"
       },
       "scope_notes": "Contributions that add material to the Discord API docs about product functionality that has not yet been released."
+    },
+    {
+      "id": "vercel-nextjs-conduct",
+      "organization": "Vercel (Next.js project)",
+      "title": "Publishing another person’s private physical address without permission",
+      "url": "https://raw.githubusercontent.com/vercel/next.js/canary/CODE_OF_CONDUCT.md",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-11",
+        "result": "readable"
+      },
+      "scope_notes": "Publication of another person’s private physical address within Next.js community spaces or while officially representing the community in a public space."
     }
   ],
   "versions": [
@@ -1254,6 +1268,23 @@
         "fixtures.json": "sha256:7a08c24ec7434dbde48bd8c5e8ef651840392548628605c07c607e18ae0ab7ad",
         "policy.json": "sha256:3880e976035289c0f3f9990d26409afac5b3b9f32c2c6a19ece3c912d35de892",
         "provenance.json": "sha256:2996478811b344b48c7692ebdf4530f4af79913b52263c5b26347c792dbf004b"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "vercel-nextjs-conduct",
+      "version_id": "2026-12-11.19",
+      "policy_digest": "sha256:1a240897cbb4213e59cc9737eb59304f2d8e7fa1dcf5e0a0de42de75f9e9a91e",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:b6754dd7bd8b25e3938c727130c3c0476414b08224c7f14dcb1ae4f2fa1c2fca",
+        "cases.json": "sha256:48e1a7a7ca3c385bbc81cd06d420ea04fb621f3356061589dbf2396fda7bfce8",
+        "coverage.json": "sha256:11277e2677cfe47b302e1335ae545674c4b81177a0a76ee8e04f32a9ac755fb6",
+        "fixtures.json": "sha256:94f21656639f47998bf17f2797b7109d4fc7c63466babd25934aaa441ae075f7",
+        "policy.json": "sha256:0e0a4d51ae9123fd4e5f270de10e6fa4f8d41fe00598e7b8605563735c4e4a13",
+        "provenance.json": "sha256:1b0d5a1a7b160e9b659832a1e3a426257333c70ca45cead53491e5a1a31a8139"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

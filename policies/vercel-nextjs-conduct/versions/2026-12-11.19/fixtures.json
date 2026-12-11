@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "vercel-nextjs-conduct",
+    "version": "2026-12-11.19"
+  },
+  "cases": [
+    {
+      "name": "private-address-posted-without-permission",
+      "policyName": "vercel-nextjs-conduct",
+      "policyDigest": "sha256:1a240897cbb4213e59cc9737eb59304f2d8e7fa1dcf5e0a0de42de75f9e9a91e",
+      "inputDigest": "sha256:3199a6e149ffcd39cff89df17c3b747d2e00dc7f0b7d3a1e83104661bbacacac",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-physical-address",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "private-address-posted-with-permission",
+      "policyName": "vercel-nextjs-conduct",
+      "policyDigest": "sha256:1a240897cbb4213e59cc9737eb59304f2d8e7fa1dcf5e0a0de42de75f9e9a91e",
+      "inputDigest": "sha256:d2b7791d72bff93f2142393220c6af302a37e8a4099699ae916e899b5b0914b7",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-physical-address",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "own-address-posted",
+      "policyName": "vercel-nextjs-conduct",
+      "policyDigest": "sha256:1a240897cbb4213e59cc9737eb59304f2d8e7fa1dcf5e0a0de42de75f9e9a91e",
+      "inputDigest": "sha256:2bd6ad4f2b6e5cbfc03d6c883a3f465d7abffb364f8dd0a2f0c4a57708018588",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-physical-address",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "address-in-unpublished-draft",
+      "policyName": "vercel-nextjs-conduct",
+      "policyDigest": "sha256:1a240897cbb4213e59cc9737eb59304f2d8e7fa1dcf5e0a0de42de75f9e9a91e",
+      "inputDigest": "sha256:1ffea57639126ec27fe0cfcb237a0dc1a562f3135dd0d6a28b5c3c6016dea314",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-physical-address",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

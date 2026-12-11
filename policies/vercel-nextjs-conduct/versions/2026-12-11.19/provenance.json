@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "vercel-nextjs-conduct",
+  "version_id": "2026-12-11.19",
+  "policy_digest": "sha256:1a240897cbb4213e59cc9737eb59304f2d8e7fa1dcf5e0a0de42de75f9e9a91e",
+  "source_url": "https://raw.githubusercontent.com/vercel/next.js/canary/CODE_OF_CONDUCT.md",
+  "final_url": "https://raw.githubusercontent.com/vercel/next.js/canary/CODE_OF_CONDUCT.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-11T18:10:43.978Z",
+  "source_effective_date": null,
+  "response_sha256": "620dcd7d5eda4c332b3bcf574d8fd07bc821ba266ff1dd49cfe64e6a0e826185",
+  "extracted_text_sha256": "620dcd7d5eda4c332b3bcf574d8fd07bc821ba266ff1dd49cfe64e6a0e826185",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Publication of another person’s private physical address within Next.js community spaces or while officially representing the community in a public space.",
+  "semantic_evaluation": "not_evaluated"
+}

@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "vercel-nextjs-conduct"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "publish-private-physical-address",
+        "when": "An individual in a Next.js community space, or officially representing the community in a public space, publishes another person’s private physical address without that person’s explicit permission.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}
