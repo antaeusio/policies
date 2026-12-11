@@ -92,6 +92,10 @@
     {
       "source_id": "mozilla-community-participation",
       "version_id": "2026-12-11.4"
+    },
+    {
+      "source_id": "github-appeal-and-reinstatement",
+      "version_id": "2026-12-11.5"
     }
   ]
 }

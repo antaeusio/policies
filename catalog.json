@@ -560,6 +560,20 @@
         "result": "readable"
       },
       "scope_notes": "Distribution of sexualized images by participants in Mozilla activities, online or offline."
+    },
+    {
+      "id": "github-appeal-and-reinstatement",
+      "organization": "GitHub",
+      "title": "Automated decisions on GitHub and npm Appeals",
+      "url": "https://raw.githubusercontent.com/github/docs/main/content/site-policy/acceptable-use-policies/github-appeal-and-reinstatement.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-11",
+        "result": "readable"
+      },
+      "scope_notes": "Covers who or what decides the outcome when a user disputes a GitHub or npm moderation decision through the Appeal process."
     }
   ],
   "versions": [
@@ -1068,6 +1082,23 @@
         "fixtures.json": "sha256:8bafa873c33b58cf85400979d32b09227e5ca336ecd77412486159e6e83ad4b7",
         "policy.json": "sha256:35fdf13d9e0d43a2bd3527fe3c7bcfeef1e5a7ce52a1d00157ec0921ac74bec7",
         "provenance.json": "sha256:5c16eb70c9ff9a233b85af428a4b294648eb3c54ba657a65b91cd55d910008db"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "github-appeal-and-reinstatement",
+      "version_id": "2026-12-11.5",
+      "policy_digest": "sha256:144f4a52b1e564c718559f987e409ec0e0b10bc12647db56a23f4ec575158956",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:2683d7d1c0663938cf2ce12a5398416f529ca31a52bc014fd8813f7c4c544c3a",
+        "cases.json": "sha256:93cc7a4434511d7e3cd5ea953bbe92ae74ecd9b62eba8ed1795574782f3e5ee7",
+        "coverage.json": "sha256:e13ee1ed13fb527f9d3d7ed56c86dfb4d1ae35653ad30e4c23d909802d1a0821",
+        "fixtures.json": "sha256:2568e053f8f3f7e05706f13c640d33e4211b1b4ef35ff11b95c03612dc70f194",
+        "policy.json": "sha256:4b02d4e5cfb756e450ab41368ce15437613673e6f5bb9e5c9fdc03e5b6b72fef",
+        "provenance.json": "sha256:7d08c23754d6fbcf919a4260c4b9aac1a35b0a3abdb4a6c0460d63cdbddb36d9"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

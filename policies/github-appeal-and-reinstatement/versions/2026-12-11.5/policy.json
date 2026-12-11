@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "github-appeal-and-reinstatement"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "automated-appeal-decision",
+        "when": "GitHub uses an automated means to decide the outcome of an Appeal of a moderation decision on GitHub or npm.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

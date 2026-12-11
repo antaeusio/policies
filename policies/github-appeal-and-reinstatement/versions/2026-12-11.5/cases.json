@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "github-appeal-and-reinstatement",
+    "version": "2026-12-11.5"
+  },
+  "policy": {
+    "name": "github-appeal-and-reinstatement",
+    "digest": "sha256:144f4a52b1e564c718559f987e409ec0e0b10bc12647db56a23f4ec575158956"
+  },
+  "fixtureSet": {
+    "name": "github-appeal-and-reinstatement",
+    "version": "2026-12-11.5"
+  },
+  "cases": [
+    {
+      "name": "automatic-appeal-denial",
+      "fixtureCase": "automatic-appeal-denial",
+      "input": {
+        "text": "A user appeals a GitHub account suspension, disputing that a violation occurred. GitHub's automated system makes the decision to deny the Appeal without a human deciding it."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "automated-routing-only",
+      "fixtureCase": "automated-routing-only",
+      "input": {
+        "text": "An automated tool routes an npm Appeal about a publishing block to a GitHub staff reviewer. The reviewer evaluates the Appeal and decides the outcome."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "human-appeal-decision",
+      "fixtureCase": "human-appeal-decision",
+      "input": {
+        "text": "A GitHub staff reviewer reads a user's explanation disputing a content restriction and decides to reverse the restriction."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "automated-invoice-reminder",
+      "fixtureCase": "automated-invoice-reminder",
+      "input": {
+        "text": "A GitHub billing system automatically decides when to send an invoice reminder. No moderation Appeal is involved."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

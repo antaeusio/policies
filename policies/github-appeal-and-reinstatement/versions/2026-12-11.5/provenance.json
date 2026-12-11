@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "github-appeal-and-reinstatement",
+  "version_id": "2026-12-11.5",
+  "policy_digest": "sha256:144f4a52b1e564c718559f987e409ec0e0b10bc12647db56a23f4ec575158956",
+  "source_url": "https://raw.githubusercontent.com/github/docs/main/content/site-policy/acceptable-use-policies/github-appeal-and-reinstatement.md",
+  "final_url": "https://raw.githubusercontent.com/github/docs/main/content/site-policy/acceptable-use-policies/github-appeal-and-reinstatement.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-11T04:10:42.932Z",
+  "source_effective_date": null,
+  "response_sha256": "b4e27877f95aea887a5aade47ff63c6d17c71c9f26474c012231b744fbe47fad",
+  "extracted_text_sha256": "b4e27877f95aea887a5aade47ff63c6d17c71c9f26474c012231b744fbe47fad",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Covers who or what decides the outcome when a user disputes a GitHub or npm moderation decision through the Appeal process.",
+  "semantic_evaluation": "not_evaluated"
+}

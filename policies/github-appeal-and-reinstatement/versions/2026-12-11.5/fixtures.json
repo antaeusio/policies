@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "github-appeal-and-reinstatement",
+    "version": "2026-12-11.5"
+  },
+  "cases": [
+    {
+      "name": "automatic-appeal-denial",
+      "policyName": "github-appeal-and-reinstatement",
+      "policyDigest": "sha256:144f4a52b1e564c718559f987e409ec0e0b10bc12647db56a23f4ec575158956",
+      "inputDigest": "sha256:77a4c0a3fdb6147ad1ed3a05ba9932014fbec2c0272a6fdb7f3a7fac8c7c668d",
+      "ruleResults": [
+        {
+          "ruleId": "automated-appeal-decision",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "automated-routing-only",
+      "policyName": "github-appeal-and-reinstatement",
+      "policyDigest": "sha256:144f4a52b1e564c718559f987e409ec0e0b10bc12647db56a23f4ec575158956",
+      "inputDigest": "sha256:53d2670fe8885a7acd89aab18dfc78e14f518a555ca79467f4ef6e86defa54e2",
+      "ruleResults": [
+        {
+          "ruleId": "automated-appeal-decision",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "human-appeal-decision",
+      "policyName": "github-appeal-and-reinstatement",
+      "policyDigest": "sha256:144f4a52b1e564c718559f987e409ec0e0b10bc12647db56a23f4ec575158956",
+      "inputDigest": "sha256:cce94574b0a186ab433969575b5330656af1ed058714447b5116add219db7650",
+      "ruleResults": [
+        {
+          "ruleId": "automated-appeal-decision",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "automated-invoice-reminder",
+      "policyName": "github-appeal-and-reinstatement",
+      "policyDigest": "sha256:144f4a52b1e564c718559f987e409ec0e0b10bc12647db56a23f4ec575158956",
+      "inputDigest": "sha256:cb88a82f57d97b1237fecefabd5b0a319665cec045057358b60945ba574deff4",
+      "ruleResults": [
+        {
+          "ruleId": "automated-appeal-decision",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "github-appeal-and-reinstatement",
+  "version_id": "2026-12-11.5",
+  "policy_digest": "sha256:144f4a52b1e564c718559f987e409ec0e0b10bc12647db56a23f4ec575158956",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "automated-appeal-decision",
+      "status": "converted",
+      "rule_ids": [
+        "automated-appeal-decision"
+      ],
+      "reason": "Automated Appeal decisions: A human must determine the outcome, whether the Appeal is granted or denied."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover automation that only routes an Appeal or other automated decisions that do not resolve an Appeal."
+    }
+  ],
+  "case_clauses": {
+    "automatic-appeal-denial": [
+      "automated-appeal-decision"
+    ],
+    "automated-routing-only": [
+      "outside-selected-scope"
+    ],
+    "human-appeal-decision": [
+      "outside-selected-scope"
+    ],
+    "automated-invoice-reminder": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover automation that only routes an Appeal or other automated decisions that do not resolve an Appeal.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}
