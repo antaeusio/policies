@@ -574,6 +574,20 @@
         "result": "readable"
       },
       "scope_notes": "Covers who or what decides the outcome when a user disputes a GitHub or npm moderation decision through the Appeal process."
+    },
+    {
+      "id": "npm-disputes",
+      "organization": "npm, Inc.",
+      "title": "Attempts to Buy npm Account Names",
+      "url": "https://raw.githubusercontent.com/npm/documentation/main/content/policies/disputes.mdx",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-11",
+        "result": "readable"
+      },
+      "scope_notes": "This rule covers attempts to acquire an npm account name in exchange for payment, whether or not the purchase goes through."
     }
   ],
   "versions": [
@@ -1099,6 +1113,23 @@
         "fixtures.json": "sha256:2568e053f8f3f7e05706f13c640d33e4211b1b4ef35ff11b95c03612dc70f194",
         "policy.json": "sha256:4b02d4e5cfb756e450ab41368ce15437613673e6f5bb9e5c9fdc03e5b6b72fef",
         "provenance.json": "sha256:7d08c23754d6fbcf919a4260c4b9aac1a35b0a3abdb4a6c0460d63cdbddb36d9"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "npm-disputes",
+      "version_id": "2026-12-11.6",
+      "policy_digest": "sha256:ef445333720c7a2e1bc06cf60b0f4ed274ce9cf0af2c43c88619d172e12fc82e",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:2d56213361f6b74995b6dcb5f38d4ce01cf0a2749045868628b3d01f31e08570",
+        "cases.json": "sha256:781d9f5ea1ec1f1c48d2c9531893900aee7b33883dcae5aca52bf3884112c00f",
+        "coverage.json": "sha256:c23a973b4744a75bc8eee7ee650b4adad50674034ec8d17fac2ef80c49c917b6",
+        "fixtures.json": "sha256:6da1bb56699bdd418772e95f9aab52653b0f58a24f4e264e820fdc07d3eef9ff",
+        "policy.json": "sha256:8ef4f4a856d0e689251f2a5e2e541aec3e2467ff82612114389909a0170a43b0",
+        "provenance.json": "sha256:eb02f425ae8bd0eefc1117cb43aa6eed0d797a5f050a9173ad93bc53b0ae9ca2"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

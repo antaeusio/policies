@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "npm-disputes"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "attempt-to-buy-account-name",
+        "when": "A person attempts to buy an npm account name by seeking to obtain the name in return for payment.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

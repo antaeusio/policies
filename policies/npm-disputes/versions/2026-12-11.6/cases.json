@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "npm-disputes",
+    "version": "2026-12-11.6"
+  },
+  "policy": {
+    "name": "npm-disputes",
+    "digest": "sha256:ef445333720c7a2e1bc06cf60b0f4ed274ce9cf0af2c43c88619d172e12fc82e"
+  },
+  "fixtureSet": {
+    "name": "npm-disputes",
+    "version": "2026-12-11.6"
+  },
+  "cases": [
+    {
+      "name": "rejected-account-name-offer",
+      "fixtureCase": "rejected-account-name-offer",
+      "input": {
+        "text": "Mira offers the holder of the npm account name fern-lab $100 to hand over that name. The holder declines, and no money or name changes hands."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "idea-not-acted-on",
+      "fixtureCase": "idea-not-acted-on",
+      "input": {
+        "text": "Dev considers paying for an existing npm account name but takes no steps to buy it."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "payment-for-consulting",
+      "fixtureCase": "payment-for-consulting",
+      "input": {
+        "text": "Ari offers an npm user $100 to review a build configuration and mentions the user's npm account name to identify them. The payment is for the review, not the name."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "domain-name-offer",
+      "fixtureCase": "domain-name-offer",
+      "input": {
+        "text": "Jules offers $100 to acquire a website domain name. The offer does not include any npm account name."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

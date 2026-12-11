@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "npm-disputes",
+    "version": "2026-12-11.6"
+  },
+  "cases": [
+    {
+      "name": "rejected-account-name-offer",
+      "policyName": "npm-disputes",
+      "policyDigest": "sha256:ef445333720c7a2e1bc06cf60b0f4ed274ce9cf0af2c43c88619d172e12fc82e",
+      "inputDigest": "sha256:22f3948c5e15fddadb2fc363ccca90d0c5d261eb52476a17a51ded852edc1f41",
+      "ruleResults": [
+        {
+          "ruleId": "attempt-to-buy-account-name",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "idea-not-acted-on",
+      "policyName": "npm-disputes",
+      "policyDigest": "sha256:ef445333720c7a2e1bc06cf60b0f4ed274ce9cf0af2c43c88619d172e12fc82e",
+      "inputDigest": "sha256:1d56f5e2eaded998e2d122d88fe5fd9b4c451e8c84cb7be114d09d2b75713cc6",
+      "ruleResults": [
+        {
+          "ruleId": "attempt-to-buy-account-name",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "payment-for-consulting",
+      "policyName": "npm-disputes",
+      "policyDigest": "sha256:ef445333720c7a2e1bc06cf60b0f4ed274ce9cf0af2c43c88619d172e12fc82e",
+      "inputDigest": "sha256:eb5eaa8f9572bbb91b6207181c82ee0420dcd478daeefe1d3d1967501fa0b9ef",
+      "ruleResults": [
+        {
+          "ruleId": "attempt-to-buy-account-name",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "domain-name-offer",
+      "policyName": "npm-disputes",
+      "policyDigest": "sha256:ef445333720c7a2e1bc06cf60b0f4ed274ce9cf0af2c43c88619d172e12fc82e",
+      "inputDigest": "sha256:7d8242bd9a833bb61ec97aca1c764ace00b4ad7bfbb3e7fddcd342ff9d5edccb",
+      "ruleResults": [
+        {
+          "ruleId": "attempt-to-buy-account-name",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "npm-disputes",
+  "version_id": "2026-12-11.6",
+  "policy_digest": "sha256:ef445333720c7a2e1bc06cf60b0f4ed274ce9cf0af2c43c88619d172e12fc82e",
+  "source_url": "https://raw.githubusercontent.com/npm/documentation/main/content/policies/disputes.mdx",
+  "final_url": "https://raw.githubusercontent.com/npm/documentation/main/content/policies/disputes.mdx",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-11T05:10:43.790Z",
+  "source_effective_date": null,
+  "response_sha256": "56c23542a8d17ff8a234c3c63ea3aeb4675c0bcd6c5623ceffb7037e4f11d804",
+  "extracted_text_sha256": "56c23542a8d17ff8a234c3c63ea3aeb4675c0bcd6c5623ceffb7037e4f11d804",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "This rule covers attempts to acquire an npm account name in exchange for payment, whether or not the purchase goes through.",
+  "semantic_evaluation": "not_evaluated"
+}

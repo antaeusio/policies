@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "npm-disputes",
+  "version_id": "2026-12-11.6",
+  "policy_digest": "sha256:ef445333720c7a2e1bc06cf60b0f4ed274ce9cf0af2c43c88619d172e12fc82e",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "attempt-to-buy-account-name",
+      "status": "converted",
+      "rule_ids": [
+        "attempt-to-buy-account-name"
+      ],
+      "reason": "Attempting to buy an npm account name: A refused offer can qualify because the rule applies before any payment or transfer occurs."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover merely considering a purchase, payments for something other than an npm account name, or attempts to buy names outside npm."
+    }
+  ],
+  "case_clauses": {
+    "rejected-account-name-offer": [
+      "attempt-to-buy-account-name"
+    ],
+    "idea-not-acted-on": [
+      "outside-selected-scope"
+    ],
+    "payment-for-consulting": [
+      "outside-selected-scope"
+    ],
+    "domain-name-offer": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover merely considering a purchase, payments for something other than an npm account name, or attempts to buy names outside npm.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}
