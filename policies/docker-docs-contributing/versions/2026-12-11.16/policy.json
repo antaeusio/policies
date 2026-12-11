@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "docker-docs-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "whitespace-in-untouched-sections",
+        "when": "While editing a file for a contribution to the Docker Docs repository, a contributor changes whitespace in a part of the file they are not editing for any other reason.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

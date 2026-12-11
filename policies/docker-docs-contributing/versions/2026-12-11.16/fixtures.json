@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "docker-docs-contributing",
+    "version": "2026-12-11.16"
+  },
+  "cases": [
+    {
+      "name": "indentation-outside-the-edit",
+      "policyName": "docker-docs-contributing",
+      "policyDigest": "sha256:0ff16cbeeb3e140edded34bfa9d8b78eb9d9ad29e98fd85138b79786a56254ce",
+      "inputDigest": "sha256:463b8c36e05d8d91dc3cd521b0c505aeec37984034b792ecfdc12dc8cb5c0b72",
+      "ruleResults": [
+        {
+          "ruleId": "whitespace-in-untouched-sections",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "indentation-in-the-edited-list",
+      "policyName": "docker-docs-contributing",
+      "policyDigest": "sha256:0ff16cbeeb3e140edded34bfa9d8b78eb9d9ad29e98fd85138b79786a56254ce",
+      "inputDigest": "sha256:9566ae2f2a435243d7ed3b611ecab4f0d438f057483259dd93a11fe9c77ebdfd",
+      "ruleResults": [
+        {
+          "ruleId": "whitespace-in-untouched-sections",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "formatting-in-another-repository",
+      "policyName": "docker-docs-contributing",
+      "policyDigest": "sha256:0ff16cbeeb3e140edded34bfa9d8b78eb9d9ad29e98fd85138b79786a56254ce",
+      "inputDigest": "sha256:892ab34a1dba3ff20770b24605ef612bfa295e8b53856636f121145a1459e8c3",
+      "ruleResults": [
+        {
+          "ruleId": "whitespace-in-untouched-sections",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "preview-without-file-changes",
+      "policyName": "docker-docs-contributing",
+      "policyDigest": "sha256:0ff16cbeeb3e140edded34bfa9d8b78eb9d9ad29e98fd85138b79786a56254ce",
+      "inputDigest": "sha256:190bdd6032c708f513cd6976873363cec36538fd82fa5b967e8f86b085104daa",
+      "ruleResults": [
+        {
+          "ruleId": "whitespace-in-untouched-sections",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

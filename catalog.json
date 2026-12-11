@@ -616,6 +616,20 @@
         "result": "readable"
       },
       "scope_notes": "Publication of a new version to the npm Public Registry by the publisher who removed all versions of that package from the registry."
+    },
+    {
+      "id": "docker-docs-contributing",
+      "organization": "Docker",
+      "title": "Whitespace changes in otherwise untouched parts of Docker Docs files",
+      "url": "https://raw.githubusercontent.com/docker/docs/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-11",
+        "result": "readable"
+      },
+      "scope_notes": "Whitespace changes made while preparing edits to files in the Docker Docs repository."
     }
   ],
   "versions": [
@@ -1192,6 +1206,23 @@
         "fixtures.json": "sha256:271c78b2efa575dd35ade33ce460ac7e56b3d1e1e643edd1faacdbb33b5a914e",
         "policy.json": "sha256:d7ca6262bc572e13d5a3cb08609201ea05d72399b6f7950da02dd83ec7219da6",
         "provenance.json": "sha256:8b469b1760a059cbd5e15f5d4842c2839750c59423110b7943698ba7e64cfb99"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "docker-docs-contributing",
+      "version_id": "2026-12-11.16",
+      "policy_digest": "sha256:0ff16cbeeb3e140edded34bfa9d8b78eb9d9ad29e98fd85138b79786a56254ce",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:0a83980fa0d09e5a44a4e58726004c33075a508fd7d7c01e9d7947058b8d3451",
+        "cases.json": "sha256:75f47dc94e101dc3f82ce4c4af7e9696b345456875c84107224e46e343a59a96",
+        "coverage.json": "sha256:ea0e0e3d6f537d0181ca890174a4da155506891ea30fe2c4879143b80e268d2e",
+        "fixtures.json": "sha256:219b480d97b9c0dbf98ad800cdc5545000f25987e023eaf71115aac1e0799ffd",
+        "policy.json": "sha256:1d4d28f20eeecbc8d85680881227e4a3d03846e9e2c5dc89dcd4396a4383765c",
+        "provenance.json": "sha256:2888a9d9140dbb2c89615a6c78fd5e322fdeff2c7d4189c2c8aa180f405f4abc"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

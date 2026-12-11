@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "docker-docs-contributing",
+    "version": "2026-12-11.16"
+  },
+  "policy": {
+    "name": "docker-docs-contributing",
+    "digest": "sha256:0ff16cbeeb3e140edded34bfa9d8b78eb9d9ad29e98fd85138b79786a56254ce"
+  },
+  "fixtureSet": {
+    "name": "docker-docs-contributing",
+    "version": "2026-12-11.16"
+  },
+  "cases": [
+    {
+      "name": "indentation-outside-the-edit",
+      "fixtureCase": "indentation-outside-the-edit",
+      "input": {
+        "text": "While preparing a Docker Docs pull request to fix a typo in one paragraph, Maya also changes the indentation of a list in the same file. She has no other reason to edit that list."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "indentation-in-the-edited-list",
+      "fixtureCase": "indentation-in-the-edited-list",
+      "input": {
+        "text": "While preparing a Docker Docs pull request, Leon corrects an inaccurate instruction in a list item and adjusts the indentation of that same item. He leaves the rest of the file unchanged."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "formatting-in-another-repository",
+      "fixtureCase": "formatting-in-another-repository",
+      "input": {
+        "text": "Priya changes only the indentation of a list in the documentation for her own unrelated project. She makes no changes to the Docker Docs repository."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "preview-without-file-changes",
+      "fixtureCase": "preview-without-file-changes",
+      "input": {
+        "text": "While preparing a Docker Docs pull request, Theo notices uneven spacing in an unrelated paragraph in the local preview. He leaves the paragraph and its whitespace unchanged."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

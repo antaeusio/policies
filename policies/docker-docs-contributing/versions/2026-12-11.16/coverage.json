@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "docker-docs-contributing",
+  "version_id": "2026-12-11.16",
+  "policy_digest": "sha256:0ff16cbeeb3e140edded34bfa9d8b78eb9d9ad29e98fd85138b79786a56254ce",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "whitespace-in-untouched-sections",
+      "status": "converted",
+      "rule_ids": [
+        "whitespace-in-untouched-sections"
+      ],
+      "reason": "Whitespace changes in otherwise untouched sections: The relevant unit is the part of the file being changed. A substantive edit elsewhere in the same file does not put that section within the edit."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover changes outside the Docker Docs repository or whitespace changes confined to parts of a file the contributor is editing for another reason."
+    }
+  ],
+  "case_clauses": {
+    "indentation-outside-the-edit": [
+      "whitespace-in-untouched-sections"
+    ],
+    "indentation-in-the-edited-list": [
+      "outside-selected-scope"
+    ],
+    "formatting-in-another-repository": [
+      "outside-selected-scope"
+    ],
+    "preview-without-file-changes": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover changes outside the Docker Docs repository or whitespace changes confined to parts of a file the contributor is editing for another reason.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

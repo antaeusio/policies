@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "docker-docs-contributing",
+  "version_id": "2026-12-11.16",
+  "policy_digest": "sha256:0ff16cbeeb3e140edded34bfa9d8b78eb9d9ad29e98fd85138b79786a56254ce",
+  "source_url": "https://raw.githubusercontent.com/docker/docs/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/docker/docs/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-11T15:10:48.815Z",
+  "source_effective_date": null,
+  "response_sha256": "ab096f3d512b3ca4b7cc7765cf6527ba2b34cb8e4eebbb74c40a63141be566fa",
+  "extracted_text_sha256": "ab096f3d512b3ca4b7cc7765cf6527ba2b34cb8e4eebbb74c40a63141be566fa",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Whitespace changes made while preparing edits to files in the Docker Docs repository.",
+  "semantic_evaluation": "not_evaluated"
+}

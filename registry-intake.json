@@ -108,6 +108,10 @@
     {
       "source_id": "npm-unpublish",
       "version_id": "2026-12-11.13"
+    },
+    {
+      "source_id": "docker-docs-contributing",
+      "version_id": "2026-12-11.16"
     }
   ]
 }
