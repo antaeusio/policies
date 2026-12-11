@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "meta-react-conduct",
+  "version_id": "2026-12-11.22",
+  "policy_digest": "sha256:8f42f5abf50c653ca4130c2542cf1e17e660597713946e2f7220b3016f9bad53",
+  "source_url": "https://raw.githubusercontent.com/facebook/react/main/CODE_OF_CONDUCT.md",
+  "final_url": "https://raw.githubusercontent.com/facebook/react/main/CODE_OF_CONDUCT.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-11T21:10:43.740Z",
+  "source_effective_date": null,
+  "response_sha256": "d4d00a8ac00c1735cd2f3fb50ca67c83960ef9123fc5656f2e69056c905ed244",
+  "extracted_text_sha256": "d4d00a8ac00c1735cd2f3fb50ca67c83960ef9123fc5656f2e69056c905ed244",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Covers publication by React project participants in project spaces, in public while representing the project or community, and outside project spaces when there is a reasonable belief the behavior may negatively affect the project or community.",
+  "semantic_evaluation": "not_evaluated"
+}

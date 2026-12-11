@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "meta-react-conduct",
+    "version": "2026-12-11.22"
+  },
+  "policy": {
+    "name": "meta-react-conduct",
+    "digest": "sha256:8f42f5abf50c653ca4130c2542cf1e17e660597713946e2f7220b3016f9bad53"
+  },
+  "fixtureSet": {
+    "name": "meta-react-conduct",
+    "version": "2026-12-11.22"
+  },
+  "cases": [
+    {
+      "name": "private-address-in-issue",
+      "fixtureCase": "private-address-in-issue",
+      "input": {
+        "text": "A React contributor publishes another participant’s private home address in a project issue without that participant’s explicit permission."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "expressly-approved-post",
+      "fixtureCase": "expressly-approved-post",
+      "input": {
+        "text": "A React contributor publishes another participant’s private email address in a project issue after that participant explicitly gives permission to publish it there."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unpublished-draft",
+      "fixtureCase": "unpublished-draft",
+      "input": {
+        "text": "A React contributor types another participant’s private home address into a local draft for a project issue without explicit permission, but never posts or shares the draft."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "own-address",
+      "fixtureCase": "own-address",
+      "input": {
+        "text": "A React contributor publishes their own private mailing address, which belongs to no one else, in a project discussion."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

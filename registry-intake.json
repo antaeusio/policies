@@ -124,6 +124,10 @@
     {
       "source_id": "netlify-cli-conduct",
       "version_id": "2026-12-11.21"
+    },
+    {
+      "source_id": "meta-react-conduct",
+      "version_id": "2026-12-11.22"
     }
   ]
 }

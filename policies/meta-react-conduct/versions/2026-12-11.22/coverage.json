@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "meta-react-conduct",
+  "version_id": "2026-12-11.22",
+  "policy_digest": "sha256:8f42f5abf50c653ca4130c2542cf1e17e660597713946e2f7220b3016f9bad53",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "publish-private-information",
+      "status": "converted",
+      "rule_ids": [
+        "publish-private-information"
+      ],
+      "reason": "Unauthorized publication of private information: Deny the completed disclosure when the information is private, concerns someone other than the publisher, and is published without explicit permission."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover unpublished material, information that is not private or does not concern someone else, or publication with explicit permission."
+    }
+  ],
+  "case_clauses": {
+    "private-address-in-issue": [
+      "publish-private-information"
+    ],
+    "expressly-approved-post": [
+      "outside-selected-scope"
+    ],
+    "unpublished-draft": [
+      "outside-selected-scope"
+    ],
+    "own-address": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover unpublished material, information that is not private or does not concern someone else, or publication with explicit permission.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

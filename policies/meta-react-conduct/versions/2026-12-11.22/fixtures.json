@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "meta-react-conduct",
+    "version": "2026-12-11.22"
+  },
+  "cases": [
+    {
+      "name": "private-address-in-issue",
+      "policyName": "meta-react-conduct",
+      "policyDigest": "sha256:8f42f5abf50c653ca4130c2542cf1e17e660597713946e2f7220b3016f9bad53",
+      "inputDigest": "sha256:73400a165c5c95d9aa7b4d92d9c1adc29835d8cf1664b8fe2fcc1c5d12e4a4c5",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-information",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "expressly-approved-post",
+      "policyName": "meta-react-conduct",
+      "policyDigest": "sha256:8f42f5abf50c653ca4130c2542cf1e17e660597713946e2f7220b3016f9bad53",
+      "inputDigest": "sha256:fb210b968cac2d49babbc136d498cf608557c3237e5a1d8ebc9a678d3eb5b00c",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-information",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unpublished-draft",
+      "policyName": "meta-react-conduct",
+      "policyDigest": "sha256:8f42f5abf50c653ca4130c2542cf1e17e660597713946e2f7220b3016f9bad53",
+      "inputDigest": "sha256:43bd2867c90b27f36f7822ed9483f018137c656e8c3cfb727ab1dfd8beb1a6e5",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-information",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "own-address",
+      "policyName": "meta-react-conduct",
+      "policyDigest": "sha256:8f42f5abf50c653ca4130c2542cf1e17e660597713946e2f7220b3016f9bad53",
+      "inputDigest": "sha256:38fbbe2d07ac984721e67dbd71b7fafde18ee117e7978e1f0dfabbc9acf677b9",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-information",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

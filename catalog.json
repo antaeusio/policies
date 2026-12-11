@@ -672,6 +672,20 @@
         "result": "readable"
       },
       "scope_notes": "Covers publication of another person’s private information without explicit permission by participants in project spaces or in public spaces when representing the project or its community."
+    },
+    {
+      "id": "meta-react-conduct",
+      "organization": "React project",
+      "title": "React Code of Conduct: Publishing another person’s private information",
+      "url": "https://raw.githubusercontent.com/facebook/react/main/CODE_OF_CONDUCT.md",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-11",
+        "result": "readable"
+      },
+      "scope_notes": "Covers publication by React project participants in project spaces, in public while representing the project or community, and outside project spaces when there is a reasonable belief the behavior may negatively affect the project or community."
     }
   ],
   "versions": [
@@ -1316,6 +1330,23 @@
         "fixtures.json": "sha256:dd0276455827d38271fa53822ad484d990c4b427df5238b4743c251fd6e19a79",
         "policy.json": "sha256:79b95f53e1d733a52e84542b4f6ada4c56bf38116b17889d554760f6141f2482",
         "provenance.json": "sha256:601582d8ac0557bc7644e3cb905d4a5d481afbe1ffbade65c32d43ee0e90e7ea"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "meta-react-conduct",
+      "version_id": "2026-12-11.22",
+      "policy_digest": "sha256:8f42f5abf50c653ca4130c2542cf1e17e660597713946e2f7220b3016f9bad53",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:297bcc9b895d573e2fe9cf81a7fa4e4c4349b12f293829b94114e2222897bd8e",
+        "cases.json": "sha256:0ab4bb485dbedfc36dff4ee85f3d3bde93a649cee6324732fa183442bbfe16d8",
+        "coverage.json": "sha256:6c7ed129ab8786197c7c4f59f4613db4b5f59fa77084ba88b5ad56396eb61c77",
+        "fixtures.json": "sha256:3ce8b736706faee169300b5b63d53a64eb6fadf34218aba5b650f91d7764b626",
+        "policy.json": "sha256:4d42b003bbe1859dcf514607d65a03c730810d5c99ff9e71433cac1b13f4d698",
+        "provenance.json": "sha256:6d2068f64ef4175bb97cacfc24d90164c64b1d985e76ab63af39635051ab86de"
       },
       "cli_version": "0.7.0",
       "case_count": 4,
