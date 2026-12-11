@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "npm-unpublish",
+    "version": "2026-12-11.13"
+  },
+  "policy": {
+    "name": "npm-unpublish",
+    "digest": "sha256:82d022d03461ba3e3f65d9c14701d6885c3b8e3f5280999fe934c0a21ad0c487"
+  },
+  "fixtureSet": {
+    "name": "npm-unpublish",
+    "version": "2026-12-11.13"
+  },
+  "cases": [
+    {
+      "name": "new-version-after-six-hours",
+      "fixtureCase": "new-version-after-six-hours",
+      "input": {
+        "text": "A maintainer unpublishes every version of the fictional package lantern-grid from the npm Public Registry. Six hours later, the maintainer publishes a new, previously unused version of lantern-grid to that registry."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "new-version-after-thirty-hours",
+      "fixtureCase": "new-version-after-thirty-hours",
+      "input": {
+        "text": "A maintainer unpublishes every version of the fictional package pebble-clock from the npm Public Registry. Thirty hours later, the maintainer publishes a new, previously unused version of pebble-clock to that registry."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "one-version-remains",
+      "fixtureCase": "one-version-remains",
+      "input": {
+        "text": "A maintainer unpublishes one version of the fictional package fern-counter from the npm Public Registry but leaves another version published there. Two hours later, the maintainer publishes a new, previously unused version of fern-counter to that registry."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "private-registry-only",
+      "fixtureCase": "private-registry-only",
+      "input": {
+        "text": "A maintainer unpublishes every version of the fictional package orbit-slate from a company’s private registry. Four hours later, the maintainer publishes a new, previously unused version of orbit-slate only to that private registry. The package has never been published to the npm Public Registry."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

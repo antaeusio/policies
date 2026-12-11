@@ -602,6 +602,20 @@
         "result": "readable"
       },
       "scope_notes": "Sharing marketing content within OpenJS Foundation community spaces or while officially representing the community elsewhere."
+    },
+    {
+      "id": "npm-unpublish",
+      "organization": "npm, Inc.",
+      "title": "Publishing a new npm package version within 24 hours of full unpublish",
+      "url": "https://raw.githubusercontent.com/npm/documentation/main/content/policies/unpublish.mdx",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-11",
+        "result": "readable"
+      },
+      "scope_notes": "Publication of a new version to the npm Public Registry by the publisher who removed all versions of that package from the registry."
     }
   ],
   "versions": [
@@ -1161,6 +1175,23 @@
         "fixtures.json": "sha256:afe9f7efe0895bae5b3e5b2c5f40317d99b198d67f44f605a212d4108337accf",
         "policy.json": "sha256:31eb3f81d0653e145db56b23b6d98832d70d31eaa428cef334e8b4c106d62128",
         "provenance.json": "sha256:eeb8fe7c072356d2fda84828fc1b06b90340fc3dbf6cf6117b61f0a954d97b0b"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "npm-unpublish",
+      "version_id": "2026-12-11.13",
+      "policy_digest": "sha256:82d022d03461ba3e3f65d9c14701d6885c3b8e3f5280999fe934c0a21ad0c487",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:75ec16f283d8071cd22f99374da8fe20ebf72d4dfe8c0a2331e653d663c6dd3e",
+        "cases.json": "sha256:454f68b7eca78a76c0c5a2946d9bca86a125589bbc76c366b36f25d14e935f99",
+        "coverage.json": "sha256:cf4646c868541a32bfc35bf03ab2d1659ea92f61432e94b1862701410d56942d",
+        "fixtures.json": "sha256:271c78b2efa575dd35ade33ce460ac7e56b3d1e1e643edd1faacdbb33b5a914e",
+        "policy.json": "sha256:d7ca6262bc572e13d5a3cb08609201ea05d72399b6f7950da02dd83ec7219da6",
+        "provenance.json": "sha256:8b469b1760a059cbd5e15f5d4842c2839750c59423110b7943698ba7e64cfb99"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

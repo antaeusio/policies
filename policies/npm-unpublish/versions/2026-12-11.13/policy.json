@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "npm-unpublish"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "publish-before-wait-ends",
+        "when": "A publisher who unpublished all versions of a package from the npm Public Registry publishes a new version of that same package to the registry less than 24 hours after the last version was unpublished.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

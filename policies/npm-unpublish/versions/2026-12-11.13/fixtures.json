@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "npm-unpublish",
+    "version": "2026-12-11.13"
+  },
+  "cases": [
+    {
+      "name": "new-version-after-six-hours",
+      "policyName": "npm-unpublish",
+      "policyDigest": "sha256:82d022d03461ba3e3f65d9c14701d6885c3b8e3f5280999fe934c0a21ad0c487",
+      "inputDigest": "sha256:9a2087e34dfc4c37d94dd4f72d1b75246369057ee4c72966ce0b5d0756080c86",
+      "ruleResults": [
+        {
+          "ruleId": "publish-before-wait-ends",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "new-version-after-thirty-hours",
+      "policyName": "npm-unpublish",
+      "policyDigest": "sha256:82d022d03461ba3e3f65d9c14701d6885c3b8e3f5280999fe934c0a21ad0c487",
+      "inputDigest": "sha256:7b39d72358dcff3bb91cc51a29f0516b924c1ed392f67c788ff9c50887d0ed6a",
+      "ruleResults": [
+        {
+          "ruleId": "publish-before-wait-ends",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "one-version-remains",
+      "policyName": "npm-unpublish",
+      "policyDigest": "sha256:82d022d03461ba3e3f65d9c14701d6885c3b8e3f5280999fe934c0a21ad0c487",
+      "inputDigest": "sha256:2af7fb1099a36a1ccbf342948c3d332e948081fdd7f72d8b4f4892275c2d1aee",
+      "ruleResults": [
+        {
+          "ruleId": "publish-before-wait-ends",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "private-registry-only",
+      "policyName": "npm-unpublish",
+      "policyDigest": "sha256:82d022d03461ba3e3f65d9c14701d6885c3b8e3f5280999fe934c0a21ad0c487",
+      "inputDigest": "sha256:de3a18bb03e57f22857517585cca2a962d8dbcf8107a691a02b4976e438ebaa1",
+      "ruleResults": [
+        {
+          "ruleId": "publish-before-wait-ends",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

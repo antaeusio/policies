@@ -104,6 +104,10 @@
     {
       "source_id": "openjs-conduct",
       "version_id": "2026-12-11.8"
+    },
+    {
+      "source_id": "npm-unpublish",
+      "version_id": "2026-12-11.13"
     }
   ]
 }

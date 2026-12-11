@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "npm-unpublish",
+  "version_id": "2026-12-11.13",
+  "policy_digest": "sha256:82d022d03461ba3e3f65d9c14701d6885c3b8e3f5280999fe934c0a21ad0c487",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "publish-before-wait-ends",
+      "status": "converted",
+      "rule_ids": [
+        "publish-before-wait-ends"
+      ],
+      "reason": "Publishing a new version before the waiting period ends: The waiting period starts when the publisher removes the last remaining version from the public registry. This rule applies to publication, not preparations for a release."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover publication to a private registry, publication after a partial unpublish, or publication once 24 hours have elapsed since all versions were unpublished."
+    }
+  ],
+  "case_clauses": {
+    "new-version-after-six-hours": [
+      "publish-before-wait-ends"
+    ],
+    "new-version-after-thirty-hours": [
+      "outside-selected-scope"
+    ],
+    "one-version-remains": [
+      "outside-selected-scope"
+    ],
+    "private-registry-only": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover publication to a private registry, publication after a partial unpublish, or publication once 24 hours have elapsed since all versions were unpublished.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "npm-unpublish",
+  "version_id": "2026-12-11.13",
+  "policy_digest": "sha256:82d022d03461ba3e3f65d9c14701d6885c3b8e3f5280999fe934c0a21ad0c487",
+  "source_url": "https://raw.githubusercontent.com/npm/documentation/main/content/policies/unpublish.mdx",
+  "final_url": "https://raw.githubusercontent.com/npm/documentation/main/content/policies/unpublish.mdx",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-11T12:10:43.855Z",
+  "source_effective_date": null,
+  "response_sha256": "2b1cb715ba14b978efd6c5ae42b2f04f784aa0dfeb37765dc5841950a3f29346",
+  "extracted_text_sha256": "2b1cb715ba14b978efd6c5ae42b2f04f784aa0dfeb37765dc5841950a3f29346",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Publication of a new version to the npm Public Registry by the publisher who removed all versions of that package from the registry.",
+  "semantic_evaluation": "not_evaluated"
+}
