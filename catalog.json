@@ -658,6 +658,20 @@
         "result": "readable"
       },
       "scope_notes": "Publication of another person’s private physical address within Next.js community spaces or while officially representing the community in a public space."
+    },
+    {
+      "id": "netlify-cli-conduct",
+      "organization": "Netlify CLI project",
+      "title": "Publishing another person’s private information without explicit permission",
+      "url": "https://raw.githubusercontent.com/netlify/cli/main/CODE_OF_CONDUCT.md",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-11",
+        "result": "readable"
+      },
+      "scope_notes": "Covers publication of another person’s private information without explicit permission by participants in project spaces or in public spaces when representing the project or its community."
     }
   ],
   "versions": [
@@ -1285,6 +1299,23 @@
         "fixtures.json": "sha256:94f21656639f47998bf17f2797b7109d4fc7c63466babd25934aaa441ae075f7",
         "policy.json": "sha256:0e0a4d51ae9123fd4e5f270de10e6fa4f8d41fe00598e7b8605563735c4e4a13",
         "provenance.json": "sha256:1b0d5a1a7b160e9b659832a1e3a426257333c70ca45cead53491e5a1a31a8139"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "netlify-cli-conduct",
+      "version_id": "2026-12-11.21",
+      "policy_digest": "sha256:3b2f038ed28e8adb4e6111342dee1a2dda29e87e8025e090e53fa55d363c19c0",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:19bad2ef73dcb2e5a9e9f63ee2993cb7936e2dcd2cbdecaeecf991cf0e0ee72c",
+        "cases.json": "sha256:79bf7b6839fce1c9882a83f251a7e42afe1b59dcc1791f7409d0dafac7ed1fec",
+        "coverage.json": "sha256:4096168198d266b2abbffdbf1ef4f2e6560a7de18159af4add4cfbc2b42212ba",
+        "fixtures.json": "sha256:dd0276455827d38271fa53822ad484d990c4b427df5238b4743c251fd6e19a79",
+        "policy.json": "sha256:79b95f53e1d733a52e84542b4f6ada4c56bf38116b17889d554760f6141f2482",
+        "provenance.json": "sha256:601582d8ac0557bc7644e3cb905d4a5d481afbe1ffbade65c32d43ee0e90e7ea"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

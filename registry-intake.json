@@ -120,6 +120,10 @@
     {
       "source_id": "vercel-nextjs-conduct",
       "version_id": "2026-12-11.19"
+    },
+    {
+      "source_id": "netlify-cli-conduct",
+      "version_id": "2026-12-11.21"
     }
   ]
 }

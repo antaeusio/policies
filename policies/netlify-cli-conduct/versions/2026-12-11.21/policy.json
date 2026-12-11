@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "netlify-cli-conduct"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "publish-private-information-without-permission",
+        "when": "A participant publishes another person’s private information without that person’s explicit permission in a project space or in a public space while representing the project or its community.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

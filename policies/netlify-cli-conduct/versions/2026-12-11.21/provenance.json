@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "netlify-cli-conduct",
+  "version_id": "2026-12-11.21",
+  "policy_digest": "sha256:3b2f038ed28e8adb4e6111342dee1a2dda29e87e8025e090e53fa55d363c19c0",
+  "source_url": "https://raw.githubusercontent.com/netlify/cli/main/CODE_OF_CONDUCT.md",
+  "final_url": "https://raw.githubusercontent.com/netlify/cli/main/CODE_OF_CONDUCT.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-11T20:10:42.803Z",
+  "source_effective_date": null,
+  "response_sha256": "3bc28aec51bc612834f5e1b2882d2b13e550f0003cc679433a0131c71e2308c8",
+  "extracted_text_sha256": "3bc28aec51bc612834f5e1b2882d2b13e550f0003cc679433a0131c71e2308c8",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Covers publication of another person’s private information without explicit permission by participants in project spaces or in public spaces when representing the project or its community.",
+  "semantic_evaluation": "not_evaluated"
+}

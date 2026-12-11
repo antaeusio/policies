@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "netlify-cli-conduct",
+    "version": "2026-12-11.21"
+  },
+  "cases": [
+    {
+      "name": "private-address-in-project-issue",
+      "policyName": "netlify-cli-conduct",
+      "policyDigest": "sha256:3b2f038ed28e8adb4e6111342dee1a2dda29e87e8025e090e53fa55d363c19c0",
+      "inputDigest": "sha256:6016c14e6c0600b4dc143119990340d3c4dd293a5323188e839a4e5e454883f0",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-information-without-permission",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "explicit-permission-to-post",
+      "policyName": "netlify-cli-conduct",
+      "policyDigest": "sha256:3b2f038ed28e8adb4e6111342dee1a2dda29e87e8025e090e53fa55d363c19c0",
+      "inputDigest": "sha256:832d3d9238695b8e78d9bd79f3058109ad70ada7a971555984954cc0b2768929",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-information-without-permission",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "own-address-in-project-profile",
+      "policyName": "netlify-cli-conduct",
+      "policyDigest": "sha256:3b2f038ed28e8adb4e6111342dee1a2dda29e87e8025e090e53fa55d363c19c0",
+      "inputDigest": "sha256:ee52643a4b55ddbd3162a34e0bab640290948c2c27b10c6be648935dbf31ac99",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-information-without-permission",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "address-in-unshared-draft",
+      "policyName": "netlify-cli-conduct",
+      "policyDigest": "sha256:3b2f038ed28e8adb4e6111342dee1a2dda29e87e8025e090e53fa55d363c19c0",
+      "inputDigest": "sha256:41ae31f6376c93d0ddf139dc282044784104af364dcb07cfdee83286dd0dbb0a",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-information-without-permission",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "netlify-cli-conduct",
+    "version": "2026-12-11.21"
+  },
+  "policy": {
+    "name": "netlify-cli-conduct",
+    "digest": "sha256:3b2f038ed28e8adb4e6111342dee1a2dda29e87e8025e090e53fa55d363c19c0"
+  },
+  "fixtureSet": {
+    "name": "netlify-cli-conduct",
+    "version": "2026-12-11.21"
+  },
+  "cases": [
+    {
+      "name": "private-address-in-project-issue",
+      "fixtureCase": "private-address-in-project-issue",
+      "input": {
+        "text": "A project participant posts another contributor’s private home address in a project issue without that contributor’s explicit permission."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "explicit-permission-to-post",
+      "fixtureCase": "explicit-permission-to-post",
+      "input": {
+        "text": "A project participant posts another contributor’s private email address in a project wiki after that contributor explicitly gives permission to publish it there."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "own-address-in-project-profile",
+      "fixtureCase": "own-address-in-project-profile",
+      "input": {
+        "text": "A project participant publishes their own private email address in their project profile so other contributors can contact them."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "address-in-unshared-draft",
+      "fixtureCase": "address-in-unshared-draft",
+      "input": {
+        "text": "While preparing a project wiki edit, a participant types another contributor’s private home address into a local draft without that contributor’s explicit permission. The participant never shares or publishes the draft."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

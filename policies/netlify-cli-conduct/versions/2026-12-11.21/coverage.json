@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "netlify-cli-conduct",
+  "version_id": "2026-12-11.21",
+  "policy_digest": "sha256:3b2f038ed28e8adb4e6111342dee1a2dda29e87e8025e090e53fa55d363c19c0",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "publish-private-information-without-permission",
+      "status": "converted",
+      "rule_ids": [
+        "publish-private-information-without-permission"
+      ],
+      "reason": "Unauthorized publication of private information: The rule turns on whether a participant actually made someone else’s private information available by publishing it and lacked explicit permission to do so. Physical and electronic addresses are examples, not the only kinds of private information covered."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover unpublished material, a participant’s own information, information that is not private, or publication with explicit permission. It does not reach conduct outside project spaces unless it occurs in a public space while the participant represents the project or its community."
+    }
+  ],
+  "case_clauses": {
+    "private-address-in-project-issue": [
+      "publish-private-information-without-permission"
+    ],
+    "explicit-permission-to-post": [
+      "outside-selected-scope"
+    ],
+    "own-address-in-project-profile": [
+      "outside-selected-scope"
+    ],
+    "address-in-unshared-draft": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover unpublished material, a participant’s own information, information that is not private, or publication with explicit permission. It does not reach conduct outside project spaces unless it occurs in a public space while the participant represents the project or its community.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}
