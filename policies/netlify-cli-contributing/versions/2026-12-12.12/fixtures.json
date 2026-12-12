@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "netlify-cli-contributing",
+    "version": "2026-12-12.12"
+  },
+  "cases": [
+    {
+      "name": "add-suppression-for-cli-change",
+      "policyName": "netlify-cli-contributing",
+      "policyDigest": "sha256:fe76f1910b23d96f4acdb1b829b3a7ab1b4d0b5f3b0d30a551c5f9788db491df",
+      "inputDigest": "sha256:a65ae5edb058a4c16d40699ae25622f911c2e0a3694a626ffbcd8cbd02b35f2f",
+      "ruleResults": [
+        {
+          "ruleId": "add-eslint-suppression",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "prune-stale-suppression",
+      "policyName": "netlify-cli-contributing",
+      "policyDigest": "sha256:fe76f1910b23d96f4acdb1b829b3a7ab1b4d0b5f3b0d30a551c5f9788db491df",
+      "inputDigest": "sha256:ccc72687e7c0e0f3d731ed0ebdbc43471eb1165255189ffd012b513401eddd6b",
+      "ruleResults": [
+        {
+          "ruleId": "add-eslint-suppression",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "leave-existing-suppression-unchanged",
+      "policyName": "netlify-cli-contributing",
+      "policyDigest": "sha256:fe76f1910b23d96f4acdb1b829b3a7ab1b4d0b5f3b0d30a551c5f9788db491df",
+      "inputDigest": "sha256:79300366dedf8726e2722f1a3229281680fd8765a683bd3c3458d7b53061921d",
+      "ruleResults": [
+        {
+          "ruleId": "add-eslint-suppression",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "add-suppression-in-unrelated-repo",
+      "policyName": "netlify-cli-contributing",
+      "policyDigest": "sha256:fe76f1910b23d96f4acdb1b829b3a7ab1b4d0b5f3b0d30a551c5f9788db491df",
+      "inputDigest": "sha256:0794a47b68ccb66fbe48651931d6eda21ca8f9d7ffa6db79d622a41fbdee539b",
+      "ruleResults": [
+        {
+          "ruleId": "add-eslint-suppression",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

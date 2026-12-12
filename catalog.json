@@ -756,6 +756,20 @@
         "result": "readable"
       },
       "scope_notes": "Refactoring code unrelated to the change being prepared with an AI coding assistant for the Pulumi repository."
+    },
+    {
+      "id": "netlify-cli-contributing",
+      "organization": "Netlify",
+      "title": "Netlify CLI: Adding new ESLint suppressions",
+      "url": "https://raw.githubusercontent.com/netlify/cli/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-12",
+        "result": "readable"
+      },
+      "scope_notes": "New ESLint suppressions introduced in contributions to the Netlify CLI repository."
     }
   ],
   "versions": [
@@ -1502,6 +1516,23 @@
         "fixtures.json": "sha256:9d76739980b05c087711239798b413680f2db5e4c2c9d6e3072074496209b493",
         "policy.json": "sha256:6c8ab86c9b5d6d6a37af06600169d4746e8db12bb26e59dafcc610fb7afea629",
         "provenance.json": "sha256:19e781358b918812586ec0e7f7ead56081812fa70bf0c330f5e2ed25f9f88560"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "netlify-cli-contributing",
+      "version_id": "2026-12-12.12",
+      "policy_digest": "sha256:fe76f1910b23d96f4acdb1b829b3a7ab1b4d0b5f3b0d30a551c5f9788db491df",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:2b539b9c43030eaee61de05fe063bde3cee3b47399e60ad93c08c278ec749d46",
+        "cases.json": "sha256:f4d62ffffb1bb2cbda671bbfb16339fb1d01130b25a13486ea13ec3a4ae028f8",
+        "coverage.json": "sha256:a008a2cab0310432e04cec94cd7930addbe13691d2557d0a67a6de48d8b58c6b",
+        "fixtures.json": "sha256:ca72da376df8d430bb00679f58487a9d917414bb831994df3ac7687f925c540d",
+        "policy.json": "sha256:cba8e1482a6305d6a62051d830482747d3c9b8f0fd2544b672a74f81206410cd",
+        "provenance.json": "sha256:ec5ac75cefe86259dd0b7aa0050577f9e4bf88c736a7b0cfcf30712f11148718"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

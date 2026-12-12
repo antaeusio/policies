@@ -148,6 +148,10 @@
     {
       "source_id": "pulumi-contributing",
       "version_id": "2026-12-12.11"
+    },
+    {
+      "source_id": "netlify-cli-contributing",
+      "version_id": "2026-12-12.12"
     }
   ]
 }

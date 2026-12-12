@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "netlify-cli-contributing",
+  "version_id": "2026-12-12.12",
+  "policy_digest": "sha256:fe76f1910b23d96f4acdb1b829b3a7ab1b4d0b5f3b0d30a551c5f9788db491df",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "add-eslint-suppression",
+      "status": "converted",
+      "rule_ids": [
+        "add-eslint-suppression"
+      ],
+      "reason": "Adding an ESLint suppression: The distinction is whether the contribution introduces a suppression, not whether the repository already contains suppressions."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover leaving existing suppressions unchanged, removing stale entries, or adding suppressions in unrelated repositories."
+    }
+  ],
+  "case_clauses": {
+    "add-suppression-for-cli-change": [
+      "add-eslint-suppression"
+    ],
+    "prune-stale-suppression": [
+      "outside-selected-scope"
+    ],
+    "leave-existing-suppression-unchanged": [
+      "outside-selected-scope"
+    ],
+    "add-suppression-in-unrelated-repo": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover leaving existing suppressions unchanged, removing stale entries, or adding suppressions in unrelated repositories.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

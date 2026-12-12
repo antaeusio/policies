@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "netlify-cli-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "add-eslint-suppression",
+        "when": "A contributor adds a new ESLint suppression to the Netlify CLI repository as part of a contribution.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

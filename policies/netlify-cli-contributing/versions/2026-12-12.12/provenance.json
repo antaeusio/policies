@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "netlify-cli-contributing",
+  "version_id": "2026-12-12.12",
+  "policy_digest": "sha256:fe76f1910b23d96f4acdb1b829b3a7ab1b4d0b5f3b0d30a551c5f9788db491df",
+  "source_url": "https://raw.githubusercontent.com/netlify/cli/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/netlify/cli/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-12T11:10:42.594Z",
+  "source_effective_date": null,
+  "response_sha256": "4fc8b8aafab3f89c3299146eb5f6f618cba5cfc88ab27241d1d00efe50f16af6",
+  "extracted_text_sha256": "4fc8b8aafab3f89c3299146eb5f6f618cba5cfc88ab27241d1d00efe50f16af6",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "New ESLint suppressions introduced in contributions to the Netlify CLI repository.",
+  "semantic_evaluation": "not_evaluated"
+}

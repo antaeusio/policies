@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "netlify-cli-contributing",
+    "version": "2026-12-12.12"
+  },
+  "policy": {
+    "name": "netlify-cli-contributing",
+    "digest": "sha256:fe76f1910b23d96f4acdb1b829b3a7ab1b4d0b5f3b0d30a551c5f9788db491df"
+  },
+  "fixtureSet": {
+    "name": "netlify-cli-contributing",
+    "version": "2026-12-12.12"
+  },
+  "cases": [
+    {
+      "name": "add-suppression-for-cli-change",
+      "fixtureCase": "add-suppression-for-cli-change",
+      "input": {
+        "text": "While preparing a Netlify CLI pull request, Priya adds a new entry to the repository's eslint-suppressions.json to silence an ESLint violation."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "prune-stale-suppression",
+      "fixtureCase": "prune-stale-suppression",
+      "input": {
+        "text": "After fixing a suppressed ESLint violation in Netlify CLI, Diego prunes the stale entry without adding any suppression."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "leave-existing-suppression-unchanged",
+      "fixtureCase": "leave-existing-suppression-unchanged",
+      "input": {
+        "text": "While updating a Netlify CLI test, Morgan notices a pre-existing entry in eslint-suppressions.json and leaves it unchanged. The pull request adds no suppressions."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "add-suppression-in-unrelated-repo",
+      "fixtureCase": "add-suppression-in-unrelated-repo",
+      "input": {
+        "text": "Sam adds an ESLint suppression to an unrelated personal repository and makes no change to Netlify CLI."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
