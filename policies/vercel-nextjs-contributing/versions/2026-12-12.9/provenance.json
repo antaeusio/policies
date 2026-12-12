@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "vercel-nextjs-contributing",
+  "version_id": "2026-12-12.9",
+  "policy_digest": "sha256:cf392452db5515c42d6bb7b01bc9f238208144354195b632bc1f4beb785c559e",
+  "source_url": "https://raw.githubusercontent.com/vercel/next.js/canary/contributing.md",
+  "final_url": "https://raw.githubusercontent.com/vercel/next.js/canary/contributing.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-12T08:10:46.829Z",
+  "source_effective_date": null,
+  "response_sha256": "a5a3ef1e3cf0fc8cb74e13aa8ce4f4bd89db1e154acfd21e5d78cf39882a35a0",
+  "extracted_text_sha256": "a5a3ef1e3cf0fc8cb74e13aa8ce4f4bd89db1e154acfd21e5d78cf39882a35a0",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Merge attempts involving unsigned commits on protected branches of the Next.js repository.",
+  "semantic_evaluation": "not_evaluated"
+}

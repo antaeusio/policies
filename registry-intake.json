@@ -136,6 +136,10 @@
     {
       "source_id": "gitlab-contribution-guidelines",
       "version_id": "2026-12-11.24"
+    },
+    {
+      "source_id": "vercel-nextjs-contributing",
+      "version_id": "2026-12-12.9"
     }
   ]
 }

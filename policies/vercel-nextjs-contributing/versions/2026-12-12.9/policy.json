@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "vercel-nextjs-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "merge-unsigned-commit",
+        "when": "A contributor tries to merge an unsigned commit into a protected branch of the Next.js repository.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

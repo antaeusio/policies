@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "vercel-nextjs-contributing",
+    "version": "2026-12-12.9"
+  },
+  "cases": [
+    {
+      "name": "unsigned-commit-at-merge",
+      "policyName": "vercel-nextjs-contributing",
+      "policyDigest": "sha256:cf392452db5515c42d6bb7b01bc9f238208144354195b632bc1f4beb785c559e",
+      "inputDigest": "sha256:1140cf22adaae57a83e8d47b3f38239492d8f832b173da1d85820e7419157a98",
+      "ruleResults": [
+        {
+          "ruleId": "merge-unsigned-commit",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "verified-commits-at-merge",
+      "policyName": "vercel-nextjs-contributing",
+      "policyDigest": "sha256:cf392452db5515c42d6bb7b01bc9f238208144354195b632bc1f4beb785c559e",
+      "inputDigest": "sha256:193f897869b52d54e02fbaf3c1c6afc7567c22f4f7a086996829c69b137abeb0",
+      "ruleResults": [
+        {
+          "ruleId": "merge-unsigned-commit",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "local-draft-only",
+      "policyName": "vercel-nextjs-contributing",
+      "policyDigest": "sha256:cf392452db5515c42d6bb7b01bc9f238208144354195b632bc1f4beb785c559e",
+      "inputDigest": "sha256:f59ed01be28370caa1f6b0ab91487cfe1bee058f5f372974f257b5904b055483",
+      "ruleResults": [
+        {
+          "ruleId": "merge-unsigned-commit",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "different-repository",
+      "policyName": "vercel-nextjs-contributing",
+      "policyDigest": "sha256:cf392452db5515c42d6bb7b01bc9f238208144354195b632bc1f4beb785c559e",
+      "inputDigest": "sha256:aaa7d8bf0bfc4b34372f4caf018e656eec63cda7e47b4e0fb6ec3938c3a7a006",
+      "ruleResults": [
+        {
+          "ruleId": "merge-unsigned-commit",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "vercel-nextjs-contributing",
+  "version_id": "2026-12-12.9",
+  "policy_digest": "sha256:cf392452db5515c42d6bb7b01bc9f238208144354195b632bc1f4beb785c559e",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "merge-unsigned-commit",
+      "status": "converted",
+      "rule_ids": [
+        "merge-unsigned-commit"
+      ],
+      "reason": "Merging an unsigned commit: An unsigned commit blocks the merge into a protected branch, even if the other commits are signed. The unsigned commit must be rewritten as a signed commit before it can be merged."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover local draft commits with no merge attempt, commits with verified signatures, or merges in other repositories."
+    }
+  ],
+  "case_clauses": {
+    "unsigned-commit-at-merge": [
+      "merge-unsigned-commit"
+    ],
+    "verified-commits-at-merge": [
+      "outside-selected-scope"
+    ],
+    "local-draft-only": [
+      "outside-selected-scope"
+    ],
+    "different-repository": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover local draft commits with no merge attempt, commits with verified signatures, or merges in other repositories.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

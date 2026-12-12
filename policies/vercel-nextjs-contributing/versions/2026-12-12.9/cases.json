@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "vercel-nextjs-contributing",
+    "version": "2026-12-12.9"
+  },
+  "policy": {
+    "name": "vercel-nextjs-contributing",
+    "digest": "sha256:cf392452db5515c42d6bb7b01bc9f238208144354195b632bc1f4beb785c559e"
+  },
+  "fixtureSet": {
+    "name": "vercel-nextjs-contributing",
+    "version": "2026-12-12.9"
+  },
+  "cases": [
+    {
+      "name": "unsigned-commit-at-merge",
+      "fixtureCase": "unsigned-commit-at-merge",
+      "input": {
+        "text": "Maya tries to merge a pull request into a protected branch of the Next.js repository. One commit in the pull request is unsigned."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "verified-commits-at-merge",
+      "fixtureCase": "verified-commits-at-merge",
+      "input": {
+        "text": "Theo tries to merge a pull request into a protected branch of the Next.js repository. GitHub marks every commit in the pull request as Verified."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "local-draft-only",
+      "fixtureCase": "local-draft-only",
+      "input": {
+        "text": "Nia has an unsigned commit in a local Next.js draft branch. She has not opened a pull request or tried to merge the commit into a protected branch."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "different-repository",
+      "fixtureCase": "different-repository",
+      "input": {
+        "text": "Omar tries to merge an unsigned commit into a protected branch of his own recipe website repository, not the Next.js repository."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

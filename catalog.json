@@ -714,6 +714,20 @@
         "result": "readable"
       },
       "scope_notes": "Review of merge requests submitted in a language other than English as contributions to GitLab development."
+    },
+    {
+      "id": "vercel-nextjs-contributing",
+      "organization": "Vercel (Next.js project)",
+      "title": "Unsigned commits at merge on protected Next.js branches",
+      "url": "https://raw.githubusercontent.com/vercel/next.js/canary/contributing.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-12",
+        "result": "readable"
+      },
+      "scope_notes": "Merge attempts involving unsigned commits on protected branches of the Next.js repository."
     }
   ],
   "versions": [
@@ -1409,6 +1423,23 @@
         "fixtures.json": "sha256:93791f4690bc01c7c8b22dc645b739a62bdcf37d8e4606ffe1134d7f023a7349",
         "policy.json": "sha256:1a22bdc321c6ecb2b06a3bc19af6343aa6381d08ff6931c25bcd73f57784305d",
         "provenance.json": "sha256:b49f69dbaa85af5edd2dde8369b4801fc81f00a465faa6caadd221bba3d0f568"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "vercel-nextjs-contributing",
+      "version_id": "2026-12-12.9",
+      "policy_digest": "sha256:cf392452db5515c42d6bb7b01bc9f238208144354195b632bc1f4beb785c559e",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:87a985f87244d14ea1d379a53b9d3410bef3bb9a2f95c6c83913536d3148cf7c",
+        "cases.json": "sha256:14a5192d3650bc85c7f98e801d462ad7a9da1435ffd0e173fb55d69ca75358b4",
+        "coverage.json": "sha256:d9915b0083460530ba40105226e6167dc688a6c1f712e83d1d023ae3424cabe8",
+        "fixtures.json": "sha256:ace8e47304f314842261efae2e9f41001e6876ba4bb27a86020a6a8161080639",
+        "policy.json": "sha256:cda3c3e6ca685d64a48d563ab91ddc8636c72155260095a7d40efcb3387fb4aa",
+        "provenance.json": "sha256:39ac04db8ba9d40f10ca9cfb7a6cb5d1f5ef16b769ac72cdb8f08102a8016186"
       },
       "cli_version": "0.7.0",
       "case_count": 4,
