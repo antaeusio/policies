@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "jetbrains-kotlin-contributing",
+    "version": "2026-12-12.10"
+  },
+  "cases": [
+    {
+      "name": "subject-ends-with-period",
+      "policyName": "jetbrains-kotlin-contributing",
+      "policyDigest": "sha256:8982110d87e49a8c23f24afbfb5bdeb43b91acc07bbc04ea5317d9932b3f4e0f",
+      "inputDigest": "sha256:8d9fefaf360d7ef316acd81153ce7305207e23a90f2ce8eae724e8709ec29ed3",
+      "ruleResults": [
+        {
+          "ruleId": "commit-subject-trailing-period",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "period-within-subject",
+      "policyName": "jetbrains-kotlin-contributing",
+      "policyDigest": "sha256:8982110d87e49a8c23f24afbfb5bdeb43b91acc07bbc04ea5317d9932b3f4e0f",
+      "inputDigest": "sha256:b1c5303721e485e816d1ee31f280d32256cc2bd8797c133daa2b7b950f7beb6b",
+      "ruleResults": [
+        {
+          "ruleId": "commit-subject-trailing-period",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "period-in-commit-body",
+      "policyName": "jetbrains-kotlin-contributing",
+      "policyDigest": "sha256:8982110d87e49a8c23f24afbfb5bdeb43b91acc07bbc04ea5317d9932b3f4e0f",
+      "inputDigest": "sha256:153f4401b81182b73d27e0b075c8ba67f9d9286e5907c56bebf3a5fad52d87ff",
+      "ruleResults": [
+        {
+          "ruleId": "commit-subject-trailing-period",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "period-in-pull-request-description",
+      "policyName": "jetbrains-kotlin-contributing",
+      "policyDigest": "sha256:8982110d87e49a8c23f24afbfb5bdeb43b91acc07bbc04ea5317d9932b3f4e0f",
+      "inputDigest": "sha256:288f2a3231cfbbe9be2392ad0632edbfddd8d3a5ced49a35bac0206822f8c791",
+      "ruleResults": [
+        {
+          "ruleId": "commit-subject-trailing-period",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

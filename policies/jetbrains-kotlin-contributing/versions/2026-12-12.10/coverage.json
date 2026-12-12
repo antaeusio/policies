@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "jetbrains-kotlin-contributing",
+  "version_id": "2026-12-12.10",
+  "policy_digest": "sha256:8982110d87e49a8c23f24afbfb5bdeb43b91acc07bbc04ea5317d9932b3f4e0f",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "commit-subject-trailing-period",
+      "status": "converted",
+      "rule_ids": [
+        "commit-subject-trailing-period"
+      ],
+      "reason": "Trailing period in a commit subject: The restriction concerns the final character of the commit message’s first line, not punctuation elsewhere in the message."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover periods within a subject line, punctuation in a commit message body, or text outside Kotlin repository commit messages."
+    }
+  ],
+  "case_clauses": {
+    "subject-ends-with-period": [
+      "commit-subject-trailing-period"
+    ],
+    "period-within-subject": [
+      "outside-selected-scope"
+    ],
+    "period-in-commit-body": [
+      "outside-selected-scope"
+    ],
+    "period-in-pull-request-description": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover periods within a subject line, punctuation in a commit message body, or text outside Kotlin repository commit messages.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

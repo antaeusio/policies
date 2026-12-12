@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "jetbrains-kotlin-contributing",
+  "version_id": "2026-12-12.10",
+  "policy_digest": "sha256:8982110d87e49a8c23f24afbfb5bdeb43b91acc07bbc04ea5317d9932b3f4e0f",
+  "source_url": "https://raw.githubusercontent.com/JetBrains/kotlin/master/docs/contributing.md",
+  "final_url": "https://raw.githubusercontent.com/JetBrains/kotlin/master/docs/contributing.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-12T09:10:43.378Z",
+  "source_effective_date": null,
+  "response_sha256": "29a952d3c141b82552e20b9d29bbd8c035e94b1736b02ff9e08154eb8b5c53c8",
+  "extracted_text_sha256": "29a952d3c141b82552e20b9d29bbd8c035e94b1736b02ff9e08154eb8b5c53c8",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Final punctuation in the subject line of commit messages for contributions to the JetBrains Kotlin repository.",
+  "semantic_evaluation": "not_evaluated"
+}

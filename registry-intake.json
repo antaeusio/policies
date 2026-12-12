@@ -140,6 +140,10 @@
     {
       "source_id": "vercel-nextjs-contributing",
       "version_id": "2026-12-12.9"
+    },
+    {
+      "source_id": "jetbrains-kotlin-contributing",
+      "version_id": "2026-12-12.10"
     }
   ]
 }

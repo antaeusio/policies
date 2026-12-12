@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "jetbrains-kotlin-contributing",
+    "version": "2026-12-12.10"
+  },
+  "policy": {
+    "name": "jetbrains-kotlin-contributing",
+    "digest": "sha256:8982110d87e49a8c23f24afbfb5bdeb43b91acc07bbc04ea5317d9932b3f4e0f"
+  },
+  "fixtureSet": {
+    "name": "jetbrains-kotlin-contributing",
+    "version": "2026-12-12.10"
+  },
+  "cases": [
+    {
+      "name": "subject-ends-with-period",
+      "fixtureCase": "subject-ends-with-period",
+      "input": {
+        "text": "A contributor writes a commit for the JetBrains Kotlin repository whose subject line is “Clarify collection examples.” The final character of the subject line is a period."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "period-within-subject",
+      "fixtureCase": "period-within-subject",
+      "input": {
+        "text": "A contributor uses “Update Kotlin 2.0 examples” as the subject line of a commit for the JetBrains Kotlin repository. The period is inside the version number, and the subject ends with a letter."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "period-in-commit-body",
+      "fixtureCase": "period-in-commit-body",
+      "input": {
+        "text": "A Kotlin repository commit has the subject “Clarify collection examples” and, after a blank line, the body sentence “The previous examples omitted empty collections.” Only the body ends with a period."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "period-in-pull-request-description",
+      "fixtureCase": "period-in-pull-request-description",
+      "input": {
+        "text": "A contributor ends a sentence in the description of a Kotlin repository pull request with a period. None of the commit subject lines in the pull request ends with a period."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

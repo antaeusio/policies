@@ -728,6 +728,20 @@
         "result": "readable"
       },
       "scope_notes": "Merge attempts involving unsigned commits on protected branches of the Next.js repository."
+    },
+    {
+      "id": "jetbrains-kotlin-contributing",
+      "organization": "JetBrains",
+      "title": "Trailing periods in Kotlin commit subjects",
+      "url": "https://raw.githubusercontent.com/JetBrains/kotlin/master/docs/contributing.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-12",
+        "result": "readable"
+      },
+      "scope_notes": "Final punctuation in the subject line of commit messages for contributions to the JetBrains Kotlin repository."
     }
   ],
   "versions": [
@@ -1440,6 +1454,23 @@
         "fixtures.json": "sha256:ace8e47304f314842261efae2e9f41001e6876ba4bb27a86020a6a8161080639",
         "policy.json": "sha256:cda3c3e6ca685d64a48d563ab91ddc8636c72155260095a7d40efcb3387fb4aa",
         "provenance.json": "sha256:39ac04db8ba9d40f10ca9cfb7a6cb5d1f5ef16b769ac72cdb8f08102a8016186"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "jetbrains-kotlin-contributing",
+      "version_id": "2026-12-12.10",
+      "policy_digest": "sha256:8982110d87e49a8c23f24afbfb5bdeb43b91acc07bbc04ea5317d9932b3f4e0f",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:352f2e357386db8edc17c8951d278b564eb9dcbc3e554fd68353ab76d145f1cd",
+        "cases.json": "sha256:177e65d2ee8bce33c5d2a851646a7e216425fff3d4de68efc8d80b152a8967f8",
+        "coverage.json": "sha256:c084cb2f8f0d974ff0065ae90825146435894c6760ea4eba5c785e1f8cf1b757",
+        "fixtures.json": "sha256:95e217f360eb829f07eeb5adc86a49acb62b8ee01b95c8d33064741f5e9280ae",
+        "policy.json": "sha256:2ed95855bcce82a956a4a3a6609a27780ec02e00ae8f31b692d9b69d72860f2a",
+        "provenance.json": "sha256:641f0d7a776081ddb555ee16075a353c3e9ba537a21618b19e4e242142426313"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

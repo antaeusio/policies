@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "jetbrains-kotlin-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "commit-subject-trailing-period",
+        "when": "A contributor’s commit message for the JetBrains Kotlin repository has a subject line that ends with a period.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}
