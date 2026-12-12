@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "pulumi-contributing",
+  "version_id": "2026-12-12.11",
+  "policy_digest": "sha256:b39385e95a7814f71e22d025d593c487f6a6bdd998b7fe431f8a544c2ccc55a2",
+  "source_url": "https://raw.githubusercontent.com/pulumi/pulumi/master/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/pulumi/pulumi/master/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-12T10:10:42.026Z",
+  "source_effective_date": null,
+  "response_sha256": "3afc3cba3f530bb0f29890e8103f77b7a26df27a981b0d89b005d70694515979",
+  "extracted_text_sha256": "3afc3cba3f530bb0f29890e8103f77b7a26df27a981b0d89b005d70694515979",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Refactoring code unrelated to the change being prepared with an AI coding assistant for the Pulumi repository.",
+  "semantic_evaluation": "not_evaluated"
+}

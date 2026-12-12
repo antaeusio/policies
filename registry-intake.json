@@ -144,6 +144,10 @@
     {
       "source_id": "jetbrains-kotlin-contributing",
       "version_id": "2026-12-12.10"
+    },
+    {
+      "source_id": "pulumi-contributing",
+      "version_id": "2026-12-12.11"
     }
   ]
 }

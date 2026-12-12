@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "pulumi-contributing",
+    "version": "2026-12-12.11"
+  },
+  "cases": [
+    {
+      "name": "unrelated-cli-cleanup",
+      "policyName": "pulumi-contributing",
+      "policyDigest": "sha256:b39385e95a7814f71e22d025d593c487f6a6bdd998b7fe431f8a544c2ccc55a2",
+      "inputDigest": "sha256:c84f0975423bb2cfdbee502027bb4258d765b0c6bb5b8b1682534ed5fad186cc",
+      "ruleResults": [
+        {
+          "ruleId": "ai-assisted-unrelated-refactor",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "manual-refactor",
+      "policyName": "pulumi-contributing",
+      "policyDigest": "sha256:b39385e95a7814f71e22d025d593c487f6a6bdd998b7fe431f8a544c2ccc55a2",
+      "inputDigest": "sha256:b3227be1a389401fbd18f56ce7a0798f616a5ee3325ca14df6688a7fc2b377c1",
+      "ruleResults": [
+        {
+          "ruleId": "ai-assisted-unrelated-refactor",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "related-parser-refactor",
+      "policyName": "pulumi-contributing",
+      "policyDigest": "sha256:b39385e95a7814f71e22d025d593c487f6a6bdd998b7fe431f8a544c2ccc55a2",
+      "inputDigest": "sha256:cb58ea49169a799ae054b723ece086ba209b301befbaa653c3f59b8215a15953",
+      "ruleResults": [
+        {
+          "ruleId": "ai-assisted-unrelated-refactor",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "read-only-inspection",
+      "policyName": "pulumi-contributing",
+      "policyDigest": "sha256:b39385e95a7814f71e22d025d593c487f6a6bdd998b7fe431f8a544c2ccc55a2",
+      "inputDigest": "sha256:61558800cf45152486322e7d1b32636eaa964249b3b9fed511c00cd20f0d7f1e",
+      "ruleResults": [
+        {
+          "ruleId": "ai-assisted-unrelated-refactor",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

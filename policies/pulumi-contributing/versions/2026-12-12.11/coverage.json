@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "pulumi-contributing",
+  "version_id": "2026-12-12.11",
+  "policy_digest": "sha256:b39385e95a7814f71e22d025d593c487f6a6bdd998b7fe431f8a544c2ccc55a2",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "ai-assisted-unrelated-refactor",
+      "status": "converted",
+      "rule_ids": [
+        "ai-assisted-unrelated-refactor"
+      ],
+      "reason": "Refactoring unrelated code: The restriction applies while changes are being made for an AI-assisted contribution; opening a pull request is not required."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover work without an AI coding assistant, refactoring code related to the contribution, or reading code without refactoring it."
+    }
+  ],
+  "case_clauses": {
+    "unrelated-cli-cleanup": [
+      "ai-assisted-unrelated-refactor"
+    ],
+    "manual-refactor": [
+      "outside-selected-scope"
+    ],
+    "related-parser-refactor": [
+      "outside-selected-scope"
+    ],
+    "read-only-inspection": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover work without an AI coding assistant, refactoring code related to the contribution, or reading code without refactoring it.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

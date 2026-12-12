@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "pulumi-contributing",
+    "version": "2026-12-12.11"
+  },
+  "policy": {
+    "name": "pulumi-contributing",
+    "digest": "sha256:b39385e95a7814f71e22d025d593c487f6a6bdd998b7fe431f8a544c2ccc55a2"
+  },
+  "fixtureSet": {
+    "name": "pulumi-contributing",
+    "version": "2026-12-12.11"
+  },
+  "cases": [
+    {
+      "name": "unrelated-cli-cleanup",
+      "fixtureCase": "unrelated-cli-cleanup",
+      "input": {
+        "text": "While using an AI coding assistant to prepare a Pulumi contribution that fixes a YAML parsing bug, Mira also refactors the CLI table renderer, which is unrelated to the parsing fix."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "manual-refactor",
+      "fixtureCase": "manual-refactor",
+      "input": {
+        "text": "Jon makes a Pulumi contribution without using an AI coding assistant. While fixing a YAML parsing bug, he also refactors an unrelated CLI table renderer."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "related-parser-refactor",
+      "fixtureCase": "related-parser-refactor",
+      "input": {
+        "text": "Leena uses an AI coding assistant to fix a Pulumi YAML parsing bug. Her only refactor is a small change to the parser routine that contains the bug, needed to make the fix."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "read-only-inspection",
+      "fixtureCase": "read-only-inspection",
+      "input": {
+        "text": "While using an AI coding assistant to prepare a Pulumi parser fix, Sam reads the CLI table renderer to check whether it is affected, confirms it is unrelated, and leaves it unchanged."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

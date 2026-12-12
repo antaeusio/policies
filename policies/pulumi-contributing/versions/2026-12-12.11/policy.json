@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "pulumi-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "ai-assisted-unrelated-refactor",
+        "when": "A contributor using an AI coding assistant to prepare changes for the Pulumi repository refactors code unrelated to the change they are contributing.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}
