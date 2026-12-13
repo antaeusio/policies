@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "github-trademark-policy"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "reserve-github-username",
+        "when": "A person reserves a GitHub username.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

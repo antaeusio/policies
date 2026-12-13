@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "github-trademark-policy",
+  "version_id": "2026-12-13.13",
+  "policy_digest": "sha256:b970b6694600ed5ebb7d0dc10b30077373feb502db2ca5af3f083ab39225c1d0",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "reserve-github-username",
+      "status": "converted",
+      "rule_ids": [
+        "reserve-github-username"
+      ],
+      "reason": "GitHub username reservation: Holding a name for later use is distinct from choosing an available name when registering an account."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover requests that do not result in a reservation, first-come, first-served account registration without a reservation, or reservations on other services."
+    }
+  ],
+  "case_clauses": {
+    "github-name-held-for-later": [
+      "reserve-github-username"
+    ],
+    "reservation-request-not-completed": [
+      "outside-selected-scope"
+    ],
+    "available-name-registered": [
+      "outside-selected-scope"
+    ],
+    "different-service-name-reserved": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover requests that do not result in a reservation, first-come, first-served account registration without a reservation, or reservations on other services.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

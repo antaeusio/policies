@@ -168,6 +168,10 @@
     {
       "source_id": "shopify-liquid-contributing",
       "version_id": "2026-12-13.12"
+    },
+    {
+      "source_id": "github-trademark-policy",
+      "version_id": "2026-12-13.13"
     }
   ]
 }

@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "github-trademark-policy",
+    "version": "2026-12-13.13"
+  },
+  "policy": {
+    "name": "github-trademark-policy",
+    "digest": "sha256:b970b6694600ed5ebb7d0dc10b30077373feb502db2ca5af3f083ab39225c1d0"
+  },
+  "fixtureSet": {
+    "name": "github-trademark-policy",
+    "version": "2026-12-13.13"
+  },
+  "cases": [
+    {
+      "name": "github-name-held-for-later",
+      "fixtureCase": "github-name-held-for-later",
+      "input": {
+        "text": "Mira reserves the GitHub username cedar-orbit by placing it on hold for her future use without registering an account under that name."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "reservation-request-not-completed",
+      "fixtureCase": "reservation-request-not-completed",
+      "input": {
+        "text": "Owen asks whether GitHub can hold the username fern-index for him, but no reservation is made and the name remains available."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "available-name-registered",
+      "fixtureCase": "available-name-registered",
+      "input": {
+        "text": "Leena registers a GitHub account under the available username amber-kite without first reserving the name."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "different-service-name-reserved",
+      "fixtureCase": "different-service-name-reserved",
+      "input": {
+        "text": "Tariq reserves the username silver-reed on a neighborhood forum. No GitHub username is reserved."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

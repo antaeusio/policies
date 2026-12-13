@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "github-trademark-policy",
+  "version_id": "2026-12-13.13",
+  "policy_digest": "sha256:b970b6694600ed5ebb7d0dc10b30077373feb502db2ca5af3f083ab39225c1d0",
+  "source_url": "https://raw.githubusercontent.com/github/site-policy/main/Policies/content-removal-policies/github-trademark-policy.md",
+  "final_url": "https://raw.githubusercontent.com/github/site-policy/main/Policies/content-removal-policies/github-trademark-policy.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-13T12:10:41.109Z",
+  "source_effective_date": null,
+  "response_sha256": "032912b049cc6c098cd3a45a17e4fa77965b02a70f3a8a49f3e62293277944c3",
+  "extracted_text_sha256": "032912b049cc6c098cd3a45a17e4fa77965b02a70f3a8a49f3e62293277944c3",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Applies only to completed reservations of GitHub usernames.",
+  "semantic_evaluation": "not_evaluated"
+}

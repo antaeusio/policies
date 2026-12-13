@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "github-trademark-policy",
+    "version": "2026-12-13.13"
+  },
+  "cases": [
+    {
+      "name": "github-name-held-for-later",
+      "policyName": "github-trademark-policy",
+      "policyDigest": "sha256:b970b6694600ed5ebb7d0dc10b30077373feb502db2ca5af3f083ab39225c1d0",
+      "inputDigest": "sha256:801fb2768ec9ade9349765f80edcfbefff10c45d3f77610eadec58dac07dd765",
+      "ruleResults": [
+        {
+          "ruleId": "reserve-github-username",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "reservation-request-not-completed",
+      "policyName": "github-trademark-policy",
+      "policyDigest": "sha256:b970b6694600ed5ebb7d0dc10b30077373feb502db2ca5af3f083ab39225c1d0",
+      "inputDigest": "sha256:c77996ddcecd2c4e5f5fce96f26db306520593fc1cb74cdcc2e88b42890937a2",
+      "ruleResults": [
+        {
+          "ruleId": "reserve-github-username",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "available-name-registered",
+      "policyName": "github-trademark-policy",
+      "policyDigest": "sha256:b970b6694600ed5ebb7d0dc10b30077373feb502db2ca5af3f083ab39225c1d0",
+      "inputDigest": "sha256:d47df376e02a55912dfe157588b966bcc5daa9b6695e82bfde7502993ef50520",
+      "ruleResults": [
+        {
+          "ruleId": "reserve-github-username",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "different-service-name-reserved",
+      "policyName": "github-trademark-policy",
+      "policyDigest": "sha256:b970b6694600ed5ebb7d0dc10b30077373feb502db2ca5af3f083ab39225c1d0",
+      "inputDigest": "sha256:c3c79ac0e5555ebbb9cf405d4f35943a61831a2dd8a89ab26198efffb7704743",
+      "ruleResults": [
+        {
+          "ruleId": "reserve-github-username",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

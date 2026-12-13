@@ -826,6 +826,20 @@
         "result": "readable"
       },
       "scope_notes": "Applies to Liquid maintainers' merge decisions on code contributions that cause an existing test to fail."
+    },
+    {
+      "id": "github-trademark-policy",
+      "organization": "GitHub",
+      "title": "GitHub username reservations",
+      "url": "https://raw.githubusercontent.com/github/site-policy/main/Policies/content-removal-policies/github-trademark-policy.md",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-13",
+        "result": "readable"
+      },
+      "scope_notes": "Applies only to completed reservations of GitHub usernames."
     }
   ],
   "versions": [
@@ -1657,6 +1671,23 @@
         "fixtures.json": "sha256:05b1adf56cb1420572c128d8df52554473b9a21891c7606eb82355e76f89c187",
         "policy.json": "sha256:0c7b8299d0b53d226f7ae344c554a7cda08fe80bcd03578d69c8bc17259e2fea",
         "provenance.json": "sha256:09f96e61fd816d612e0edf14dcb1167d6ebf36412a7d47d89391804940f6618a"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "github-trademark-policy",
+      "version_id": "2026-12-13.13",
+      "policy_digest": "sha256:b970b6694600ed5ebb7d0dc10b30077373feb502db2ca5af3f083ab39225c1d0",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:6229b88f53632f21150441e05523f76a00558818832b1ba8dcd0e24992e975af",
+        "cases.json": "sha256:4d5538563c01a8d7b2bfa78f6783fcc812b67699b98cb2c161b11e88832f3159",
+        "coverage.json": "sha256:bc5bef2f66ff0d3fe18c77fb8c8e7c120c017d50f3d099d52b94b8dbf81337f9",
+        "fixtures.json": "sha256:b580f8e98d1a1c93c92db17d675b2f5aebeaa272d618c82ae9784ad069d9f7cc",
+        "policy.json": "sha256:8669b0d9de672eb01d2b32281bcf39c669fbb8f0e06c32aba452e5158f541e6d",
+        "provenance.json": "sha256:5bfcc50a733ec9c1eb107e39125e682dddfa3a69cddb73762f75c10acf224b93"
       },
       "cli_version": "0.7.0",
       "case_count": 4,
