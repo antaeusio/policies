@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "cloudflare-pingora-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "non-trivial-pr-without-issue",
+        "when": "A contributor opens a non-trivial pull request in Pingora before a GitHub issue has been filed for the proposed change.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

@@ -854,6 +854,20 @@
         "result": "readable"
       },
       "scope_notes": "Publication of another person’s private physical address in Discord API Docs community spaces or during official representation of that community in public spaces."
+    },
+    {
+      "id": "cloudflare-pingora-contributing",
+      "organization": "Cloudflare (Pingora maintainers)",
+      "title": "Pingora non-trivial pull requests without a GitHub issue",
+      "url": "https://raw.githubusercontent.com/cloudflare/pingora/main/.github/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-13",
+        "result": "readable"
+      },
+      "scope_notes": "The GitHub issue prerequisite when a contributor opens a non-trivial pull request in Pingora."
     }
   ],
   "versions": [
@@ -1719,6 +1733,23 @@
         "fixtures.json": "sha256:46f5e2dd6d859ada0a4cc23838e46e72f3ac7358fb854a0843fd9eb6df3d0b1b",
         "policy.json": "sha256:42e25f25660b596a256ac1d452b543c0c163325bfa52a32c1e7651237dc71f6d",
         "provenance.json": "sha256:f78e321d47b273d8c408359659f115656ff7d9869b978b555232f3322dedb073"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "cloudflare-pingora-contributing",
+      "version_id": "2026-12-13.15",
+      "policy_digest": "sha256:7068b3f24dbebb6399eb489b17960ecab23cb8ff74005cba7d413f9bb3e8f3df",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:8e507381fadf703872fe297a720e5c69b93d82b5c01c0c7c2029bc70d780c655",
+        "cases.json": "sha256:f7871f580b1bbe616c940a8938015d976db9bfbb56ce24f2811b1cd3c9615d99",
+        "coverage.json": "sha256:d49701e9411b41a74b0f33319524846e1858a5d9f0b33a739bf0556f4c302795",
+        "fixtures.json": "sha256:06d6ef37ef9743307c0147fbac835bbbe7b7e8398953d905bdbb74c3432e8f6b",
+        "policy.json": "sha256:0c299d608e33544aacd96513ec2ba6a799906b59ef8b2f023ecc7d1a9324b6d2",
+        "provenance.json": "sha256:2a3ad06990d13fa92bc4b50b7555a954ba490b00d06ec93069da0ff7cacb31cb"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

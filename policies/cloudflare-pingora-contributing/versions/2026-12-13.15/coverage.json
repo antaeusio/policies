@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "cloudflare-pingora-contributing",
+  "version_id": "2026-12-13.15",
+  "policy_digest": "sha256:7068b3f24dbebb6399eb489b17960ecab23cb8ff74005cba7d413f9bb3e8f3df",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "non-trivial-pr-without-issue",
+      "status": "converted",
+      "rule_ids": [
+        "non-trivial-pr-without-issue"
+      ],
+      "reason": "Opening a non-trivial Pingora pull request without an issue: The issue is a prerequisite for submitting the change for review, not something the contributor can defer until review."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover small fixes, work that has not been opened as a pull request, or pull requests to other projects."
+    }
+  ],
+  "case_clauses": {
+    "opens-redesign-without-issue": [
+      "non-trivial-pr-without-issue"
+    ],
+    "opens-pr-after-filing-issue": [
+      "outside-selected-scope"
+    ],
+    "opens-typo-fix-without-issue": [
+      "outside-selected-scope"
+    ],
+    "opens-pr-in-unrelated-project": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover small fixes, work that has not been opened as a pull request, or pull requests to other projects.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "cloudflare-pingora-contributing",
+  "version_id": "2026-12-13.15",
+  "policy_digest": "sha256:7068b3f24dbebb6399eb489b17960ecab23cb8ff74005cba7d413f9bb3e8f3df",
+  "source_url": "https://raw.githubusercontent.com/cloudflare/pingora/main/.github/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/cloudflare/pingora/main/.github/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-13T14:10:41.926Z",
+  "source_effective_date": null,
+  "response_sha256": "ad4164c4118c5727b9346ffeee53232d47df95b2c6eea959b4ab06b2a721bc0e",
+  "extracted_text_sha256": "ad4164c4118c5727b9346ffeee53232d47df95b2c6eea959b4ab06b2a721bc0e",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "The GitHub issue prerequisite when a contributor opens a non-trivial pull request in Pingora.",
+  "semantic_evaluation": "not_evaluated"
+}

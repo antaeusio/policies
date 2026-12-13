@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "cloudflare-pingora-contributing",
+    "version": "2026-12-13.15"
+  },
+  "cases": [
+    {
+      "name": "opens-redesign-without-issue",
+      "policyName": "cloudflare-pingora-contributing",
+      "policyDigest": "sha256:7068b3f24dbebb6399eb489b17960ecab23cb8ff74005cba7d413f9bb3e8f3df",
+      "inputDigest": "sha256:1d8e9a968cb1cca9718171de4137082568465a2f88631a11a975eb0bd0287352",
+      "ruleResults": [
+        {
+          "ruleId": "non-trivial-pr-without-issue",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "opens-pr-after-filing-issue",
+      "policyName": "cloudflare-pingora-contributing",
+      "policyDigest": "sha256:7068b3f24dbebb6399eb489b17960ecab23cb8ff74005cba7d413f9bb3e8f3df",
+      "inputDigest": "sha256:23593db29f93803b91b5b909b2fcfeeda4fa327bfbd5aac62d0c74fe17c6175e",
+      "ruleResults": [
+        {
+          "ruleId": "non-trivial-pr-without-issue",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "opens-typo-fix-without-issue",
+      "policyName": "cloudflare-pingora-contributing",
+      "policyDigest": "sha256:7068b3f24dbebb6399eb489b17960ecab23cb8ff74005cba7d413f9bb3e8f3df",
+      "inputDigest": "sha256:4fca5e69075ac6aa2cc0465525aab9b9ba077774f501a96ed8ef51ec280b3e76",
+      "ruleResults": [
+        {
+          "ruleId": "non-trivial-pr-without-issue",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "opens-pr-in-unrelated-project",
+      "policyName": "cloudflare-pingora-contributing",
+      "policyDigest": "sha256:7068b3f24dbebb6399eb489b17960ecab23cb8ff74005cba7d413f9bb3e8f3df",
+      "inputDigest": "sha256:ae4b731d390b7c3eb0027928fdd52466903994721abe17e265fb2d111eb87e0f",
+      "ruleResults": [
+        {
+          "ruleId": "non-trivial-pr-without-issue",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

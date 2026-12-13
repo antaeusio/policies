@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "cloudflare-pingora-contributing",
+    "version": "2026-12-13.15"
+  },
+  "policy": {
+    "name": "cloudflare-pingora-contributing",
+    "digest": "sha256:7068b3f24dbebb6399eb489b17960ecab23cb8ff74005cba7d413f9bb3e8f3df"
+  },
+  "fixtureSet": {
+    "name": "cloudflare-pingora-contributing",
+    "version": "2026-12-13.15"
+  },
+  "cases": [
+    {
+      "name": "opens-redesign-without-issue",
+      "fixtureCase": "opens-redesign-without-issue",
+      "input": {
+        "text": "Mira opens a non-trivial pull request in Pingora to redesign connection pooling. No GitHub issue has been filed for the proposed change."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "opens-pr-after-filing-issue",
+      "fixtureCase": "opens-pr-after-filing-issue",
+      "input": {
+        "text": "Dev files a GitHub issue proposing a new caching interface for Pingora, then opens a non-trivial pull request that references that issue."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "opens-typo-fix-without-issue",
+      "fixtureCase": "opens-typo-fix-without-issue",
+      "input": {
+        "text": "Leah opens a Pingora pull request that only corrects a typo in a comment. She has not filed a GitHub issue."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "opens-pr-in-unrelated-project",
+      "fixtureCase": "opens-pr-in-unrelated-project",
+      "input": {
+        "text": "Omar opens a non-trivial pull request without a GitHub issue in his own unrelated project, which does not require issues for pull requests."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
