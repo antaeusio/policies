@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "anthropic-claude-cookbooks-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "commit-api-key",
+        "when": "A Claude Cookbooks contributor creates a commit for the project that includes an API key.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

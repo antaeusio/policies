@@ -938,6 +938,20 @@
         "result": "readable"
       },
       "scope_notes": "The Codex team's acceptance of pull requests submitted to the Codex project by external contributors."
+    },
+    {
+      "id": "anthropic-claude-cookbooks-contributing",
+      "organization": "Anthropic",
+      "title": "Committing an API key to Claude Cookbooks",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-13",
+        "result": "readable"
+      },
+      "scope_notes": "Applies to commits made as part of contributions to the Claude Cookbooks repository when they include an API key."
     }
   ],
   "versions": [
@@ -1905,6 +1919,23 @@
         "fixtures.json": "sha256:af1fa38c19da110e3e65d9e3b4a6699fd2c9fec7b236ee2c342d15c679416488",
         "policy.json": "sha256:b8b76e663585cc83bc0f691eac43051f68fb5b48c12bf520e6c38fa24e6d3ca9",
         "provenance.json": "sha256:ffbe41800eb32ae63edb4b825dfce2590f428e956eb04c2cc7b0ae148138473d"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "anthropic-claude-cookbooks-contributing",
+      "version_id": "2026-12-13.21",
+      "policy_digest": "sha256:90eff19b075152e639e29fd5d1ccc2cf5d96748e41c4aa6421be62de96d2516a",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:03d11292de1e07933c6a2e6173e1657a984c0f9c687f3507ed73c27acafc7767",
+        "cases.json": "sha256:1fa7771bb7761345c729f7da2b23c9d260b19ea3cee32f5ca6b455bf63a2de90",
+        "coverage.json": "sha256:518612cfca2adfc4c852c1ebed3a6cd30d6b758fffb07b924e1b9ee11b620c46",
+        "fixtures.json": "sha256:5f36aedb0ba08895646912ced52ce9c4ee5ab624cbc0bc51aaee7389acaa623d",
+        "policy.json": "sha256:5b932d2ab111652ad0e5db112201ed9fab1c5ba5cdca1c1d86095d6af6d12347",
+        "provenance.json": "sha256:2a01793ef2d8048c5b21d536d26f14e83aa87fc82b353c0d90f096015a2b6c84"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

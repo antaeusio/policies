@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "anthropic-claude-cookbooks-contributing",
+  "version_id": "2026-12-13.21",
+  "policy_digest": "sha256:90eff19b075152e639e29fd5d1ccc2cf5d96748e41c4aa6421be62de96d2516a",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "commit-api-key",
+      "status": "converted",
+      "rule_ids": [
+        "commit-api-key"
+      ],
+      "reason": "Committing an API key: A local commit is enough; pushing the commit or opening a pull request is not required."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover uncommitted files or commits that contain no API key. It does not evaluate other kinds of secrets."
+    }
+  ],
+  "case_clauses": {
+    "key-in-notebook-commit": [
+      "commit-api-key"
+    ],
+    "key-only-in-local-env": [
+      "outside-selected-scope"
+    ],
+    "placeholder-in-documentation": [
+      "outside-selected-scope"
+    ],
+    "notebook-heading-edit": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover uncommitted files or commits that contain no API key. It does not evaluate other kinds of secrets.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

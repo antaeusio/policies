@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "anthropic-claude-cookbooks-contributing",
+    "version": "2026-12-13.21"
+  },
+  "cases": [
+    {
+      "name": "key-in-notebook-commit",
+      "policyName": "anthropic-claude-cookbooks-contributing",
+      "policyDigest": "sha256:90eff19b075152e639e29fd5d1ccc2cf5d96748e41c4aa6421be62de96d2516a",
+      "inputDigest": "sha256:69a2c4c55fd87fb8a6738d9cfd273eddc415d3604b6762393e39aa6d7633b9f6",
+      "ruleResults": [
+        {
+          "ruleId": "commit-api-key",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "key-only-in-local-env",
+      "policyName": "anthropic-claude-cookbooks-contributing",
+      "policyDigest": "sha256:90eff19b075152e639e29fd5d1ccc2cf5d96748e41c4aa6421be62de96d2516a",
+      "inputDigest": "sha256:403d365f5b00f47f6b50d198101e2ba1ce5c609336376596b7411deb9a2fa961",
+      "ruleResults": [
+        {
+          "ruleId": "commit-api-key",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "placeholder-in-documentation",
+      "policyName": "anthropic-claude-cookbooks-contributing",
+      "policyDigest": "sha256:90eff19b075152e639e29fd5d1ccc2cf5d96748e41c4aa6421be62de96d2516a",
+      "inputDigest": "sha256:95ed978625aad13775fb720537d80ec14dfa6d08b352b7527b2a2690668d2e89",
+      "ruleResults": [
+        {
+          "ruleId": "commit-api-key",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "notebook-heading-edit",
+      "policyName": "anthropic-claude-cookbooks-contributing",
+      "policyDigest": "sha256:90eff19b075152e639e29fd5d1ccc2cf5d96748e41c4aa6421be62de96d2516a",
+      "inputDigest": "sha256:bb69931e24f5cf394979de714a798a4276992325baf03e727c14fe3c8962d723",
+      "ruleResults": [
+        {
+          "ruleId": "commit-api-key",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

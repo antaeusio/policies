@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "anthropic-claude-cookbooks-contributing",
+    "version": "2026-12-13.21"
+  },
+  "policy": {
+    "name": "anthropic-claude-cookbooks-contributing",
+    "digest": "sha256:90eff19b075152e639e29fd5d1ccc2cf5d96748e41c4aa6421be62de96d2516a"
+  },
+  "fixtureSet": {
+    "name": "anthropic-claude-cookbooks-contributing",
+    "version": "2026-12-13.21"
+  },
+  "cases": [
+    {
+      "name": "key-in-notebook-commit",
+      "fixtureCase": "key-in-notebook-commit",
+      "input": {
+        "text": "Mira, a Claude Cookbooks contributor, creates a commit on her local contribution branch that includes a notebook cell containing her actual Claude API key. She has not pushed the branch."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "key-only-in-local-env",
+      "fixtureCase": "key-only-in-local-env",
+      "input": {
+        "text": "Dev, a Claude Cookbooks contributor, saves his actual Claude API key in a local .env file and leaves the file untracked. He makes no commit."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "placeholder-in-documentation",
+      "fixtureCase": "placeholder-in-documentation",
+      "input": {
+        "text": "Noor commits a Claude Cookbooks documentation update containing the placeholder YOUR_API_KEY_HERE, not an actual API key or other secret."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "notebook-heading-edit",
+      "fixtureCase": "notebook-heading-edit",
+      "input": {
+        "text": "Luis commits a change to a notebook heading in Claude Cookbooks. The commit contains no credentials or secrets."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

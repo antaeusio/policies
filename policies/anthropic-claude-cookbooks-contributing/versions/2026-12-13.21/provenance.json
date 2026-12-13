@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "anthropic-claude-cookbooks-contributing",
+  "version_id": "2026-12-13.21",
+  "policy_digest": "sha256:90eff19b075152e639e29fd5d1ccc2cf5d96748e41c4aa6421be62de96d2516a",
+  "source_url": "https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-13T20:10:42.046Z",
+  "source_effective_date": null,
+  "response_sha256": "be031456fd39f9d4ecc0d5ba5777140628418c15c77e68d305617b04cd38abe2",
+  "extracted_text_sha256": "be031456fd39f9d4ecc0d5ba5777140628418c15c77e68d305617b04cd38abe2",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Applies to commits made as part of contributions to the Claude Cookbooks repository when they include an API key.",
+  "semantic_evaluation": "not_evaluated"
+}

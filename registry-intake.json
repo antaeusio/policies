@@ -200,6 +200,10 @@
     {
       "source_id": "openai-codex-contributing",
       "version_id": "2026-12-13.20"
+    },
+    {
+      "source_id": "anthropic-claude-cookbooks-contributing",
+      "version_id": "2026-12-13.21"
     }
   ]
 }
