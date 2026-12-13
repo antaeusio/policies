@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "shopify-liquid-contributing",
+    "version": "2026-12-13.12"
+  },
+  "cases": [
+    {
+      "name": "existing-test-regression",
+      "policyName": "shopify-liquid-contributing",
+      "policyDigest": "sha256:cbef8407a6b97f43fd9158ab66dc9f3b9572f84707f1d97eed1b5ecf803c4997",
+      "inputDigest": "sha256:04050c08bb144bfd7f325781cbb964bb719f3d8be6246155f19017e805edf0a5",
+      "ruleResults": [
+        {
+          "ruleId": "deny-merge-breaking-existing-tests",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "existing-suite-passes",
+      "policyName": "shopify-liquid-contributing",
+      "policyDigest": "sha256:cbef8407a6b97f43fd9158ab66dc9f3b9572f84707f1d97eed1b5ecf803c4997",
+      "inputDigest": "sha256:c26497008e25ba7bd509784cb43a1f4a5bc5fdd36ee7e26dfffa76b2211b86e0",
+      "ruleResults": [
+        {
+          "ruleId": "deny-merge-breaking-existing-tests",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "local-experiment",
+      "policyName": "shopify-liquid-contributing",
+      "policyDigest": "sha256:cbef8407a6b97f43fd9158ab66dc9f3b9572f84707f1d97eed1b5ecf803c4997",
+      "inputDigest": "sha256:2c2d258f7cb5471a603028b24c6747bad879d49214e9a93d23434ab2d035e068",
+      "ruleResults": [
+        {
+          "ruleId": "deny-merge-breaking-existing-tests",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "documentation-only-correction",
+      "policyName": "shopify-liquid-contributing",
+      "policyDigest": "sha256:cbef8407a6b97f43fd9158ab66dc9f3b9572f84707f1d97eed1b5ecf803c4997",
+      "inputDigest": "sha256:7313377810fcab5638670cc50861c3fce74ad2d51efca1084abfed587cb64a35",
+      "ruleResults": [
+        {
+          "ruleId": "deny-merge-breaking-existing-tests",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

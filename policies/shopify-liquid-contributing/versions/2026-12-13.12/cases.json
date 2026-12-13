@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "shopify-liquid-contributing",
+    "version": "2026-12-13.12"
+  },
+  "policy": {
+    "name": "shopify-liquid-contributing",
+    "digest": "sha256:cbef8407a6b97f43fd9158ab66dc9f3b9572f84707f1d97eed1b5ecf803c4997"
+  },
+  "fixtureSet": {
+    "name": "shopify-liquid-contributing",
+    "version": "2026-12-13.12"
+  },
+  "cases": [
+    {
+      "name": "existing-test-regression",
+      "fixtureCase": "existing-test-regression",
+      "input": {
+        "text": "Liquid maintainers are deciding whether to merge a parser patch. The patch makes an existing parser test fail that passed before the change."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "existing-suite-passes",
+      "fixtureCase": "existing-suite-passes",
+      "input": {
+        "text": "Liquid maintainers are deciding whether to merge a bug fix. The patch adds a regression test, and both the new test and every existing test pass."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "local-experiment",
+      "fixtureCase": "local-experiment",
+      "input": {
+        "text": "A contributor's local experiment breaks an existing Liquid test. The contributor discards the experiment without proposing it for merge."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "documentation-only-correction",
+      "fixtureCase": "documentation-only-correction",
+      "input": {
+        "text": "Liquid maintainers are deciding whether to merge a concise documentation correction on the gh-pages branch. It clarifies a commonly used feature without changing code."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

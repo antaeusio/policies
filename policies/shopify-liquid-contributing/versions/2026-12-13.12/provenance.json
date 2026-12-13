@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "shopify-liquid-contributing",
+  "version_id": "2026-12-13.12",
+  "policy_digest": "sha256:cbef8407a6b97f43fd9158ab66dc9f3b9572f84707f1d97eed1b5ecf803c4997",
+  "source_url": "https://raw.githubusercontent.com/Shopify/liquid/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/Shopify/liquid/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-13T11:10:41.252Z",
+  "source_effective_date": null,
+  "response_sha256": "e58309d732afa5d387cc38e4ef507189581a91184736d7afa49595d6cd1a6053",
+  "extracted_text_sha256": "e58309d732afa5d387cc38e4ef507189581a91184736d7afa49595d6cd1a6053",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Applies to Liquid maintainers' merge decisions on code contributions that cause an existing test to fail.",
+  "semantic_evaluation": "not_evaluated"
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "shopify-liquid-contributing",
+  "version_id": "2026-12-13.12",
+  "policy_digest": "sha256:cbef8407a6b97f43fd9158ab66dc9f3b9572f84707f1d97eed1b5ecf803c4997",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "deny-merge-breaking-existing-tests",
+      "status": "converted",
+      "rule_ids": [
+        "deny-merge-breaking-existing-tests"
+      ],
+      "reason": "Merging code that breaks existing tests: This is a merge restriction, not a ban on submitting a patch. It turns on whether the proposed change causes an existing test to fail."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover local experiments that are not proposed for merge or contributions that do not break an existing test. A non-match does not establish that a contribution can be merged."
+    }
+  ],
+  "case_clauses": {
+    "existing-test-regression": [
+      "deny-merge-breaking-existing-tests"
+    ],
+    "existing-suite-passes": [
+      "outside-selected-scope"
+    ],
+    "local-experiment": [
+      "outside-selected-scope"
+    ],
+    "documentation-only-correction": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover local experiments that are not proposed for merge or contributions that do not break an existing test. A non-match does not establish that a contribution can be merged.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

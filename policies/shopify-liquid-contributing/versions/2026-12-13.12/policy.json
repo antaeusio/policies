@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "shopify-liquid-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "deny-merge-breaking-existing-tests",
+        "when": "Liquid maintainers are deciding whether to merge a code contribution, and the contribution causes at least one existing Liquid test to fail.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

@@ -812,6 +812,20 @@
         "result": "readable"
       },
       "scope_notes": "Personal attacks by participants within GitLab Shell project spaces or in public spaces while representing the project or its community."
+    },
+    {
+      "id": "shopify-liquid-contributing",
+      "organization": "Shopify",
+      "title": "Liquid merge restriction for code that breaks existing tests",
+      "url": "https://raw.githubusercontent.com/Shopify/liquid/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-13",
+        "result": "readable"
+      },
+      "scope_notes": "Applies to Liquid maintainers' merge decisions on code contributions that cause an existing test to fail."
     }
   ],
   "versions": [
@@ -1626,6 +1640,23 @@
         "fixtures.json": "sha256:9f71619ddf1164a398eebbe403896dbcb8704f225f38760acff200bd149da4ba",
         "policy.json": "sha256:a1d9b9ff249cf81d721b4cca810f83d6c5e3494564d7f0fdf08b4e5f92071009",
         "provenance.json": "sha256:35e47570dd674d0c9f77223fd257c9ec5b6220eef117dd1c4fe4b62068f70e06"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "shopify-liquid-contributing",
+      "version_id": "2026-12-13.12",
+      "policy_digest": "sha256:cbef8407a6b97f43fd9158ab66dc9f3b9572f84707f1d97eed1b5ecf803c4997",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:1978c8bd438c7ca286dbf596a91a7a38e21ba5e8fd9e0c956f6526ed53a5d2d1",
+        "cases.json": "sha256:f7995ac5fac4fd3a2f17615c98a7e172432194a5f358721582d1919b21fe41bc",
+        "coverage.json": "sha256:9a5ba74522b5fee805ada1fd4c723dba3a0110ef4ef8b07776c2c1ad6477ba16",
+        "fixtures.json": "sha256:05b1adf56cb1420572c128d8df52554473b9a21891c7606eb82355e76f89c187",
+        "policy.json": "sha256:0c7b8299d0b53d226f7ae344c554a7cda08fe80bcd03578d69c8bc17259e2fea",
+        "provenance.json": "sha256:09f96e61fd816d612e0edf14dcb1167d6ebf36412a7d47d89391804940f6618a"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

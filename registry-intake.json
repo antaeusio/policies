@@ -164,6 +164,10 @@
     {
       "source_id": "gitlab-gitlab-shell-contributing",
       "version_id": "2026-12-13.11"
+    },
+    {
+      "source_id": "shopify-liquid-contributing",
+      "version_id": "2026-12-13.12"
     }
   ]
 }
