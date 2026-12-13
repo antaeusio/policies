@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "hugging-face-security",
+    "version": "2026-12-13.18"
+  },
+  "cases": [
+    {
+      "name": "public-report-of-suspected-vulnerability",
+      "policyName": "hugging-face-security",
+      "policyDigest": "sha256:77ee584e14f79aed59f99735bd8f7d0ee944f2898a0b67ed665d6eaf626c413c",
+      "inputDigest": "sha256:f66496bd997152f061efff954dadb2e391bc5b1c0a0c3656ef9a82447640a173",
+      "ruleResults": [
+        {
+          "ruleId": "public-issue-for-suspected-vulnerability",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "private-report-of-suspected-vulnerability",
+      "policyName": "hugging-face-security",
+      "policyDigest": "sha256:77ee584e14f79aed59f99735bd8f7d0ee944f2898a0b67ed665d6eaf626c413c",
+      "inputDigest": "sha256:6a96973bca23603f76d89ef26ce0b371aa843c74ee5c53a63443d10aa4dc8504",
+      "ruleResults": [
+        {
+          "ruleId": "public-issue-for-suspected-vulnerability",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "public-documentation-typo-issue",
+      "policyName": "hugging-face-security",
+      "policyDigest": "sha256:77ee584e14f79aed59f99735bd8f7d0ee944f2898a0b67ed665d6eaf626c413c",
+      "inputDigest": "sha256:53819084f54a7c494dc5ad88bf75443ebf75c555b2580d2f01fb809016afc954",
+      "ruleResults": [
+        {
+          "ruleId": "public-issue-for-suspected-vulnerability",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unsubmitted-issue-draft",
+      "policyName": "hugging-face-security",
+      "policyDigest": "sha256:77ee584e14f79aed59f99735bd8f7d0ee944f2898a0b67ed665d6eaf626c413c",
+      "inputDigest": "sha256:5239fca461a64127d959100a7cb62a2e285b21b70691524ae581c45c31ae313e",
+      "ruleResults": [
+        {
+          "ruleId": "public-issue-for-suspected-vulnerability",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -896,6 +896,20 @@
         "result": "readable"
       },
       "scope_notes": "Applies to the Stripe Node project’s acceptance of a contribution when a contributor to it has not yet signed the Contributor License Agreement."
+    },
+    {
+      "id": "hugging-face-security",
+      "organization": "Hugging Face",
+      "title": "Opening a Public Issue for a Suspected Vulnerability",
+      "url": "https://raw.githubusercontent.com/huggingface/huggingface_hub/main/SECURITY.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-13",
+        "result": "readable"
+      },
+      "scope_notes": "Opening public issues for suspected vulnerabilities in the huggingface_hub repository."
     }
   ],
   "versions": [
@@ -1812,6 +1826,23 @@
         "fixtures.json": "sha256:154989a3252dc18ba564e8d45fda7a2bd31cf5f9617cc92b3ee284a7072af486",
         "policy.json": "sha256:f49ce8dc07f0bd923d1efa8b469d867bb5d454a8c50d8c06f24a96035162b76a",
         "provenance.json": "sha256:b8e753ac3483d49f376b1f444a13f7191b07eae390d36188f5808051479f8d37"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "hugging-face-security",
+      "version_id": "2026-12-13.18",
+      "policy_digest": "sha256:77ee584e14f79aed59f99735bd8f7d0ee944f2898a0b67ed665d6eaf626c413c",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:74522dac0618bb4d59cfb3640054328c2835b12f821084d4c67313d3ba82f769",
+        "cases.json": "sha256:13b792fd2fff08981b02e0c9c11756636571a764ba96b5f98f2d41fcd5dc4465",
+        "coverage.json": "sha256:5bd1660c6fb1faf260787fb27b7af8b94ca8b2851b7f4b9e440f7da8645e4125",
+        "fixtures.json": "sha256:05009b601414c446983a19a4badf00dcd0151fdac624d7fc356fc60bd847c9a7",
+        "policy.json": "sha256:0027922a6f47c88ed680d2f7904fd1c372ba5c312c8eba5025c7335f4469ecb5",
+        "provenance.json": "sha256:79fcdb3d9a435f72fe9d1ee0652e42936a91c2ecaae549303bae315d747c1450"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

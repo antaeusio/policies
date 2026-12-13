@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "hugging-face-security",
+  "version_id": "2026-12-13.18",
+  "policy_digest": "sha256:77ee584e14f79aed59f99735bd8f7d0ee944f2898a0b67ed665d6eaf626c413c",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "public-issue-for-suspected-vulnerability",
+      "status": "converted",
+      "rule_ids": [
+        "public-issue-for-suspected-vulnerability"
+      ],
+      "reason": "Opening a public issue for a suspected vulnerability: The prohibition applies when the public issue is opened. The reporter does not need to have confirmed the vulnerability."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover private reports, drafts that are never opened as public issues, or public issues that are not for a suspected vulnerability."
+    }
+  ],
+  "case_clauses": {
+    "public-report-of-suspected-vulnerability": [
+      "public-issue-for-suspected-vulnerability"
+    ],
+    "private-report-of-suspected-vulnerability": [
+      "outside-selected-scope"
+    ],
+    "public-documentation-typo-issue": [
+      "outside-selected-scope"
+    ],
+    "unsubmitted-issue-draft": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover private reports, drafts that are never opened as public issues, or public issues that are not for a suspected vulnerability.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "hugging-face-security",
+    "version": "2026-12-13.18"
+  },
+  "policy": {
+    "name": "hugging-face-security",
+    "digest": "sha256:77ee584e14f79aed59f99735bd8f7d0ee944f2898a0b67ed665d6eaf626c413c"
+  },
+  "fixtureSet": {
+    "name": "hugging-face-security",
+    "version": "2026-12-13.18"
+  },
+  "cases": [
+    {
+      "name": "public-report-of-suspected-vulnerability",
+      "fixtureCase": "public-report-of-suspected-vulnerability",
+      "input": {
+        "text": "A researcher opens a public issue in the huggingface_hub repository to report a suspected vulnerability."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "private-report-of-suspected-vulnerability",
+      "fixtureCase": "private-report-of-suspected-vulnerability",
+      "input": {
+        "text": "A researcher reports a suspected huggingface_hub vulnerability using GitHub's private vulnerability reporting feature and does not open a public issue."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "public-documentation-typo-issue",
+      "fixtureCase": "public-documentation-typo-issue",
+      "input": {
+        "text": "A contributor opens a public issue in the huggingface_hub repository to point out a spelling mistake in the documentation, with no suspected vulnerability involved."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unsubmitted-issue-draft",
+      "fixtureCase": "unsubmitted-issue-draft",
+      "input": {
+        "text": "A researcher writes a draft for a public issue about a suspected huggingface_hub vulnerability in a local text file but never opens the issue."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

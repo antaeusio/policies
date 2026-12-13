@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "hugging-face-security",
+  "version_id": "2026-12-13.18",
+  "policy_digest": "sha256:77ee584e14f79aed59f99735bd8f7d0ee944f2898a0b67ed665d6eaf626c413c",
+  "source_url": "https://raw.githubusercontent.com/huggingface/huggingface_hub/main/SECURITY.md",
+  "final_url": "https://raw.githubusercontent.com/huggingface/huggingface_hub/main/SECURITY.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-13T17:10:42.301Z",
+  "source_effective_date": null,
+  "response_sha256": "247f3e19ecc0d61dd63b14d156a8aebb0ee170c92bc28504f83fbd5104bdb0ae",
+  "extracted_text_sha256": "247f3e19ecc0d61dd63b14d156a8aebb0ee170c92bc28504f83fbd5104bdb0ae",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Opening public issues for suspected vulnerabilities in the huggingface_hub repository.",
+  "semantic_evaluation": "not_evaluated"
+}

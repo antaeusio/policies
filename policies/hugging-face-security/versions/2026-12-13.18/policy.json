@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "hugging-face-security"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "public-issue-for-suspected-vulnerability",
+        "when": "A reporter opens a public issue in the huggingface_hub repository for a suspected vulnerability.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}
