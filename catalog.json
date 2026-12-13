@@ -840,6 +840,20 @@
         "result": "readable"
       },
       "scope_notes": "Applies only to completed reservations of GitHub usernames."
+    },
+    {
+      "id": "discord-code-of-conduct",
+      "organization": "Discord",
+      "title": "Publishing Someone Else’s Private Physical Address Without Permission",
+      "url": "https://raw.githubusercontent.com/discord/discord-api-docs/main/CODE_OF_CONDUCT.md",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-13",
+        "result": "readable"
+      },
+      "scope_notes": "Publication of another person’s private physical address in Discord API Docs community spaces or during official representation of that community in public spaces."
     }
   ],
   "versions": [
@@ -1688,6 +1702,23 @@
         "fixtures.json": "sha256:b580f8e98d1a1c93c92db17d675b2f5aebeaa272d618c82ae9784ad069d9f7cc",
         "policy.json": "sha256:8669b0d9de672eb01d2b32281bcf39c669fbb8f0e06c32aba452e5158f541e6d",
         "provenance.json": "sha256:5bfcc50a733ec9c1eb107e39125e682dddfa3a69cddb73762f75c10acf224b93"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "discord-code-of-conduct",
+      "version_id": "2026-12-13.14",
+      "policy_digest": "sha256:12c4c7db1a6397f8d1f8daba8535dae184661e0a288db7e84875b18c25d48137",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:d54d55cfa9ee98b58273d89907e3ce9eb9006025b01cdf48813e1267a8c00d43",
+        "cases.json": "sha256:d47f66c37fbe2215d5b83038c74fb0594b8af9ff6470159ff6b01be8e1f77e5a",
+        "coverage.json": "sha256:0a14dc20b9c3772c350ec18a46729243262031f66f7185645bd0b1d7bc659efa",
+        "fixtures.json": "sha256:46f5e2dd6d859ada0a4cc23838e46e72f3ac7358fb854a0843fd9eb6df3d0b1b",
+        "policy.json": "sha256:42e25f25660b596a256ac1d452b543c0c163325bfa52a32c1e7651237dc71f6d",
+        "provenance.json": "sha256:f78e321d47b273d8c408359659f115656ff7d9869b978b555232f3322dedb073"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

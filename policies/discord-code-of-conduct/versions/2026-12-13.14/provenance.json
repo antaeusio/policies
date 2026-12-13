@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "discord-code-of-conduct",
+  "version_id": "2026-12-13.14",
+  "policy_digest": "sha256:12c4c7db1a6397f8d1f8daba8535dae184661e0a288db7e84875b18c25d48137",
+  "source_url": "https://raw.githubusercontent.com/discord/discord-api-docs/main/CODE_OF_CONDUCT.md",
+  "final_url": "https://raw.githubusercontent.com/discord/discord-api-docs/main/CODE_OF_CONDUCT.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-13T13:10:42.381Z",
+  "source_effective_date": null,
+  "response_sha256": "c9c83814d37c2c4ad07745b741424ba7c164df80e88fdcf8ddfc9b2a2ccb63e4",
+  "extracted_text_sha256": "c9c83814d37c2c4ad07745b741424ba7c164df80e88fdcf8ddfc9b2a2ccb63e4",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Publication of another person’s private physical address in Discord API Docs community spaces or during official representation of that community in public spaces.",
+  "semantic_evaluation": "not_evaluated"
+}

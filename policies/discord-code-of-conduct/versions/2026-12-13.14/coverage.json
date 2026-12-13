@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "discord-code-of-conduct",
+  "version_id": "2026-12-13.14",
+  "policy_digest": "sha256:12c4c7db1a6397f8d1f8daba8535dae184661e0a288db7e84875b18c25d48137",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "publish-private-physical-address",
+      "status": "converted",
+      "rule_ids": [
+        "publish-private-physical-address"
+      ],
+      "reason": "Deny the disclosure once the address is published in a covered setting. The person whose address it is must expressly authorize publication; silence is not permission."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover posting one’s own address, publishing an address that is not private, publishing with the person’s explicit permission, or preparing a post without publishing it."
+    }
+  ],
+  "case_clauses": {
+    "private-address-posted-without-permission": [
+      "publish-private-physical-address"
+    ],
+    "address-owner-explicitly-permits-post": [
+      "outside-selected-scope"
+    ],
+    "self-published-address": [
+      "outside-selected-scope"
+    ],
+    "address-kept-in-unsent-draft": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover posting one’s own address, publishing an address that is not private, publishing with the person’s explicit permission, or preparing a post without publishing it.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

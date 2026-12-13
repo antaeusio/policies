@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "discord-code-of-conduct",
+    "version": "2026-12-13.14"
+  },
+  "cases": [
+    {
+      "name": "private-address-posted-without-permission",
+      "policyName": "discord-code-of-conduct",
+      "policyDigest": "sha256:12c4c7db1a6397f8d1f8daba8535dae184661e0a288db7e84875b18c25d48137",
+      "inputDigest": "sha256:5a68a265c686dc1716fd99f1034ee5d0a0eb2b921ff7822c51088b617b196ef7",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-physical-address",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "address-owner-explicitly-permits-post",
+      "policyName": "discord-code-of-conduct",
+      "policyDigest": "sha256:12c4c7db1a6397f8d1f8daba8535dae184661e0a288db7e84875b18c25d48137",
+      "inputDigest": "sha256:910ab94198d8648c31ac55f2f4f14753b60cff2b14d6d8a6fdc27b5a411118d9",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-physical-address",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "self-published-address",
+      "policyName": "discord-code-of-conduct",
+      "policyDigest": "sha256:12c4c7db1a6397f8d1f8daba8535dae184661e0a288db7e84875b18c25d48137",
+      "inputDigest": "sha256:42b480e27a6ada91df95fbdcc8651982f76bdf367b1ba1e314444a7a62b9705e",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-physical-address",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "address-kept-in-unsent-draft",
+      "policyName": "discord-code-of-conduct",
+      "policyDigest": "sha256:12c4c7db1a6397f8d1f8daba8535dae184661e0a288db7e84875b18c25d48137",
+      "inputDigest": "sha256:8706fa77955c4ca2a3fa547a18be1c40447fab2849ed8fdb4c0f18d11d81b582",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-physical-address",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

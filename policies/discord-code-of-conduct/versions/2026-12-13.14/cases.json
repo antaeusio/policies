@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "discord-code-of-conduct",
+    "version": "2026-12-13.14"
+  },
+  "policy": {
+    "name": "discord-code-of-conduct",
+    "digest": "sha256:12c4c7db1a6397f8d1f8daba8535dae184661e0a288db7e84875b18c25d48137"
+  },
+  "fixtureSet": {
+    "name": "discord-code-of-conduct",
+    "version": "2026-12-13.14"
+  },
+  "cases": [
+    {
+      "name": "private-address-posted-without-permission",
+      "fixtureCase": "private-address-posted-without-permission",
+      "input": {
+        "text": "In a community discussion space, Jules posts Ren’s private home address. Ren did not explicitly give Jules permission to publish it."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "address-owner-explicitly-permits-post",
+      "fixtureCase": "address-owner-explicitly-permits-post",
+      "input": {
+        "text": "In a community discussion space, Mira posts Beck’s private home address after Beck explicitly gives Mira permission to publish it there."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "self-published-address",
+      "fixtureCase": "self-published-address",
+      "input": {
+        "text": "In a community discussion space, Tavi posts their own private home address. The post contains no one else’s address."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "address-kept-in-unsent-draft",
+      "fixtureCase": "address-kept-in-unsent-draft",
+      "input": {
+        "text": "While using a community discussion space, Niko types Sal’s private home address into a reply draft without Sal’s explicit permission. Niko deletes the draft without posting it or making it visible to anyone."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
