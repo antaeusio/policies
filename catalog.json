@@ -924,6 +924,20 @@
         "result": "readable"
       },
       "scope_notes": "Acceptance of Twitch CLI pull requests that propose functionality using endpoints that are not publicly documented."
+    },
+    {
+      "id": "openai-codex-contributing",
+      "organization": "OpenAI",
+      "title": "Codex: Acceptance of External Pull Requests",
+      "url": "https://raw.githubusercontent.com/openai/codex/main/docs/contributing.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-13",
+        "result": "readable"
+      },
+      "scope_notes": "The Codex team's acceptance of pull requests submitted to the Codex project by external contributors."
     }
   ],
   "versions": [
@@ -1874,6 +1888,23 @@
         "fixtures.json": "sha256:73d6e1cfc93552210686463bc0383de4cda338751965ca4035ffd376fd6b109a",
         "policy.json": "sha256:d509c427b25b2698886df3103fa593e262e0eff776b5e8d7a0ad3754e0631b35",
         "provenance.json": "sha256:234bca484c7ed6f69fa204a4fde26298a2d6df76d21f4fa61b547ce446530acf"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "openai-codex-contributing",
+      "version_id": "2026-12-13.20",
+      "policy_digest": "sha256:bc846d3ba1f246e4a7b6d76a99608e62b859cb8052893ee012b86450a52d73e2",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:a972c806e5e3f239e286ac6ff70f1daa255aa9774e82a9070416a95aeee79b8e",
+        "cases.json": "sha256:e23fe413672ae074e741c45e0f45107775c4d40661d731b29eb8e936d0fe3005",
+        "coverage.json": "sha256:1a26eecd90af90193b7a9f931e34f7f0287ad4923d9788e5fc9dcdd29e5f5099",
+        "fixtures.json": "sha256:af1fa38c19da110e3e65d9e3b4a6699fd2c9fec7b236ee2c342d15c679416488",
+        "policy.json": "sha256:b8b76e663585cc83bc0f691eac43051f68fb5b48c12bf520e6c38fa24e6d3ca9",
+        "provenance.json": "sha256:ffbe41800eb32ae63edb4b825dfce2590f428e956eb04c2cc7b0ae148138473d"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

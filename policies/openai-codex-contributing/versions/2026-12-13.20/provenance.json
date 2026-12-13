@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "openai-codex-contributing",
+  "version_id": "2026-12-13.20",
+  "policy_digest": "sha256:bc846d3ba1f246e4a7b6d76a99608e62b859cb8052893ee012b86450a52d73e2",
+  "source_url": "https://raw.githubusercontent.com/openai/codex/main/docs/contributing.md",
+  "final_url": "https://raw.githubusercontent.com/openai/codex/main/docs/contributing.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-13T19:10:42.398Z",
+  "source_effective_date": null,
+  "response_sha256": "205b46a2a743aaec47ea46ef7787dfae72eaa9dee4529fba4c635109c8cada9a",
+  "extracted_text_sha256": "205b46a2a743aaec47ea46ef7787dfae72eaa9dee4529fba4c635109c8cada9a",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "The Codex team's acceptance of pull requests submitted to the Codex project by external contributors.",
+  "semantic_evaluation": "not_evaluated"
+}

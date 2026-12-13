@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "openai-codex-contributing",
+  "version_id": "2026-12-13.20",
+  "policy_digest": "sha256:bc846d3ba1f246e4a7b6d76a99608e62b859cb8052893ee012b86450a52d73e2",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "accept-external-codex-pull-request",
+      "status": "converted",
+      "rule_ids": [
+        "accept-external-codex-pull-request"
+      ],
+      "reason": "Acceptance of external pull requests: The deciding facts are that the request comes from outside the Codex team and that the team accepts it into the project. Opening a request alone does not meet this condition."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover internal pull requests, issue reports, or pull requests for projects other than Codex."
+    }
+  ],
+  "case_clauses": {
+    "external-codex-pull-request-accepted": [
+      "accept-external-codex-pull-request"
+    ],
+    "internal-codex-pull-request-accepted": [
+      "outside-selected-scope"
+    ],
+    "external-codex-bug-report": [
+      "outside-selected-scope"
+    ],
+    "unrelated-project-pull-request-accepted": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover internal pull requests, issue reports, or pull requests for projects other than Codex.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

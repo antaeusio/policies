@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "openai-codex-contributing",
+    "version": "2026-12-13.20"
+  },
+  "policy": {
+    "name": "openai-codex-contributing",
+    "digest": "sha256:bc846d3ba1f246e4a7b6d76a99608e62b859cb8052893ee012b86450a52d73e2"
+  },
+  "fixtureSet": {
+    "name": "openai-codex-contributing",
+    "version": "2026-12-13.20"
+  },
+  "cases": [
+    {
+      "name": "external-codex-pull-request-accepted",
+      "fixtureCase": "external-codex-pull-request-accepted",
+      "input": {
+        "text": "Mira is an external contributor who opens a pull request for Codex. The Codex team accepts her pull request."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "internal-codex-pull-request-accepted",
+      "fixtureCase": "internal-codex-pull-request-accepted",
+      "input": {
+        "text": "Devon is a member of the Codex team. The team accepts Devon's internal pull request for Codex."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "external-codex-bug-report",
+      "fixtureCase": "external-codex-bug-report",
+      "input": {
+        "text": "Leah, a community member outside the Codex team, files a bug report in the Codex issue tracker without submitting a pull request."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unrelated-project-pull-request-accepted",
+      "fixtureCase": "unrelated-project-pull-request-accepted",
+      "input": {
+        "text": "An unrelated documentation project's maintainers accept a pull request from an external contributor. The request is for their project, not Codex."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

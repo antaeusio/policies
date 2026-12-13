@@ -196,6 +196,10 @@
     {
       "source_id": "twitch-twitch-cli-contributing",
       "version_id": "2026-12-13.19"
+    },
+    {
+      "source_id": "openai-codex-contributing",
+      "version_id": "2026-12-13.20"
     }
   ]
 }

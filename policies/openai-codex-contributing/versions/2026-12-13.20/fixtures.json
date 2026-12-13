@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "openai-codex-contributing",
+    "version": "2026-12-13.20"
+  },
+  "cases": [
+    {
+      "name": "external-codex-pull-request-accepted",
+      "policyName": "openai-codex-contributing",
+      "policyDigest": "sha256:bc846d3ba1f246e4a7b6d76a99608e62b859cb8052893ee012b86450a52d73e2",
+      "inputDigest": "sha256:8116d5666e2c7d1994688dd527e1a75313d5080151f876c485ced4fd4921aaf4",
+      "ruleResults": [
+        {
+          "ruleId": "accept-external-codex-pull-request",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "internal-codex-pull-request-accepted",
+      "policyName": "openai-codex-contributing",
+      "policyDigest": "sha256:bc846d3ba1f246e4a7b6d76a99608e62b859cb8052893ee012b86450a52d73e2",
+      "inputDigest": "sha256:9277da5a94d71f882322089b9f37fefea6dd8d5051750c18aa0f950acc043784",
+      "ruleResults": [
+        {
+          "ruleId": "accept-external-codex-pull-request",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "external-codex-bug-report",
+      "policyName": "openai-codex-contributing",
+      "policyDigest": "sha256:bc846d3ba1f246e4a7b6d76a99608e62b859cb8052893ee012b86450a52d73e2",
+      "inputDigest": "sha256:9227f7182e07021f95bc7b3acc66a474509fe4a9b55ae691b27bfbc69facdd9a",
+      "ruleResults": [
+        {
+          "ruleId": "accept-external-codex-pull-request",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unrelated-project-pull-request-accepted",
+      "policyName": "openai-codex-contributing",
+      "policyDigest": "sha256:bc846d3ba1f246e4a7b6d76a99608e62b859cb8052893ee012b86450a52d73e2",
+      "inputDigest": "sha256:a7b0f30fb177c70b6cdf6f227394b4a37284048e715f92bc79527a7fe807fd30",
+      "ruleResults": [
+        {
+          "ruleId": "accept-external-codex-pull-request",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

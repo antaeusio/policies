@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "openai-codex-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "accept-external-codex-pull-request",
+        "when": "The Codex team accepts a pull request for Codex from an external contributor.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}
