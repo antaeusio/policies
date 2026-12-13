@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "x-typeahead-js-contributing",
+  "version_id": "2026-12-13.9",
+  "policy_digest": "sha256:246dbc89d22fed228a14e896d1374b4316c9bcc82e396ee59ffd87247903dddf",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "accept-patch-without-tests",
+      "status": "converted",
+      "rule_ids": [
+        "accept-patch-without-tests"
+      ],
+      "reason": "Accepting a patch without tests: The test requirement governs the maintainer’s acceptance decision, not the contributor’s act of opening a pull request."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover patches that have tests, submissions that have not been accepted, or patches for other projects."
+    }
+  ],
+  "case_clauses": {
+    "untested-patch-accepted": [
+      "accept-patch-without-tests"
+    ],
+    "patch-with-tests-accepted": [
+      "outside-selected-scope"
+    ],
+    "untested-patch-pending": [
+      "outside-selected-scope"
+    ],
+    "unrelated-project-patch": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover patches that have tests, submissions that have not been accepted, or patches for other projects.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

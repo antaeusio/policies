@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "x-typeahead-js-contributing",
+    "version": "2026-12-13.9"
+  },
+  "policy": {
+    "name": "x-typeahead-js-contributing",
+    "digest": "sha256:246dbc89d22fed228a14e896d1374b4316c9bcc82e396ee59ffd87247903dddf"
+  },
+  "fixtureSet": {
+    "name": "x-typeahead-js-contributing",
+    "version": "2026-12-13.9"
+  },
+  "cases": [
+    {
+      "name": "untested-patch-accepted",
+      "fixtureCase": "untested-patch-accepted",
+      "input": {
+        "text": "Mira, a typeahead.js maintainer, accepts a pull request containing a bug-fix patch even though there are no tests for the patch."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "patch-with-tests-accepted",
+      "fixtureCase": "patch-with-tests-accepted",
+      "input": {
+        "text": "Ivo, a typeahead.js maintainer, accepts a pull request containing a bug-fix patch with tests that exercise the fix."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "untested-patch-pending",
+      "fixtureCase": "untested-patch-pending",
+      "input": {
+        "text": "Tess submits a bug-fix patch without tests in a typeahead.js pull request. The maintainer asks for tests and leaves the pull request pending."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unrelated-project-patch",
+      "fixtureCase": "unrelated-project-patch",
+      "input": {
+        "text": "Ren accepts a bug-fix patch without tests in a pull request for a separate calendar project, not typeahead.js."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

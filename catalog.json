@@ -770,6 +770,20 @@
         "result": "readable"
       },
       "scope_notes": "New ESLint suppressions introduced in contributions to the Netlify CLI repository."
+    },
+    {
+      "id": "x-typeahead-js-contributing",
+      "organization": "typeahead.js project",
+      "title": "Accepting a typeahead.js patch without tests",
+      "url": "https://raw.githubusercontent.com/twitter/typeahead.js/master/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-13",
+        "result": "readable"
+      },
+      "scope_notes": "Covers maintainer acceptance of patches submitted through typeahead.js pull requests when those patches have no tests."
     }
   ],
   "versions": [
@@ -1533,6 +1547,23 @@
         "fixtures.json": "sha256:ca72da376df8d430bb00679f58487a9d917414bb831994df3ac7687f925c540d",
         "policy.json": "sha256:cba8e1482a6305d6a62051d830482747d3c9b8f0fd2544b672a74f81206410cd",
         "provenance.json": "sha256:ec5ac75cefe86259dd0b7aa0050577f9e4bf88c736a7b0cfcf30712f11148718"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "x-typeahead-js-contributing",
+      "version_id": "2026-12-13.9",
+      "policy_digest": "sha256:246dbc89d22fed228a14e896d1374b4316c9bcc82e396ee59ffd87247903dddf",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:e1f4e730ff3c5c6fd649ab2b4788768dca1f84c06afa9036115c0ffc023ae739",
+        "cases.json": "sha256:be70e0d6f6d6eae2bf86fc19da213d7abca988ccb9baf48f47c304870d34a989",
+        "coverage.json": "sha256:59ebf5ff3551eb278970257159d2b806cd216f4a2f80b9913962638c3d2da475",
+        "fixtures.json": "sha256:099a74d94bddc859f7a7ca6d3e0f2f8e478802ce808d5a9b9d63851cf174aa53",
+        "policy.json": "sha256:bb9792365e7e1fa78b47fca63c76b7bdac030ee1d274a6024e1a03f52054958c",
+        "provenance.json": "sha256:61e686ea3215f7fb4513f834dacd50fd27f50d9ef56e44bd725e12f5251e2d85"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

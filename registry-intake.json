@@ -152,6 +152,10 @@
     {
       "source_id": "netlify-cli-contributing",
       "version_id": "2026-12-12.12"
+    },
+    {
+      "source_id": "x-typeahead-js-contributing",
+      "version_id": "2026-12-13.9"
     }
   ]
 }

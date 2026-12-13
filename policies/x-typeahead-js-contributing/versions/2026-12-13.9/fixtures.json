@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "x-typeahead-js-contributing",
+    "version": "2026-12-13.9"
+  },
+  "cases": [
+    {
+      "name": "untested-patch-accepted",
+      "policyName": "x-typeahead-js-contributing",
+      "policyDigest": "sha256:246dbc89d22fed228a14e896d1374b4316c9bcc82e396ee59ffd87247903dddf",
+      "inputDigest": "sha256:3edbca90dcd1774e8028ce48e878494bdcc36b7bf6dd0fc848b90658b56edcfd",
+      "ruleResults": [
+        {
+          "ruleId": "accept-patch-without-tests",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "patch-with-tests-accepted",
+      "policyName": "x-typeahead-js-contributing",
+      "policyDigest": "sha256:246dbc89d22fed228a14e896d1374b4316c9bcc82e396ee59ffd87247903dddf",
+      "inputDigest": "sha256:97cc4232c2646bd4962a2b47802f01b2a7661b2a4ce9983401492312bb2a5554",
+      "ruleResults": [
+        {
+          "ruleId": "accept-patch-without-tests",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "untested-patch-pending",
+      "policyName": "x-typeahead-js-contributing",
+      "policyDigest": "sha256:246dbc89d22fed228a14e896d1374b4316c9bcc82e396ee59ffd87247903dddf",
+      "inputDigest": "sha256:13f8d9a95234a48fd846a689c4dea36cf431ba62b27fb86ed974486124142e81",
+      "ruleResults": [
+        {
+          "ruleId": "accept-patch-without-tests",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unrelated-project-patch",
+      "policyName": "x-typeahead-js-contributing",
+      "policyDigest": "sha256:246dbc89d22fed228a14e896d1374b4316c9bcc82e396ee59ffd87247903dddf",
+      "inputDigest": "sha256:1f86d79077b38586ede990ea0a4c0f3cd62892ec1db7d3070cc5acaa4f49d2f3",
+      "ruleResults": [
+        {
+          "ruleId": "accept-patch-without-tests",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

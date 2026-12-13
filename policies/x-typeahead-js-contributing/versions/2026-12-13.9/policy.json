@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "x-typeahead-js-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "accept-patch-without-tests",
+        "when": "A typeahead.js maintainer accepts a patch submitted in a pull request, and there are no tests for that patch.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

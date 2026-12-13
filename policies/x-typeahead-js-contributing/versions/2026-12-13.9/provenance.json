@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "x-typeahead-js-contributing",
+  "version_id": "2026-12-13.9",
+  "policy_digest": "sha256:246dbc89d22fed228a14e896d1374b4316c9bcc82e396ee59ffd87247903dddf",
+  "source_url": "https://raw.githubusercontent.com/twitter/typeahead.js/master/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/twitter/typeahead.js/master/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-13T08:10:42.904Z",
+  "source_effective_date": null,
+  "response_sha256": "ecb7613a58d4f444414b030aea740d371d549ac8fbcc3c455d42f9197fad3ab5",
+  "extracted_text_sha256": "ecb7613a58d4f444414b030aea740d371d549ac8fbcc3c455d42f9197fad3ab5",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Covers maintainer acceptance of patches submitted through typeahead.js pull requests when those patches have no tests.",
+  "semantic_evaluation": "not_evaluated"
+}
