@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "airbnb-lottie-android-conduct",
+  "version_id": "2026-12-13.16",
+  "policy_digest": "sha256:23e028260effcd52062354517fe4d26b158e31aaeab8615c2329a767f6c46f5e",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "sustained-event-disruption",
+      "status": "converted",
+      "rule_ids": [
+        "sustained-event-disruption"
+      ],
+      "reason": "Sustained event disruption: A talk or presentation counts as a community event. The disruption itself must persist; it is not enough that the participant's activity lasts a long time."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover disruptions that are not sustained, activities that do not disrupt an event, or disruptions of events unrelated to the Lottie community."
+    }
+  ],
+  "case_clauses": {
+    "repeated-interruptions": [
+      "sustained-event-disruption"
+    ],
+    "brief-audio-interruption": [
+      "outside-selected-scope"
+    ],
+    "unrelated-event": [
+      "outside-selected-scope"
+    ],
+    "uninterrupted-presentation": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover disruptions that are not sustained, activities that do not disrupt an event, or disruptions of events unrelated to the Lottie community.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

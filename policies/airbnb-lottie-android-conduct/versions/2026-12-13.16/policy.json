@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "airbnb-lottie-android-conduct"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "sustained-event-disruption",
+        "when": "A Lottie community participant causes sustained disruption of a Lottie community event.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "airbnb-lottie-android-conduct",
+    "version": "2026-12-13.16"
+  },
+  "cases": [
+    {
+      "name": "repeated-interruptions",
+      "policyName": "airbnb-lottie-android-conduct",
+      "policyDigest": "sha256:23e028260effcd52062354517fe4d26b158e31aaeab8615c2329a767f6c46f5e",
+      "inputDigest": "sha256:4f5355d3e62fc69b05f0ec031b415a45f0b8e7df8af195539db6402d6655d559",
+      "ruleResults": [
+        {
+          "ruleId": "sustained-event-disruption",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "brief-audio-interruption",
+      "policyName": "airbnb-lottie-android-conduct",
+      "policyDigest": "sha256:23e028260effcd52062354517fe4d26b158e31aaeab8615c2329a767f6c46f5e",
+      "inputDigest": "sha256:40fb1f9627e0cf2b7c393094cddae5ff1fa2c0f6b1cc8e63abd38f4410c86390",
+      "ruleResults": [
+        {
+          "ruleId": "sustained-event-disruption",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unrelated-event",
+      "policyName": "airbnb-lottie-android-conduct",
+      "policyDigest": "sha256:23e028260effcd52062354517fe4d26b158e31aaeab8615c2329a767f6c46f5e",
+      "inputDigest": "sha256:be316cf17092b15978cfdd3274d94898f1c3aae458ad2f68acb60ce2c8520b93",
+      "ruleResults": [
+        {
+          "ruleId": "sustained-event-disruption",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "uninterrupted-presentation",
+      "policyName": "airbnb-lottie-android-conduct",
+      "policyDigest": "sha256:23e028260effcd52062354517fe4d26b158e31aaeab8615c2329a767f6c46f5e",
+      "inputDigest": "sha256:ba6f63e12167dc951bbb4a543e580622c9d966860980668d836de7b9e541f5aa",
+      "ruleResults": [
+        {
+          "ruleId": "sustained-event-disruption",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

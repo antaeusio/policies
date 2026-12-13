@@ -180,6 +180,10 @@
     {
       "source_id": "cloudflare-pingora-contributing",
       "version_id": "2026-12-13.15"
+    },
+    {
+      "source_id": "airbnb-lottie-android-conduct",
+      "version_id": "2026-12-13.16"
     }
   ]
 }

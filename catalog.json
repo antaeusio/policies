@@ -868,6 +868,20 @@
         "result": "readable"
       },
       "scope_notes": "The GitHub issue prerequisite when a contributor opens a non-trivial pull request in Pingora."
+    },
+    {
+      "id": "airbnb-lottie-android-conduct",
+      "organization": "Lottie",
+      "title": "Sustained disruption of Lottie community events",
+      "url": "https://raw.githubusercontent.com/airbnb/lottie-android/master/CODE_OF_CONDUCT.md",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-13",
+        "result": "readable"
+      },
+      "scope_notes": "Applies to sustained disruption of online or in-person Lottie community events by community participants, including contributors, sponsors, and guests."
     }
   ],
   "versions": [
@@ -1750,6 +1764,23 @@
         "fixtures.json": "sha256:06d6ef37ef9743307c0147fbac835bbbe7b7e8398953d905bdbb74c3432e8f6b",
         "policy.json": "sha256:0c299d608e33544aacd96513ec2ba6a799906b59ef8b2f023ecc7d1a9324b6d2",
         "provenance.json": "sha256:2a3ad06990d13fa92bc4b50b7555a954ba490b00d06ec93069da0ff7cacb31cb"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "airbnb-lottie-android-conduct",
+      "version_id": "2026-12-13.16",
+      "policy_digest": "sha256:23e028260effcd52062354517fe4d26b158e31aaeab8615c2329a767f6c46f5e",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:e5ecfd577abcc2f5f178f8ef167219af742b737f885f25bb93d9cdded42b32b7",
+        "cases.json": "sha256:b2751310318d5713d20c05945879207d82c59496511dfca0aedad364d3bc0e34",
+        "coverage.json": "sha256:bc6705fa4f72c08e688606fe930969c26d9aaaa2b1a5df65a3a11f8f1ff17295",
+        "fixtures.json": "sha256:cf51d190b44348cc3feaa21189b268a9d92166a7820427b6672a8c510fb3c1af",
+        "policy.json": "sha256:15ed85c9118c4b2d22b0a0e7c67022ef53132091a2e494580a248e23553bb497",
+        "provenance.json": "sha256:f1760d2c5b9b1ef0378b4547d846d67669b8739900f70e450e8b35f05ace264a"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

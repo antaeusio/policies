@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "airbnb-lottie-android-conduct",
+  "version_id": "2026-12-13.16",
+  "policy_digest": "sha256:23e028260effcd52062354517fe4d26b158e31aaeab8615c2329a767f6c46f5e",
+  "source_url": "https://raw.githubusercontent.com/airbnb/lottie-android/master/CODE_OF_CONDUCT.md",
+  "final_url": "https://raw.githubusercontent.com/airbnb/lottie-android/master/CODE_OF_CONDUCT.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-13T15:10:42.570Z",
+  "source_effective_date": null,
+  "response_sha256": "7228e83aa9ccbc1aa0cc7f746af11d40fff3c4b0d381ad2d1392cdef61548ee7",
+  "extracted_text_sha256": "7228e83aa9ccbc1aa0cc7f746af11d40fff3c4b0d381ad2d1392cdef61548ee7",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Applies to sustained disruption of online or in-person Lottie community events by community participants, including contributors, sponsors, and guests.",
+  "semantic_evaluation": "not_evaluated"
+}

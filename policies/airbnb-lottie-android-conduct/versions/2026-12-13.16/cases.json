@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "airbnb-lottie-android-conduct",
+    "version": "2026-12-13.16"
+  },
+  "policy": {
+    "name": "airbnb-lottie-android-conduct",
+    "digest": "sha256:23e028260effcd52062354517fe4d26b158e31aaeab8615c2329a767f6c46f5e"
+  },
+  "fixtureSet": {
+    "name": "airbnb-lottie-android-conduct",
+    "version": "2026-12-13.16"
+  },
+  "cases": [
+    {
+      "name": "repeated-interruptions",
+      "fixtureCase": "repeated-interruptions",
+      "input": {
+        "text": "During an online Lottie community talk, a contributor repeatedly cuts in over the speaker for ten minutes, preventing the presentation from continuing."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "brief-audio-interruption",
+      "fixtureCase": "brief-audio-interruption",
+      "input": {
+        "text": "At a Lottie community workshop, a participant accidentally unmutes for two seconds, briefly interrupting the presenter, then mutes again. The workshop continues without further interruption."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unrelated-event",
+      "fixtureCase": "unrelated-event",
+      "input": {
+        "text": "A Lottie contributor repeatedly interrupts a family trivia game for ten minutes. The game has no connection to Lottie or its community activities, and the interruptions pose no risk to the safety or well-being of Lottie community members."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "uninterrupted-presentation",
+      "fixtureCase": "uninterrupted-presentation",
+      "input": {
+        "text": "At a Lottie community presentation, a guest types notes silently for twenty minutes. Neither the speaker nor the audience is interrupted."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
