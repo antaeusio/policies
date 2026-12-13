@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "stripe-stripe-node-contributing",
+  "version_id": "2026-12-13.17",
+  "policy_digest": "sha256:48648c48e062fa1c2138ccf2c99f6d31f279ac18df7e3a1977f891a0aac06060",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "accept-contribution-without-signed-cla",
+      "status": "converted",
+      "rule_ids": [
+        "accept-contribution-without-signed-cla"
+      ],
+      "reason": "Accepting a contribution without a signed CLA: The signature is a prerequisite for the project’s acceptance, not for the contributor’s submission."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover merely opening or reviewing a pull request, contributions to other projects, or acceptance after all contributors to the contribution have signed."
+    }
+  ],
+  "case_clauses": {
+    "accepted-before-signing": [
+      "accept-contribution-without-signed-cla"
+    ],
+    "signed-before-acceptance": [
+      "outside-selected-scope"
+    ],
+    "submitted-not-accepted": [
+      "outside-selected-scope"
+    ],
+    "different-project": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover merely opening or reviewing a pull request, contributions to other projects, or acceptance after all contributors to the contribution have signed.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

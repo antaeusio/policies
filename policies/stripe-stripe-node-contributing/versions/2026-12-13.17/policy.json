@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "stripe-stripe-node-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "accept-contribution-without-signed-cla",
+        "when": "The Stripe Node project accepts a contribution before every contributor to that contribution has signed the Contributor License Agreement (CLA).",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

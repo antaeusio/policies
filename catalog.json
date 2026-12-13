@@ -882,6 +882,20 @@
         "result": "readable"
       },
       "scope_notes": "Applies to sustained disruption of online or in-person Lottie community events by community participants, including contributors, sponsors, and guests."
+    },
+    {
+      "id": "stripe-stripe-node-contributing",
+      "organization": "Stripe",
+      "title": "Accepting a Stripe Node contribution without a signed CLA",
+      "url": "https://raw.githubusercontent.com/stripe/stripe-node/master/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-13",
+        "result": "readable"
+      },
+      "scope_notes": "Applies to the Stripe Node project’s acceptance of a contribution when a contributor to it has not yet signed the Contributor License Agreement."
     }
   ],
   "versions": [
@@ -1781,6 +1795,23 @@
         "fixtures.json": "sha256:cf51d190b44348cc3feaa21189b268a9d92166a7820427b6672a8c510fb3c1af",
         "policy.json": "sha256:15ed85c9118c4b2d22b0a0e7c67022ef53132091a2e494580a248e23553bb497",
         "provenance.json": "sha256:f1760d2c5b9b1ef0378b4547d846d67669b8739900f70e450e8b35f05ace264a"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "stripe-stripe-node-contributing",
+      "version_id": "2026-12-13.17",
+      "policy_digest": "sha256:48648c48e062fa1c2138ccf2c99f6d31f279ac18df7e3a1977f891a0aac06060",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:92df11622105ffa81b4d0417c69f8321032f0b33b281527a010bdec1b484f895",
+        "cases.json": "sha256:0d1d831b2cae14e6f09e774a1e3794b2edae6a607a481172526f13fa5a581a28",
+        "coverage.json": "sha256:4f9645d9a19ed207f38fe5c55d8f1207f8542acdede24d6f7a02d1e291dd1172",
+        "fixtures.json": "sha256:154989a3252dc18ba564e8d45fda7a2bd31cf5f9617cc92b3ee284a7072af486",
+        "policy.json": "sha256:f49ce8dc07f0bd923d1efa8b469d867bb5d454a8c50d8c06f24a96035162b76a",
+        "provenance.json": "sha256:b8e753ac3483d49f376b1f444a13f7191b07eae390d36188f5808051479f8d37"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

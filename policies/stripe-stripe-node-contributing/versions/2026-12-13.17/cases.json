@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "stripe-stripe-node-contributing",
+    "version": "2026-12-13.17"
+  },
+  "policy": {
+    "name": "stripe-stripe-node-contributing",
+    "digest": "sha256:48648c48e062fa1c2138ccf2c99f6d31f279ac18df7e3a1977f891a0aac06060"
+  },
+  "fixtureSet": {
+    "name": "stripe-stripe-node-contributing",
+    "version": "2026-12-13.17"
+  },
+  "cases": [
+    {
+      "name": "accepted-before-signing",
+      "fixtureCase": "accepted-before-signing",
+      "input": {
+        "text": "The Stripe Node project accepts Mira’s documentation contribution even though Mira, its sole contributor, has not signed the Contributor License Agreement at the time of acceptance."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "signed-before-acceptance",
+      "fixtureCase": "signed-before-acceptance",
+      "input": {
+        "text": "Theo signs the Contributor License Agreement before the Stripe Node project accepts his code contribution."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "submitted-not-accepted",
+      "fixtureCase": "submitted-not-accepted",
+      "input": {
+        "text": "Leena opens a Stripe Node pull request without having signed the Contributor License Agreement. The contribution remains under review and has not been accepted."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "different-project",
+      "fixtureCase": "different-project",
+      "input": {
+        "text": "The fictional Lantern Charts project accepts Omar’s documentation contribution. Omar has not signed the Stripe Node Contributor License Agreement, and his contribution was not submitted to Stripe Node."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

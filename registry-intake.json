@@ -184,6 +184,10 @@
     {
       "source_id": "airbnb-lottie-android-conduct",
       "version_id": "2026-12-13.16"
+    },
+    {
+      "source_id": "stripe-stripe-node-contributing",
+      "version_id": "2026-12-13.17"
     }
   ]
 }

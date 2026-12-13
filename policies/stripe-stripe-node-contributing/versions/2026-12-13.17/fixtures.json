@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "stripe-stripe-node-contributing",
+    "version": "2026-12-13.17"
+  },
+  "cases": [
+    {
+      "name": "accepted-before-signing",
+      "policyName": "stripe-stripe-node-contributing",
+      "policyDigest": "sha256:48648c48e062fa1c2138ccf2c99f6d31f279ac18df7e3a1977f891a0aac06060",
+      "inputDigest": "sha256:78c003fc453f9ba78478499f26e5e2c389d9ae9f86e23a5359730d590d2a9e13",
+      "ruleResults": [
+        {
+          "ruleId": "accept-contribution-without-signed-cla",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "signed-before-acceptance",
+      "policyName": "stripe-stripe-node-contributing",
+      "policyDigest": "sha256:48648c48e062fa1c2138ccf2c99f6d31f279ac18df7e3a1977f891a0aac06060",
+      "inputDigest": "sha256:85216884a2f175a358c3e89032c388b66883e143267d2831f97475b72b6382ff",
+      "ruleResults": [
+        {
+          "ruleId": "accept-contribution-without-signed-cla",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "submitted-not-accepted",
+      "policyName": "stripe-stripe-node-contributing",
+      "policyDigest": "sha256:48648c48e062fa1c2138ccf2c99f6d31f279ac18df7e3a1977f891a0aac06060",
+      "inputDigest": "sha256:19c7da3801b89d81cde742bb31d4a1f691a1c4a01e27539be178e5bc019b967c",
+      "ruleResults": [
+        {
+          "ruleId": "accept-contribution-without-signed-cla",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "different-project",
+      "policyName": "stripe-stripe-node-contributing",
+      "policyDigest": "sha256:48648c48e062fa1c2138ccf2c99f6d31f279ac18df7e3a1977f891a0aac06060",
+      "inputDigest": "sha256:0d93c7b1e61754d869e85ef09928fa0a6d00aca04a2fee6935554236cb4cad84",
+      "ruleResults": [
+        {
+          "ruleId": "accept-contribution-without-signed-cla",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

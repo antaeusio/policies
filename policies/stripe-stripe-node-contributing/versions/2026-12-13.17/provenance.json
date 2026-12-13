@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "stripe-stripe-node-contributing",
+  "version_id": "2026-12-13.17",
+  "policy_digest": "sha256:48648c48e062fa1c2138ccf2c99f6d31f279ac18df7e3a1977f891a0aac06060",
+  "source_url": "https://raw.githubusercontent.com/stripe/stripe-node/master/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/stripe/stripe-node/master/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-13T16:10:42.241Z",
+  "source_effective_date": null,
+  "response_sha256": "75882e966c1e56a246bdef983f672bc0c7e304958a6b514d6e74e1c82e2596d5",
+  "extracted_text_sha256": "75882e966c1e56a246bdef983f672bc0c7e304958a6b514d6e74e1c82e2596d5",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Applies to the Stripe Node project’s acceptance of a contribution when a contributor to it has not yet signed the Contributor License Agreement.",
+  "semantic_evaluation": "not_evaluated"
+}
