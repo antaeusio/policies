@@ -910,6 +910,20 @@
         "result": "readable"
       },
       "scope_notes": "Opening public issues for suspected vulnerabilities in the huggingface_hub repository."
+    },
+    {
+      "id": "twitch-twitch-cli-contributing",
+      "organization": "Twitch",
+      "title": "Twitch CLI Pull Requests Using Undocumented Endpoints",
+      "url": "https://raw.githubusercontent.com/twitchdev/twitch-cli/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-13",
+        "result": "readable"
+      },
+      "scope_notes": "Acceptance of Twitch CLI pull requests that propose functionality using endpoints that are not publicly documented."
     }
   ],
   "versions": [
@@ -1843,6 +1857,23 @@
         "fixtures.json": "sha256:05009b601414c446983a19a4badf00dcd0151fdac624d7fc356fc60bd847c9a7",
         "policy.json": "sha256:0027922a6f47c88ed680d2f7904fd1c372ba5c312c8eba5025c7335f4469ecb5",
         "provenance.json": "sha256:79fcdb3d9a435f72fe9d1ee0652e42936a91c2ecaae549303bae315d747c1450"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "twitch-twitch-cli-contributing",
+      "version_id": "2026-12-13.19",
+      "policy_digest": "sha256:4f80e251b04663db8696ddc467f24624b04a10b63cf12871f76297c01a3fd038",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:e0fb848b7a761cd499152b166e3f82e42de05254a62a56f8eb4d3469a7cda11a",
+        "cases.json": "sha256:3ceb28a8ac9782454cca4af3ab232087134da816b9d41a7ae46952152a25a687",
+        "coverage.json": "sha256:4700336c5b4ee0f8a1062f3477066dfad90d811c14b788165b184e99218b5758",
+        "fixtures.json": "sha256:73d6e1cfc93552210686463bc0383de4cda338751965ca4035ffd376fd6b109a",
+        "policy.json": "sha256:d509c427b25b2698886df3103fa593e262e0eff776b5e8d7a0ad3754e0631b35",
+        "provenance.json": "sha256:234bca484c7ed6f69fa204a4fde26298a2d6df76d21f4fa61b547ce446530acf"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

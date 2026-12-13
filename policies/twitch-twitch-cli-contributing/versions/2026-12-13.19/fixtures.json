@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "twitch-twitch-cli-contributing",
+    "version": "2026-12-13.19"
+  },
+  "cases": [
+    {
+      "name": "feature-uses-undocumented-endpoint",
+      "policyName": "twitch-twitch-cli-contributing",
+      "policyDigest": "sha256:4f80e251b04663db8696ddc467f24624b04a10b63cf12871f76297c01a3fd038",
+      "inputDigest": "sha256:7a0ae235c7fa49e7204dc0b7b7b2f9329aa965612cf7d8594d29194f292035a4",
+      "ruleResults": [
+        {
+          "ruleId": "undocumented-endpoint-pr",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "feature-uses-publicly-documented-endpoint",
+      "policyName": "twitch-twitch-cli-contributing",
+      "policyDigest": "sha256:4f80e251b04663db8696ddc467f24624b04a10b63cf12871f76297c01a3fd038",
+      "inputDigest": "sha256:ad401e6e9ae4e71baa2dbc23f5d27350554c2dee84ebeac4fa178896ba297527",
+      "ruleResults": [
+        {
+          "ruleId": "undocumented-endpoint-pr",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "feature-raised-in-issue",
+      "policyName": "twitch-twitch-cli-contributing",
+      "policyDigest": "sha256:4f80e251b04663db8696ddc467f24624b04a10b63cf12871f76297c01a3fd038",
+      "inputDigest": "sha256:1acc788e0ca2a16bc8de53735ebc3de34fadaf1933f1fbb38cbcf3bbb02e21e3",
+      "ruleResults": [
+        {
+          "ruleId": "undocumented-endpoint-pr",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "separate-project-pull-request",
+      "policyName": "twitch-twitch-cli-contributing",
+      "policyDigest": "sha256:4f80e251b04663db8696ddc467f24624b04a10b63cf12871f76297c01a3fd038",
+      "inputDigest": "sha256:cc51e6265badf578c5cd4b5a2b3035ec5a1b6ee13e40a21740a75d0ac744b403",
+      "ruleResults": [
+        {
+          "ruleId": "undocumented-endpoint-pr",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

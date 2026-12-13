@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "twitch-twitch-cli-contributing",
+    "version": "2026-12-13.19"
+  },
+  "policy": {
+    "name": "twitch-twitch-cli-contributing",
+    "digest": "sha256:4f80e251b04663db8696ddc467f24624b04a10b63cf12871f76297c01a3fd038"
+  },
+  "fixtureSet": {
+    "name": "twitch-twitch-cli-contributing",
+    "version": "2026-12-13.19"
+  },
+  "cases": [
+    {
+      "name": "feature-uses-undocumented-endpoint",
+      "fixtureCase": "feature-uses-undocumented-endpoint",
+      "input": {
+        "text": "A contributor submits a Twitch CLI pull request for a new command that calls an endpoint that is not publicly documented."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "feature-uses-publicly-documented-endpoint",
+      "fixtureCase": "feature-uses-publicly-documented-endpoint",
+      "input": {
+        "text": "A contributor submits a Twitch CLI pull request for a new command whose only endpoint is publicly documented."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "feature-raised-in-issue",
+      "fixtureCase": "feature-raised-in-issue",
+      "input": {
+        "text": "A contributor files a Twitch CLI issue to discuss a command that would use an endpoint that is not publicly documented. No pull request is submitted."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "separate-project-pull-request",
+      "fixtureCase": "separate-project-pull-request",
+      "input": {
+        "text": "A contributor submits a pull request to an unrelated CLI project for a command that calls an endpoint that is not publicly documented. The pull request does not target the Twitch CLI."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

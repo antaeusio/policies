@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "twitch-twitch-cli-contributing",
+  "version_id": "2026-12-13.19",
+  "policy_digest": "sha256:4f80e251b04663db8696ddc467f24624b04a10b63cf12871f76297c01a3fd038",
+  "source_url": "https://raw.githubusercontent.com/twitchdev/twitch-cli/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/twitchdev/twitch-cli/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-13T18:10:47.743Z",
+  "source_effective_date": null,
+  "response_sha256": "facff2731f899c088a97a5300bbda176819f0ed678108491012409651c16ebd7",
+  "extracted_text_sha256": "facff2731f899c088a97a5300bbda176819f0ed678108491012409651c16ebd7",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Acceptance of Twitch CLI pull requests that propose functionality using endpoints that are not publicly documented.",
+  "semantic_evaluation": "not_evaluated"
+}

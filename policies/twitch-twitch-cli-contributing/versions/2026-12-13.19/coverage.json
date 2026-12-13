@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "twitch-twitch-cli-contributing",
+  "version_id": "2026-12-13.19",
+  "policy_digest": "sha256:4f80e251b04663db8696ddc467f24624b04a10b63cf12871f76297c01a3fd038",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "undocumented-endpoint-pr",
+      "status": "converted",
+      "rule_ids": [
+        "undocumented-endpoint-pr"
+      ],
+      "reason": "Twitch CLI pull requests for functionality using undocumented endpoints: The endpoint use is grounds for non-acceptance at pull-request review. Merely mentioning an endpoint does not trigger this rule."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover issue discussions without a pull request, pull requests to other projects, or Twitch CLI functionality that uses only publicly documented endpoints or no endpoints at all."
+    }
+  ],
+  "case_clauses": {
+    "feature-uses-undocumented-endpoint": [
+      "undocumented-endpoint-pr"
+    ],
+    "feature-uses-publicly-documented-endpoint": [
+      "outside-selected-scope"
+    ],
+    "feature-raised-in-issue": [
+      "outside-selected-scope"
+    ],
+    "separate-project-pull-request": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover issue discussions without a pull request, pull requests to other projects, or Twitch CLI functionality that uses only publicly documented endpoints or no endpoints at all.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

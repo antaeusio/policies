@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "twitch-twitch-cli-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "undocumented-endpoint-pr",
+        "when": "A pull request submitted to the Twitch CLI proposes functionality that uses an endpoint that is not publicly documented.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

@@ -192,6 +192,10 @@
     {
       "source_id": "hugging-face-security",
       "version_id": "2026-12-13.18"
+    },
+    {
+      "source_id": "twitch-twitch-cli-contributing",
+      "version_id": "2026-12-13.19"
     }
   ]
 }
