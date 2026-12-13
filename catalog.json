@@ -798,6 +798,20 @@
         "result": "readable"
       },
       "scope_notes": "Publication of someone else's private information by a patreon-js participant in project spaces or while representing the project or its community in public spaces."
+    },
+    {
+      "id": "gitlab-gitlab-shell-contributing",
+      "organization": "GitLab Inc.",
+      "title": "GitLab Shell: Personal attacks",
+      "url": "https://raw.githubusercontent.com/gitlabhq/gitlab-shell/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-13",
+        "result": "readable"
+      },
+      "scope_notes": "Personal attacks by participants within GitLab Shell project spaces or in public spaces while representing the project or its community."
     }
   ],
   "versions": [
@@ -1595,6 +1609,23 @@
         "fixtures.json": "sha256:1adb24addc251fa713e3e7bae4f4868a8f8320619f500fb234260b9ab917896c",
         "policy.json": "sha256:ea572a4f732774f90d90cbf71eab35459bce94b724056de7c3334fb19ed43399",
         "provenance.json": "sha256:c7081432eb6fd12e5e5ff7171954f3c2553968defd65906ba54cdfec645ee156"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "gitlab-gitlab-shell-contributing",
+      "version_id": "2026-12-13.11",
+      "policy_digest": "sha256:5178e5a3f46cd8d7bdbef2ecfa903b173d57cd69066a054ec9f247cc896e3cb1",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:2a26c46ae2d5add4610315cbae1e9552b21888d2b5aa7db23283991dc4e06e29",
+        "cases.json": "sha256:6be38c528837cbd25b8c2bac5c6bd2c8df328e9d2ae579038e6a054f9c83bd2a",
+        "coverage.json": "sha256:371a65a23b629b7eb0f40e1d82be0ab375095c624b571f5b51019a8c7e73ca6e",
+        "fixtures.json": "sha256:9f71619ddf1164a398eebbe403896dbcb8704f225f38760acff200bd149da4ba",
+        "policy.json": "sha256:a1d9b9ff249cf81d721b4cca810f83d6c5e3494564d7f0fdf08b4e5f92071009",
+        "provenance.json": "sha256:35e47570dd674d0c9f77223fd257c9ec5b6220eef117dd1c4fe4b62068f70e06"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

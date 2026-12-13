@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "gitlab-gitlab-shell-contributing",
+    "version": "2026-12-13.11"
+  },
+  "policy": {
+    "name": "gitlab-gitlab-shell-contributing",
+    "digest": "sha256:5178e5a3f46cd8d7bdbef2ecfa903b173d57cd69066a054ec9f247cc896e3cb1"
+  },
+  "fixtureSet": {
+    "name": "gitlab-gitlab-shell-contributing",
+    "version": "2026-12-13.11"
+  },
+  "cases": [
+    {
+      "name": "attack-in-project-issue",
+      "fixtureCase": "attack-in-project-issue",
+      "input": {
+        "text": "Mira, a project participant, posts a reply in the project's issue tracker calling another contributor a pathetic excuse for a developer."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "criticism-of-a-patch",
+      "fixtureCase": "criticism-of-a-patch",
+      "input": {
+        "text": "In the project's review thread, a participant says a patch should not be merged because it breaks two tests. The comment addresses only the patch and the test results."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "not-representing-the-project",
+      "fixtureCase": "not-representing-the-project",
+      "input": {
+        "text": "A project participant makes a personal attack on a neighbor at a public town hall outside the project's spaces. The participant is speaking solely as a resident and is not representing the project or its community."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "joke-about-a-test-runner",
+      "fixtureCase": "joke-about-a-test-runner",
+      "input": {
+        "text": "In a project chat, a participant jokes that the automated test runner must be taking a nap. The joke is about the software, not a person."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

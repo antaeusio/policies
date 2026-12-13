@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "gitlab-gitlab-shell-contributing",
+  "version_id": "2026-12-13.11",
+  "policy_digest": "sha256:5178e5a3f46cd8d7bdbef2ecfa903b173d57cd69066a054ec9f247cc896e3cb1",
+  "source_url": "https://raw.githubusercontent.com/gitlabhq/gitlab-shell/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/gitlabhq/gitlab-shell/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-13T10:10:42.717Z",
+  "source_effective_date": null,
+  "response_sha256": "7da79d6549b534e76410271393a8ffae8bceb7b8ece084faa96c19d303d6ba7c",
+  "extracted_text_sha256": "7da79d6549b534e76410271393a8ffae8bceb7b8ece084faa96c19d303d6ba7c",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Personal attacks by participants within GitLab Shell project spaces or in public spaces while representing the project or its community.",
+  "semantic_evaluation": "not_evaluated"
+}

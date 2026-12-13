@@ -160,6 +160,10 @@
     {
       "source_id": "patreon-patreon-js-conduct",
       "version_id": "2026-12-13.10"
+    },
+    {
+      "source_id": "gitlab-gitlab-shell-contributing",
+      "version_id": "2026-12-13.11"
     }
   ]
 }

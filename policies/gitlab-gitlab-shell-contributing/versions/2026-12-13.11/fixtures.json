@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "gitlab-gitlab-shell-contributing",
+    "version": "2026-12-13.11"
+  },
+  "cases": [
+    {
+      "name": "attack-in-project-issue",
+      "policyName": "gitlab-gitlab-shell-contributing",
+      "policyDigest": "sha256:5178e5a3f46cd8d7bdbef2ecfa903b173d57cd69066a054ec9f247cc896e3cb1",
+      "inputDigest": "sha256:05ba667ee0428383b4afffacde02427d554c51816a1555023c634453389c15af",
+      "ruleResults": [
+        {
+          "ruleId": "personal-attacks",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "criticism-of-a-patch",
+      "policyName": "gitlab-gitlab-shell-contributing",
+      "policyDigest": "sha256:5178e5a3f46cd8d7bdbef2ecfa903b173d57cd69066a054ec9f247cc896e3cb1",
+      "inputDigest": "sha256:ae7dbc8d266453230ac49b899aa62fdbaf8dbcf5d3b2eeec69a69666f586379d",
+      "ruleResults": [
+        {
+          "ruleId": "personal-attacks",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "not-representing-the-project",
+      "policyName": "gitlab-gitlab-shell-contributing",
+      "policyDigest": "sha256:5178e5a3f46cd8d7bdbef2ecfa903b173d57cd69066a054ec9f247cc896e3cb1",
+      "inputDigest": "sha256:91076449f41dcab7f6ae94df1614d51f934de1a33ad59ad95002187b119c0b20",
+      "ruleResults": [
+        {
+          "ruleId": "personal-attacks",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "joke-about-a-test-runner",
+      "policyName": "gitlab-gitlab-shell-contributing",
+      "policyDigest": "sha256:5178e5a3f46cd8d7bdbef2ecfa903b173d57cd69066a054ec9f247cc896e3cb1",
+      "inputDigest": "sha256:345d5cb41fe73c97f75b4effde4c53d1314a63da4d3de80ae8a5c6560c2edbae",
+      "ruleResults": [
+        {
+          "ruleId": "personal-attacks",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

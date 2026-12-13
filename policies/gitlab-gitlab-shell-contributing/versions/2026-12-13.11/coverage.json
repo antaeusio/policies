@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "gitlab-gitlab-shell-contributing",
+  "version_id": "2026-12-13.11",
+  "policy_digest": "sha256:5178e5a3f46cd8d7bdbef2ecfa903b173d57cd69066a054ec9f247cc896e3cb1",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "personal-attacks",
+      "status": "converted",
+      "rule_ids": [
+        "personal-attacks"
+      ],
+      "reason": "Personal attacks: Deny attacks aimed at a person, not criticism aimed solely at their work. Project participation alone does not bring someone's public conduct outside project spaces within this rule."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover comments that address the work without personally attacking anyone, or conduct outside project spaces where the participant is not publicly representing the project or its community."
+    }
+  ],
+  "case_clauses": {
+    "attack-in-project-issue": [
+      "personal-attacks"
+    ],
+    "criticism-of-a-patch": [
+      "outside-selected-scope"
+    ],
+    "not-representing-the-project": [
+      "outside-selected-scope"
+    ],
+    "joke-about-a-test-runner": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover comments that address the work without personally attacking anyone, or conduct outside project spaces where the participant is not publicly representing the project or its community.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

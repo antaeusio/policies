@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "gitlab-gitlab-shell-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "personal-attacks",
+        "when": "A project participant makes a personal attack within a project space or in a public space while representing the project or its community.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}
