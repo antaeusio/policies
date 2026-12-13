@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "patreon-patreon-js-conduct"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "publish-private-information",
+        "when": "A patreon-js participant publishes another person's private information without that person's explicit permission, either in a project space or in a public space while representing the project or its community.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

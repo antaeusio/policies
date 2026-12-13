@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "patreon-patreon-js-conduct",
+  "version_id": "2026-12-13.10",
+  "policy_digest": "sha256:cc4768870592622ad54b1b2c0741196c795085ff2cfd7255411a0c590091bd7d",
+  "source_url": "https://raw.githubusercontent.com/Patreon/patreon-js/master/code_of_conduct.md",
+  "final_url": "https://raw.githubusercontent.com/Patreon/patreon-js/master/code_of_conduct.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-13T09:10:42.847Z",
+  "source_effective_date": null,
+  "response_sha256": "f351fe86672abb44f892bbf34b65f623fef6b3c3a9914a291e2b7a84f8e58aa5",
+  "extracted_text_sha256": "f351fe86672abb44f892bbf34b65f623fef6b3c3a9914a291e2b7a84f8e58aa5",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Publication of someone else's private information by a patreon-js participant in project spaces or while representing the project or its community in public spaces.",
+  "semantic_evaluation": "not_evaluated"
+}

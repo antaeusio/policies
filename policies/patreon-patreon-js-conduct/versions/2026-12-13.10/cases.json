@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "patreon-patreon-js-conduct",
+    "version": "2026-12-13.10"
+  },
+  "policy": {
+    "name": "patreon-patreon-js-conduct",
+    "digest": "sha256:cc4768870592622ad54b1b2c0741196c795085ff2cfd7255411a0c590091bd7d"
+  },
+  "fixtureSet": {
+    "name": "patreon-patreon-js-conduct",
+    "version": "2026-12-13.10"
+  },
+  "cases": [
+    {
+      "name": "private-address-in-project-issue",
+      "fixtureCase": "private-address-in-project-issue",
+      "input": {
+        "text": "A patreon-js contributor publishes another person's private home address in the patreon-js issue tracker without that person's explicit permission."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "explicit-permission",
+      "fixtureCase": "explicit-permission",
+      "input": {
+        "text": "A patreon-js contributor publishes another person's private email address in the project wiki after that person explicitly gives permission to publish it there."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "own-contact-information",
+      "fixtureCase": "own-contact-information",
+      "input": {
+        "text": "A patreon-js contributor publishes only their own private email address in the project wiki as a way for others to contact them."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unpublished-draft",
+      "fixtureCase": "unpublished-draft",
+      "input": {
+        "text": "A patreon-js contributor types another person's private home address into a local draft for the project wiki without that person's explicit permission. The contributor deletes the draft without publishing or sharing it."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

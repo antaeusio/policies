@@ -784,6 +784,20 @@
         "result": "readable"
       },
       "scope_notes": "Covers maintainer acceptance of patches submitted through typeahead.js pull requests when those patches have no tests."
+    },
+    {
+      "id": "patreon-patreon-js-conduct",
+      "organization": "Patreon",
+      "title": "Publishing another person's private information without explicit permission",
+      "url": "https://raw.githubusercontent.com/Patreon/patreon-js/master/code_of_conduct.md",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-13",
+        "result": "readable"
+      },
+      "scope_notes": "Publication of someone else's private information by a patreon-js participant in project spaces or while representing the project or its community in public spaces."
     }
   ],
   "versions": [
@@ -1564,6 +1578,23 @@
         "fixtures.json": "sha256:099a74d94bddc859f7a7ca6d3e0f2f8e478802ce808d5a9b9d63851cf174aa53",
         "policy.json": "sha256:bb9792365e7e1fa78b47fca63c76b7bdac030ee1d274a6024e1a03f52054958c",
         "provenance.json": "sha256:61e686ea3215f7fb4513f834dacd50fd27f50d9ef56e44bd725e12f5251e2d85"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "patreon-patreon-js-conduct",
+      "version_id": "2026-12-13.10",
+      "policy_digest": "sha256:cc4768870592622ad54b1b2c0741196c795085ff2cfd7255411a0c590091bd7d",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:0a7e1736f2c572fed61fa5eb9d0363017b6f7795676393c9950cbc4df63596be",
+        "cases.json": "sha256:3b52db5c80923e8a04d9c4b6e1815b7bd56e24bc46aab73ba77f85ceef5b45b5",
+        "coverage.json": "sha256:fe6d2bfbf0081fa621e42429d8cbb6636bec2aca4d0d9207743db9ebdbdcf148",
+        "fixtures.json": "sha256:1adb24addc251fa713e3e7bae4f4868a8f8320619f500fb234260b9ab917896c",
+        "policy.json": "sha256:ea572a4f732774f90d90cbf71eab35459bce94b724056de7c3334fb19ed43399",
+        "provenance.json": "sha256:c7081432eb6fd12e5e5ff7171954f3c2553968defd65906ba54cdfec645ee156"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

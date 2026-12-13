@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "patreon-patreon-js-conduct",
+    "version": "2026-12-13.10"
+  },
+  "cases": [
+    {
+      "name": "private-address-in-project-issue",
+      "policyName": "patreon-patreon-js-conduct",
+      "policyDigest": "sha256:cc4768870592622ad54b1b2c0741196c795085ff2cfd7255411a0c590091bd7d",
+      "inputDigest": "sha256:50e458976ad606b12cad3a9010e14670e822bf40850d64516e0cb1688558fd85",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-information",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "explicit-permission",
+      "policyName": "patreon-patreon-js-conduct",
+      "policyDigest": "sha256:cc4768870592622ad54b1b2c0741196c795085ff2cfd7255411a0c590091bd7d",
+      "inputDigest": "sha256:bdbdb632dafd11d6d90ffe082afa3f59d10e85c4e8ffd4389667e8340a344b98",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-information",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "own-contact-information",
+      "policyName": "patreon-patreon-js-conduct",
+      "policyDigest": "sha256:cc4768870592622ad54b1b2c0741196c795085ff2cfd7255411a0c590091bd7d",
+      "inputDigest": "sha256:8c1fe731c0cf5c3e40dc298af0cf1564299d294c58f864f6845c2e3ef085e0c2",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-information",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unpublished-draft",
+      "policyName": "patreon-patreon-js-conduct",
+      "policyDigest": "sha256:cc4768870592622ad54b1b2c0741196c795085ff2cfd7255411a0c590091bd7d",
+      "inputDigest": "sha256:7dcf26d97357f27a56dd1cc4bfdc1d7af51f492d454b0f087bba42d2c26465ae",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-information",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

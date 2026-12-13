@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "patreon-patreon-js-conduct",
+  "version_id": "2026-12-13.10",
+  "policy_digest": "sha256:cc4768870592622ad54b1b2c0741196c795085ff2cfd7255411a0c590091bd7d",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "publish-private-information",
+      "status": "converted",
+      "rule_ids": [
+        "publish-private-information"
+      ],
+      "reason": "Unauthorized publication of private information: The rule covers actual disclosure by publication. A private physical or electronic address is an example of covered information, not a limit on what qualifies."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover unpublished material, a participant's own information, information that is not private, or publication with the other person's explicit permission. It does not apply in public spaces where the participant is not representing the project or its community, unless the space is itself a project space."
+    }
+  ],
+  "case_clauses": {
+    "private-address-in-project-issue": [
+      "publish-private-information"
+    ],
+    "explicit-permission": [
+      "outside-selected-scope"
+    ],
+    "own-contact-information": [
+      "outside-selected-scope"
+    ],
+    "unpublished-draft": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover unpublished material, a participant's own information, information that is not private, or publication with the other person's explicit permission. It does not apply in public spaces where the participant is not representing the project or its community, unless the space is itself a project space.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}
