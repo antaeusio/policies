@@ -952,6 +952,20 @@
         "result": "readable"
       },
       "scope_notes": "Applies to commits made as part of contributions to the Claude Cookbooks repository when they include an API key."
+    },
+    {
+      "id": "pinterest-gestalt-conduct",
+      "organization": "Pinterest",
+      "title": "Publishing another person’s personal information",
+      "url": "https://raw.githubusercontent.com/pinterest/gestalt/master/CODE_OF_CONDUCT.md",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2026-12-14",
+        "result": "readable"
+      },
+      "scope_notes": "Applies to the publication of another person’s personal information by members participating in Pinterest open source projects."
     }
   ],
   "versions": [
@@ -1936,6 +1950,23 @@
         "fixtures.json": "sha256:5f36aedb0ba08895646912ced52ce9c4ee5ab624cbc0bc51aaee7389acaa623d",
         "policy.json": "sha256:5b932d2ab111652ad0e5db112201ed9fab1c5ba5cdca1c1d86095d6af6d12347",
         "provenance.json": "sha256:2a01793ef2d8048c5b21d536d26f14e83aa87fc82b353c0d90f096015a2b6c84"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "pinterest-gestalt-conduct",
+      "version_id": "2026-12-14.1",
+      "policy_digest": "sha256:21d6623eafda13a3300fea2f96c262cc3f168b2dac58fb998ba3b20fbbc9b56e",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:0dc5b36ddccc5a85fdf5e73813a01315422bad8227a55583a90b666cc91c870b",
+        "cases.json": "sha256:4d4efa8f419c15f976e11d2195b421b57cc14bdf5634c80591e52a32126993ab",
+        "coverage.json": "sha256:ee7736e2ecb6acedd3b3bb8cb108d2b95e4032ec20df6560fa55c6ee1b6361da",
+        "fixtures.json": "sha256:8294776076b57e9799d4fcc1a6ace62d5e197cffcaf6b1d6aef2f8a5b56b9424",
+        "policy.json": "sha256:60212d129c019ea30dbc08ab26cda13b1d7a4dde0d87f1b5330e8e4ef60ffe36",
+        "provenance.json": "sha256:74cb6db0966bc2142735db27c0e8682a20a1ac1c0b1de04194a27facc420feff"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

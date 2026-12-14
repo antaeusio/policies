@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "pinterest-gestalt-conduct"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "publish-others-personal-information",
+        "when": "A member of a Pinterest open source project community publishes someone else’s personal information in the course of participating in the project.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

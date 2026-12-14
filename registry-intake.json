@@ -204,6 +204,10 @@
     {
       "source_id": "anthropic-claude-cookbooks-contributing",
       "version_id": "2026-12-13.21"
+    },
+    {
+      "source_id": "pinterest-gestalt-conduct",
+      "version_id": "2026-12-14.1"
     }
   ]
 }

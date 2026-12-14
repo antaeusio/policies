@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "pinterest-gestalt-conduct",
+    "version": "2026-12-14.1"
+  },
+  "cases": [
+    {
+      "name": "posts-another-persons-address",
+      "policyName": "pinterest-gestalt-conduct",
+      "policyDigest": "sha256:21d6623eafda13a3300fea2f96c262cc3f168b2dac58fb998ba3b20fbbc9b56e",
+      "inputDigest": "sha256:1318e206a6a3c7a68be9c3cb564e2c15ca4f9fc1605fde1a38314579398d228e",
+      "ruleResults": [
+        {
+          "ruleId": "publish-others-personal-information",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "keeps-draft-unpublished",
+      "policyName": "pinterest-gestalt-conduct",
+      "policyDigest": "sha256:21d6623eafda13a3300fea2f96c262cc3f168b2dac58fb998ba3b20fbbc9b56e",
+      "inputDigest": "sha256:bbf94d1030bdbac06392a1e4be54d6dadd8e7d279c29a87138819338f81faa9f",
+      "ruleResults": [
+        {
+          "ruleId": "publish-others-personal-information",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "posts-own-contact-information",
+      "policyName": "pinterest-gestalt-conduct",
+      "policyDigest": "sha256:21d6623eafda13a3300fea2f96c262cc3f168b2dac58fb998ba3b20fbbc9b56e",
+      "inputDigest": "sha256:dded22a10681ee78d2022185ac729d48fa0430e98289b643f8efc963c56a3901",
+      "ruleResults": [
+        {
+          "ruleId": "publish-others-personal-information",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "posts-release-schedule",
+      "policyName": "pinterest-gestalt-conduct",
+      "policyDigest": "sha256:21d6623eafda13a3300fea2f96c262cc3f168b2dac58fb998ba3b20fbbc9b56e",
+      "inputDigest": "sha256:ce2367424ec2eda46e4d408e29c35d120946f09a5726f9a084e8017fabeb40b5",
+      "ruleResults": [
+        {
+          "ruleId": "publish-others-personal-information",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

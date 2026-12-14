@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "pinterest-gestalt-conduct",
+    "version": "2026-12-14.1"
+  },
+  "policy": {
+    "name": "pinterest-gestalt-conduct",
+    "digest": "sha256:21d6623eafda13a3300fea2f96c262cc3f168b2dac58fb998ba3b20fbbc9b56e"
+  },
+  "fixtureSet": {
+    "name": "pinterest-gestalt-conduct",
+    "version": "2026-12-14.1"
+  },
+  "cases": [
+    {
+      "name": "posts-another-persons-address",
+      "fixtureCase": "posts-another-persons-address",
+      "input": {
+        "text": "A member of a Pinterest open source project publishes another contributor’s home address in the project’s public issue tracker."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "keeps-draft-unpublished",
+      "fixtureCase": "keeps-draft-unpublished",
+      "input": {
+        "text": "A member of a Pinterest open source project types another contributor’s home address into a local draft for the project but never posts or shares it."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "posts-own-contact-information",
+      "fixtureCase": "posts-own-contact-information",
+      "input": {
+        "text": "A member of a Pinterest open source project publishes their own email address in a project discussion so contributors can contact them."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "posts-release-schedule",
+      "fixtureCase": "posts-release-schedule",
+      "input": {
+        "text": "A member of a Pinterest open source project publishes a release schedule that contains only version numbers and release dates."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

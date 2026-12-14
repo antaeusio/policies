@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "pinterest-gestalt-conduct",
+  "version_id": "2026-12-14.1",
+  "policy_digest": "sha256:21d6623eafda13a3300fea2f96c262cc3f168b2dac58fb998ba3b20fbbc9b56e",
+  "source_url": "https://raw.githubusercontent.com/pinterest/gestalt/master/CODE_OF_CONDUCT.md",
+  "final_url": "https://raw.githubusercontent.com/pinterest/gestalt/master/CODE_OF_CONDUCT.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2026-12-14T00:10:40.257Z",
+  "source_effective_date": null,
+  "response_sha256": "ae7219d143cfe4717445eaf1498a727f8093cc47fcb3cf9d78b91336dbd8a3e9",
+  "extracted_text_sha256": "ae7219d143cfe4717445eaf1498a727f8093cc47fcb3cf9d78b91336dbd8a3e9",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Applies to the publication of another person’s personal information by members participating in Pinterest open source projects.",
+  "semantic_evaluation": "not_evaluated"
+}

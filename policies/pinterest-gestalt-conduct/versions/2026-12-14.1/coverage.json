@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "pinterest-gestalt-conduct",
+  "version_id": "2026-12-14.1",
+  "policy_digest": "sha256:21d6623eafda13a3300fea2f96c262cc3f168b2dac58fb998ba3b20fbbc9b56e",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "publish-others-personal-information",
+      "status": "converted",
+      "rule_ids": [
+        "publish-others-personal-information"
+      ],
+      "reason": "Publication of another person’s personal information: The rule applies once publication occurs. Merely preparing a post does not trigger it."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover unpublished material, a participant’s own personal information, or information that is not personal."
+    }
+  ],
+  "case_clauses": {
+    "posts-another-persons-address": [
+      "publish-others-personal-information"
+    ],
+    "keeps-draft-unpublished": [
+      "outside-selected-scope"
+    ],
+    "posts-own-contact-information": [
+      "outside-selected-scope"
+    ],
+    "posts-release-schedule": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover unpublished material, a participant’s own personal information, or information that is not personal.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}
