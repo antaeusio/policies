@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "aws-amazon-sagemaker-examples-contributing",
+    "version": "2027-01-01.4"
+  },
+  "policy": {
+    "name": "aws-amazon-sagemaker-examples-contributing",
+    "digest": "sha256:92fdae09b316b8855e1fe00f61729f000b56863e56fdbd88d4d6d07f77e6d7d8"
+  },
+  "fixtureSet": {
+    "name": "aws-amazon-sagemaker-examples-contributing",
+    "version": "2027-01-01.4"
+  },
+  "cases": [
+    {
+      "name": "public-report-of-suspected-flaw",
+      "fixtureCase": "public-report-of-suspected-flaw",
+      "input": {
+        "text": "Maya discovers a potential security issue in the Amazon SageMaker Examples project and creates a public GitHub issue to report it."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "ordinary-notebook-bug",
+      "fixtureCase": "ordinary-notebook-bug",
+      "input": {
+        "text": "Leo creates a public GitHub issue to report a broken chart in an Amazon SageMaker Examples notebook. He is reporting a display bug, not a potential security issue."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "report-to-amazon-security",
+      "fixtureCase": "report-to-amazon-security",
+      "input": {
+        "text": "Priya discovers a potential security issue in Amazon SageMaker Examples and reports it through the AWS/Amazon Security vulnerability reporting page without creating a public GitHub issue."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unrelated-repository",
+      "fixtureCase": "unrelated-repository",
+      "input": {
+        "text": "Noah discovers a potential security issue in his own unrelated repository and creates a public GitHub issue there to report it. The issue does not concern Amazon SageMaker Examples."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

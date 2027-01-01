@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "aws-amazon-sagemaker-examples-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "public-security-issue",
+        "when": "A person discovers a potential security issue in the Amazon SageMaker Examples project and creates a public GitHub issue to report it.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

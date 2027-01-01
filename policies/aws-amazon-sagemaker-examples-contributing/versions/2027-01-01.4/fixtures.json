@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "aws-amazon-sagemaker-examples-contributing",
+    "version": "2027-01-01.4"
+  },
+  "cases": [
+    {
+      "name": "public-report-of-suspected-flaw",
+      "policyName": "aws-amazon-sagemaker-examples-contributing",
+      "policyDigest": "sha256:92fdae09b316b8855e1fe00f61729f000b56863e56fdbd88d4d6d07f77e6d7d8",
+      "inputDigest": "sha256:aada6b49e3dfd02697e8314ea6dd34ea2dbde3be80e5a8001d09373f1edb5ead",
+      "ruleResults": [
+        {
+          "ruleId": "public-security-issue",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ordinary-notebook-bug",
+      "policyName": "aws-amazon-sagemaker-examples-contributing",
+      "policyDigest": "sha256:92fdae09b316b8855e1fe00f61729f000b56863e56fdbd88d4d6d07f77e6d7d8",
+      "inputDigest": "sha256:5f22aa14484a4f20b45def4572447ea692c17b6c22da488d84b90989ff1e40d0",
+      "ruleResults": [
+        {
+          "ruleId": "public-security-issue",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "report-to-amazon-security",
+      "policyName": "aws-amazon-sagemaker-examples-contributing",
+      "policyDigest": "sha256:92fdae09b316b8855e1fe00f61729f000b56863e56fdbd88d4d6d07f77e6d7d8",
+      "inputDigest": "sha256:393a09edfd2c1aa108e5c6087c5d8090a1f9aca0061b5a5e0c8c47d92cd0d531",
+      "ruleResults": [
+        {
+          "ruleId": "public-security-issue",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unrelated-repository",
+      "policyName": "aws-amazon-sagemaker-examples-contributing",
+      "policyDigest": "sha256:92fdae09b316b8855e1fe00f61729f000b56863e56fdbd88d4d6d07f77e6d7d8",
+      "inputDigest": "sha256:e8970599afc144d5257c194d1c0f8420d2859276cd7580a5e820e0feb41e78c6",
+      "ruleResults": [
+        {
+          "ruleId": "public-security-issue",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

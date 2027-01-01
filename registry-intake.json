@@ -220,6 +220,10 @@
     {
       "source_id": "linkedin-liger-kernel-contributing",
       "version_id": "2027-01-01.3"
+    },
+    {
+      "source_id": "aws-amazon-sagemaker-examples-contributing",
+      "version_id": "2027-01-01.4"
     }
   ]
 }

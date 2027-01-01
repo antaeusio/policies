@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "aws-amazon-sagemaker-examples-contributing",
+  "version_id": "2027-01-01.4",
+  "policy_digest": "sha256:92fdae09b316b8855e1fe00f61729f000b56863e56fdbd88d4d6d07f77e6d7d8",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "public-security-issue",
+      "status": "converted",
+      "rule_ids": [
+        "public-security-issue"
+      ],
+      "reason": "Public GitHub reporting of a potential project security issue: The restriction is on opening a public issue to disclose the concern. The reporter does not need to have confirmed that the concern is a vulnerability."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover reports that do not create a public GitHub issue, issues about non-security bugs, or security concerns unrelated to Amazon SageMaker Examples."
+    }
+  ],
+  "case_clauses": {
+    "public-report-of-suspected-flaw": [
+      "public-security-issue"
+    ],
+    "ordinary-notebook-bug": [
+      "outside-selected-scope"
+    ],
+    "report-to-amazon-security": [
+      "outside-selected-scope"
+    ],
+    "unrelated-repository": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover reports that do not create a public GitHub issue, issues about non-security bugs, or security concerns unrelated to Amazon SageMaker Examples.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

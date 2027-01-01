@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "aws-amazon-sagemaker-examples-contributing",
+  "version_id": "2027-01-01.4",
+  "policy_digest": "sha256:92fdae09b316b8855e1fe00f61729f000b56863e56fdbd88d4d6d07f77e6d7d8",
+  "source_url": "https://raw.githubusercontent.com/aws/amazon-sagemaker-examples/default/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/aws/amazon-sagemaker-examples/default/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-01T03:10:43.615Z",
+  "source_effective_date": null,
+  "response_sha256": "3de9d14577b6c057809c654d54cb53cdca330289d5f4ab91e12c6b7a5203a2bf",
+  "extracted_text_sha256": "3de9d14577b6c057809c654d54cb53cdca330289d5f4ab91e12c6b7a5203a2bf",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Creation of public GitHub issues to report potential security issues discovered in the Amazon SageMaker Examples project.",
+  "semantic_evaluation": "not_evaluated"
+}

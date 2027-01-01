@@ -1008,6 +1008,20 @@
         "result": "readable"
       },
       "scope_notes": "Creation of a new Liger-Kernel release by someone who is not a maintainer of the project."
+    },
+    {
+      "id": "aws-amazon-sagemaker-examples-contributing",
+      "organization": "AWS",
+      "title": "Public GitHub Issues Reporting Potential SageMaker Examples Security Issues",
+      "url": "https://raw.githubusercontent.com/aws/amazon-sagemaker-examples/default/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-01",
+        "result": "readable"
+      },
+      "scope_notes": "Creation of public GitHub issues to report potential security issues discovered in the Amazon SageMaker Examples project."
     }
   ],
   "versions": [
@@ -2060,6 +2074,23 @@
         "fixtures.json": "sha256:84e8f978cfb60aa53de14f43954fa1d9107d07f3513d2085b5c107a4a9eb5ee0",
         "policy.json": "sha256:d2cec833fcffab3a9fd9e3a56c898c766b0a53544185fe159d4b119e1318c1af",
         "provenance.json": "sha256:b6e4acbcd90f61e3ae93b1bf5a9103d98c66c8562bd9530e6229d305047902bd"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "aws-amazon-sagemaker-examples-contributing",
+      "version_id": "2027-01-01.4",
+      "policy_digest": "sha256:92fdae09b316b8855e1fe00f61729f000b56863e56fdbd88d4d6d07f77e6d7d8",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:3d033c3b44dcebe0d1daa022a3e3f105a687bec0fc9060d201ea414b49b28893",
+        "cases.json": "sha256:606a11457eceda140b986bec59fc0fbc0da4ffd0c351b0fa3d06bb82283647ed",
+        "coverage.json": "sha256:2ab6127a338840fc1ad82570325311124f2c6fb521b43447f6a40ab0811c5ffe",
+        "fixtures.json": "sha256:04c4d028a1a41758b140f571338482670b0c4b1a4ad1a786dca82b73dbc50933",
+        "policy.json": "sha256:387f4c16fe20d0b1b834eadff68975a23f6448c4688ac337c96f4f8c894715bb",
+        "provenance.json": "sha256:f15101464912b202bd3c07afe112078070a2eb6ba6c40a5ce45f8cd0938f850e"
       },
       "cli_version": "0.7.0",
       "case_count": 4,
