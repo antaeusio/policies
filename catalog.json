@@ -980,6 +980,20 @@
         "result": "readable"
       },
       "scope_notes": "This rule covers participants publishing another person’s private physical address in any Sparkling project space or in a public space while representing the project or its community."
+    },
+    {
+      "id": "youtube-cobalt-contributing",
+      "organization": "Cobalt team",
+      "title": "Accepting original Cobalt source code without a signed CLA",
+      "url": "https://raw.githubusercontent.com/youtube/cobalt/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-01",
+        "result": "readable"
+      },
+      "scope_notes": "Acceptance by the Cobalt team of a contributor's original source code into the main Cobalt repository when that contributor has not signed the CLA."
     }
   ],
   "versions": [
@@ -1998,6 +2012,23 @@
         "fixtures.json": "sha256:44623d33cd1e5f5ddaa8e98ee3f0c82ff4a6e03c5f1ce5716adc175d490acc8a",
         "policy.json": "sha256:52840a9574143233c4520e05a8f9c1f111c788f5865fa487e151e40eaefbaf84",
         "provenance.json": "sha256:bcb601544206393a8840a5c950d7895faa4bd2562624683872f193c1e27e8d28"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "youtube-cobalt-contributing",
+      "version_id": "2027-01-01.2",
+      "policy_digest": "sha256:868c9234bbe13f7a87940fc355e7d98a28306a6de4478793d46855ec24de28f2",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:4b2668e13c68bcff543013fedf2421c98a3fba757b6ffe0e5e6fe0235b0d4d9f",
+        "cases.json": "sha256:2c8e86662591a6cf77baca2c2725d4c86acd6fbd439cce8f1cdabd4138c21651",
+        "coverage.json": "sha256:f9bba807445e5c88fb612c477d4575c5687119bbf8e6aee6feceec56507dddda",
+        "fixtures.json": "sha256:4ab5b8295500b3ee7fdeb1e76e5f9dd934a480fac029d8185899cc516fe09553",
+        "policy.json": "sha256:d7c1ad07639527957431bdbe355bb9be475e25aaae166ab2cd2774c8346dcf31",
+        "provenance.json": "sha256:e801e17239570d7c3b2cdeb2a4e4e11ebefc1206ae58ce6dfa9bf4777ea760aa"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

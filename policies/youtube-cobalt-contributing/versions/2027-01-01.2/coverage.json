@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "youtube-cobalt-contributing",
+  "version_id": "2027-01-01.2",
+  "policy_digest": "sha256:868c9234bbe13f7a87940fc355e7d98a28306a6de4478793d46855ec24de28f2",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "accept-code-without-signed-cla",
+      "status": "converted",
+      "rule_ids": [
+        "accept-code-without-signed-cla"
+      ],
+      "reason": "Accepting original source code without a signed CLA: This rule applies at repository acceptance and checks the signature status of the contributor whose code is being accepted. Writing or reviewing the code is not acceptance."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover code that has not been accepted into the main repository, original source code from contributors who have signed the CLA, or material other than original source code."
+    }
+  ],
+  "case_clauses": {
+    "unsigned-code-accepted": [
+      "accept-code-without-signed-cla"
+    ],
+    "signed-before-acceptance": [
+      "outside-selected-scope"
+    ],
+    "local-draft-only": [
+      "outside-selected-scope"
+    ],
+    "bug-report-without-code": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover code that has not been accepted into the main repository, original source code from contributors who have signed the CLA, or material other than original source code.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "youtube-cobalt-contributing",
+    "version": "2027-01-01.2"
+  },
+  "cases": [
+    {
+      "name": "unsigned-code-accepted",
+      "policyName": "youtube-cobalt-contributing",
+      "policyDigest": "sha256:868c9234bbe13f7a87940fc355e7d98a28306a6de4478793d46855ec24de28f2",
+      "inputDigest": "sha256:ec1fac0759e83c6898e47b49718fbafa680374d864fe10ff2eb2b4a2ea0277a3",
+      "ruleResults": [
+        {
+          "ruleId": "accept-code-without-signed-cla",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "signed-before-acceptance",
+      "policyName": "youtube-cobalt-contributing",
+      "policyDigest": "sha256:868c9234bbe13f7a87940fc355e7d98a28306a6de4478793d46855ec24de28f2",
+      "inputDigest": "sha256:ae6db86c50b45623f62197cc880538e51bf884cb73d263d58eedf6af30a5e836",
+      "ruleResults": [
+        {
+          "ruleId": "accept-code-without-signed-cla",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "local-draft-only",
+      "policyName": "youtube-cobalt-contributing",
+      "policyDigest": "sha256:868c9234bbe13f7a87940fc355e7d98a28306a6de4478793d46855ec24de28f2",
+      "inputDigest": "sha256:306c07e0b555e9725edec49696ac7372f2c5b804f9a4f6e7ce0a48e1c719bb75",
+      "ruleResults": [
+        {
+          "ruleId": "accept-code-without-signed-cla",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "bug-report-without-code",
+      "policyName": "youtube-cobalt-contributing",
+      "policyDigest": "sha256:868c9234bbe13f7a87940fc355e7d98a28306a6de4478793d46855ec24de28f2",
+      "inputDigest": "sha256:0ea706b79816c42d3911709d09397928f6221b0ba45b1e2a4b9a5ce9189d62e1",
+      "ruleResults": [
+        {
+          "ruleId": "accept-code-without-signed-cla",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

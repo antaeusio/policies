@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "youtube-cobalt-contributing",
+  "version_id": "2027-01-01.2",
+  "policy_digest": "sha256:868c9234bbe13f7a87940fc355e7d98a28306a6de4478793d46855ec24de28f2",
+  "source_url": "https://raw.githubusercontent.com/youtube/cobalt/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/youtube/cobalt/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-01T01:10:44.299Z",
+  "source_effective_date": null,
+  "response_sha256": "b5909c599ff4aa4098ceae4c4f5d0fd3b2dd6306ab8821ec8cdb6d760feed1f3",
+  "extracted_text_sha256": "b5909c599ff4aa4098ceae4c4f5d0fd3b2dd6306ab8821ec8cdb6d760feed1f3",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Acceptance by the Cobalt team of a contributor's original source code into the main Cobalt repository when that contributor has not signed the CLA.",
+  "semantic_evaluation": "not_evaluated"
+}
