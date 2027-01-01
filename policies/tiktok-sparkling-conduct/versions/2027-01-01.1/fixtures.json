@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "tiktok-sparkling-conduct",
+    "version": "2027-01-01.1"
+  },
+  "cases": [
+    {
+      "name": "private-address-posted-without-permission",
+      "policyName": "tiktok-sparkling-conduct",
+      "policyDigest": "sha256:e51dfa5233330d58b5d8212fa29c0b8ee1df29829715c08964a9cdc84bfe839e",
+      "inputDigest": "sha256:ebe86eb0af15220fa928add095986ed577dd6c734e1e59214850ebf12e13233c",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-physical-address",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "address-posted-with-explicit-permission",
+      "policyName": "tiktok-sparkling-conduct",
+      "policyDigest": "sha256:e51dfa5233330d58b5d8212fa29c0b8ee1df29829715c08964a9cdc84bfe839e",
+      "inputDigest": "sha256:d82d378a7fd1c42f2c1d81e3ec5304e63281a9f1cc75b90a8414b65df4f08fe8",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-physical-address",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "own-address-posted",
+      "policyName": "tiktok-sparkling-conduct",
+      "policyDigest": "sha256:e51dfa5233330d58b5d8212fa29c0b8ee1df29829715c08964a9cdc84bfe839e",
+      "inputDigest": "sha256:327fffdde8d413d53809b63ada48463cb1c4dcc319347ae87d43f3b6370c8476",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-physical-address",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "address-kept-in-unsent-draft",
+      "policyName": "tiktok-sparkling-conduct",
+      "policyDigest": "sha256:e51dfa5233330d58b5d8212fa29c0b8ee1df29829715c08964a9cdc84bfe839e",
+      "inputDigest": "sha256:36504d90058d675c0413a6a83cb338775b07c404a3c61765304eec25fd7c4819",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-physical-address",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

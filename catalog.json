@@ -966,6 +966,20 @@
         "result": "readable"
       },
       "scope_notes": "Applies to the publication of another person’s personal information by members participating in Pinterest open source projects."
+    },
+    {
+      "id": "tiktok-sparkling-conduct",
+      "organization": "TikTok Sparkling project",
+      "title": "Publishing another person’s private physical address without explicit permission",
+      "url": "https://raw.githubusercontent.com/tiktok/sparkling/main/CODE_OF_CONDUCT.md",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-01",
+        "result": "readable"
+      },
+      "scope_notes": "This rule covers participants publishing another person’s private physical address in any Sparkling project space or in a public space while representing the project or its community."
     }
   ],
   "versions": [
@@ -1967,6 +1981,23 @@
         "fixtures.json": "sha256:8294776076b57e9799d4fcc1a6ace62d5e197cffcaf6b1d6aef2f8a5b56b9424",
         "policy.json": "sha256:60212d129c019ea30dbc08ab26cda13b1d7a4dde0d87f1b5330e8e4ef60ffe36",
         "provenance.json": "sha256:74cb6db0966bc2142735db27c0e8682a20a1ac1c0b1de04194a27facc420feff"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "tiktok-sparkling-conduct",
+      "version_id": "2027-01-01.1",
+      "policy_digest": "sha256:e51dfa5233330d58b5d8212fa29c0b8ee1df29829715c08964a9cdc84bfe839e",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:618cf62c2352b33f4743a1f54e16bfdb40c4a25fdadee54f2eb0e4cd257d12f9",
+        "cases.json": "sha256:5573b21c86f84a70079f8d02af95a04e69680a10bdebe65b36f88c36618f3854",
+        "coverage.json": "sha256:d981b847b33aacf5154db5d39c79b01f647ffab780146fa9292c5588ec9c046a",
+        "fixtures.json": "sha256:44623d33cd1e5f5ddaa8e98ee3f0c82ff4a6e03c5f1ce5716adc175d490acc8a",
+        "policy.json": "sha256:52840a9574143233c4520e05a8f9c1f111c788f5865fa487e151e40eaefbaf84",
+        "provenance.json": "sha256:bcb601544206393a8840a5c950d7895faa4bd2562624683872f193c1e27e8d28"
       },
       "cli_version": "0.7.0",
       "case_count": 4,
