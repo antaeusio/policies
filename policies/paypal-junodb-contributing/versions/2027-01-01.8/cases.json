@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "paypal-junodb-contributing",
+    "version": "2027-01-01.8"
+  },
+  "policy": {
+    "name": "paypal-junodb-contributing",
+    "digest": "sha256:0be62acae70c752d01529305775158e0e398d0e4dae042f59e6d49da81b82ab0"
+  },
+  "fixtureSet": {
+    "name": "paypal-junodb-contributing",
+    "version": "2027-01-01.8"
+  },
+  "cases": [
+    {
+      "name": "unrelated-setting-in-fix",
+      "fixtureCase": "unrelated-setting-in-fix",
+      "input": {
+        "text": "Nora submits a pull request to JunoDB's dev branch to resolve a connection timeout issue. The same pull request changes a metrics display label in a way that is not directly related to resolving the timeout."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "test-for-the-same-issue",
+      "fixtureCase": "test-for-the-same-issue",
+      "input": {
+        "text": "Eli submits a pull request to JunoDB's dev branch to resolve a connection timeout issue. It contains only the fix and a regression test that reproduces that timeout."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "edit-before-submission",
+      "fixtureCase": "edit-before-submission",
+      "input": {
+        "text": "Mina makes an unrelated README edit while working locally on a JunoDB timeout fix, then removes the edit before submitting a pull request that contains only changes directly related to the fix."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "different-project",
+      "fixtureCase": "different-project",
+      "input": {
+        "text": "Sam submits a pull request to a separate fictional database project to fix a timeout and includes an unrelated README edit. The pull request does not contribute to JunoDB."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

@@ -232,6 +232,10 @@
     {
       "source_id": "digitalocean-doctl-contributing",
       "version_id": "2027-01-01.6"
+    },
+    {
+      "source_id": "paypal-junodb-contributing",
+      "version_id": "2027-01-01.8"
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "paypal-junodb-contributing",
+  "version_id": "2027-01-01.8",
+  "policy_digest": "sha256:0be62acae70c752d01529305775158e0e398d0e4dae042f59e6d49da81b82ab0",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "unrelated-pull-request-change",
+      "status": "converted",
+      "rule_ids": [
+        "unrelated-pull-request-change"
+      ],
+      "reason": "Unrelated changes in a JunoDB pull request: The rule looks at what the contributor submits. A pull request can address the intended issue and still be covered if it also includes a separate change with no direct bearing on that issue."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover changes directly related to the issue, edits left out of the pull request, or pull requests for projects other than JunoDB."
+    }
+  ],
+  "case_clauses": {
+    "unrelated-setting-in-fix": [
+      "unrelated-pull-request-change"
+    ],
+    "test-for-the-same-issue": [
+      "outside-selected-scope"
+    ],
+    "edit-before-submission": [
+      "outside-selected-scope"
+    ],
+    "different-project": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover changes directly related to the issue, edits left out of the pull request, or pull requests for projects other than JunoDB.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

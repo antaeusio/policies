@@ -1050,6 +1050,20 @@
         "result": "readable"
       },
       "scope_notes": "Applies only to the source repository at the time a pull request to doctl is opened."
+    },
+    {
+      "id": "paypal-junodb-contributing",
+      "organization": "JunoDB project",
+      "title": "Unrelated changes in JunoDB pull requests",
+      "url": "https://raw.githubusercontent.com/paypal/junodb/dev/docs/contributing.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-01",
+        "result": "readable"
+      },
+      "scope_notes": "Changes included in pull requests that contributors submit to JunoDB to resolve an issue."
     }
   ],
   "versions": [
@@ -2153,6 +2167,23 @@
         "fixtures.json": "sha256:5e73323309e994209f5dee2422cfa7b998a7e1b26099a2463f8cc746ab1812f4",
         "policy.json": "sha256:a524f28b027cf27821f5f148479d894b8c91101a45ff7fd44af87199c958f2eb",
         "provenance.json": "sha256:61efb7ebf519071eb3b344dda9ed5e83c65702c489d00130dc7f8f002bb9856b"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "paypal-junodb-contributing",
+      "version_id": "2027-01-01.8",
+      "policy_digest": "sha256:0be62acae70c752d01529305775158e0e398d0e4dae042f59e6d49da81b82ab0",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:6cb794e6253b9ae0b0fb35c1aa96d228fd788193d6e27247920bd6e3bd8ebb0a",
+        "cases.json": "sha256:6a0ca7d0e55b830602991b6e157ce05a5bfa5c2f6bd8ce8d7e7c78022c40cf19",
+        "coverage.json": "sha256:4a9e1dc1b7b063e973b85a575dbaad3e9d6f515b8b3b6efd011d28b4abbb2c8e",
+        "fixtures.json": "sha256:9caf3d89de8a6774c38b9999e206ec5bdd470840e3fc72dc4dc0d94ef1ade075",
+        "policy.json": "sha256:88ee79fcc05dc3286d251a5feafe9aaeb26d4a0c1b3d3b328cd6dfe95480370d",
+        "provenance.json": "sha256:cf846c002351e47e8c96249eefa92869709344bc1595687636e67046026497f6"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

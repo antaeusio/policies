@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "paypal-junodb-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "unrelated-pull-request-change",
+        "when": "A contributor submits a pull request to JunoDB that contains at least one change not directly related to the issue the contributor is trying to resolve.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

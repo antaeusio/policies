@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "paypal-junodb-contributing",
+  "version_id": "2027-01-01.8",
+  "policy_digest": "sha256:0be62acae70c752d01529305775158e0e398d0e4dae042f59e6d49da81b82ab0",
+  "source_url": "https://raw.githubusercontent.com/paypal/junodb/dev/docs/contributing.md",
+  "final_url": "https://raw.githubusercontent.com/paypal/junodb/dev/docs/contributing.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-01T07:10:41.679Z",
+  "source_effective_date": null,
+  "response_sha256": "80d8c417a4a5f9e8241539e7649ede1665455801a642073bc8230c7dd90af562",
+  "extracted_text_sha256": "80d8c417a4a5f9e8241539e7649ede1665455801a642073bc8230c7dd90af562",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Changes included in pull requests that contributors submit to JunoDB to resolve an issue.",
+  "semantic_evaluation": "not_evaluated"
+}

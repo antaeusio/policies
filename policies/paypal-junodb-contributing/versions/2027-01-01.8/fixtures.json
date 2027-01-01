@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "paypal-junodb-contributing",
+    "version": "2027-01-01.8"
+  },
+  "cases": [
+    {
+      "name": "unrelated-setting-in-fix",
+      "policyName": "paypal-junodb-contributing",
+      "policyDigest": "sha256:0be62acae70c752d01529305775158e0e398d0e4dae042f59e6d49da81b82ab0",
+      "inputDigest": "sha256:384b6b5e32c8a7c871a677cbfcf53e00ac4ad0b2d63a926fa7cd38c222eaf8e3",
+      "ruleResults": [
+        {
+          "ruleId": "unrelated-pull-request-change",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "test-for-the-same-issue",
+      "policyName": "paypal-junodb-contributing",
+      "policyDigest": "sha256:0be62acae70c752d01529305775158e0e398d0e4dae042f59e6d49da81b82ab0",
+      "inputDigest": "sha256:842e2742c6073f90bda209e6c98c6e17945f9839eaf162e7b794368d01287d40",
+      "ruleResults": [
+        {
+          "ruleId": "unrelated-pull-request-change",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "edit-before-submission",
+      "policyName": "paypal-junodb-contributing",
+      "policyDigest": "sha256:0be62acae70c752d01529305775158e0e398d0e4dae042f59e6d49da81b82ab0",
+      "inputDigest": "sha256:4957178fb8f879ceb86c541ea3c4de6528cb32ed401d0bc839d225b1c6d07e07",
+      "ruleResults": [
+        {
+          "ruleId": "unrelated-pull-request-change",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "different-project",
+      "policyName": "paypal-junodb-contributing",
+      "policyDigest": "sha256:0be62acae70c752d01529305775158e0e398d0e4dae042f59e6d49da81b82ab0",
+      "inputDigest": "sha256:d677e53004aedf69680be5482236a1cbad93752ca8b55e08bff0eb111a76208d",
+      "ruleResults": [
+        {
+          "ruleId": "unrelated-pull-request-change",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}
