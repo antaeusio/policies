@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "ghost-workflow",
+  "version_id": "2027-01-01.18",
+  "policy_digest": "sha256:5d28c2f0f6449e9e8ae33fe0e3a833a273553974485db8fd66110d9626d3b9b5",
+  "source_url": "https://raw.githubusercontent.com/TryGhost/Ghost/main/docs/contributing/workflow.md",
+  "final_url": "https://raw.githubusercontent.com/TryGhost/Ghost/main/docs/contributing/workflow.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-01T17:10:50.787Z",
+  "source_effective_date": null,
+  "response_sha256": "30ded4205cdfb0217c4a11ef41fceb9c77c59f774634d34f161ca8df9746c6b3",
+  "extracted_text_sha256": "30ded4205cdfb0217c4a11ef41fceb9c77c59f774634d34f161ca8df9746c6b3",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Covers completed merges of TryGhost/Ghost pull requests by coding agents.",
+  "semantic_evaluation": "not_evaluated"
+}

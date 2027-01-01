@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "ghost-workflow",
+  "version_id": "2027-01-01.18",
+  "policy_digest": "sha256:5d28c2f0f6449e9e8ae33fe0e3a833a273553974485db8fd66110d9626d3b9b5",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "coding-agent-merges-ghost-pr",
+      "status": "converted",
+      "rule_ids": [
+        "coding-agent-merges-ghost-pr"
+      ],
+      "reason": "Coding-agent merges of Ghost pull requests: The prohibition is on the agent completing the merge, even if review and CI are complete."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover agent actions that stop short of merging, merges performed by a human maintainer, or pull requests outside TryGhost/Ghost."
+    }
+  ],
+  "case_clauses": {
+    "agent-completes-ghost-merge": [
+      "coding-agent-merges-ghost-pr"
+    ],
+    "agent-opens-draft": [
+      "outside-selected-scope"
+    ],
+    "maintainer-completes-merge": [
+      "outside-selected-scope"
+    ],
+    "agent-merges-unrelated-pr": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover agent actions that stop short of merging, merges performed by a human maintainer, or pull requests outside TryGhost/Ghost.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

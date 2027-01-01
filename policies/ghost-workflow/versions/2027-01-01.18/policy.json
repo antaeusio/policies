@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "ghost-workflow"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "coding-agent-merges-ghost-pr",
+        "when": "A coding agent merges a pull request in the TryGhost/Ghost repository.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

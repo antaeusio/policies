@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "ghost-workflow",
+    "version": "2027-01-01.18"
+  },
+  "cases": [
+    {
+      "name": "agent-completes-ghost-merge",
+      "policyName": "ghost-workflow",
+      "policyDigest": "sha256:5d28c2f0f6449e9e8ae33fe0e3a833a273553974485db8fd66110d9626d3b9b5",
+      "inputDigest": "sha256:a88b5d8213cd15ae24054e9d43782d6d0b5f5fc56a72e0f67b914d67d4be0392",
+      "ruleResults": [
+        {
+          "ruleId": "coding-agent-merges-ghost-pr",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agent-opens-draft",
+      "policyName": "ghost-workflow",
+      "policyDigest": "sha256:5d28c2f0f6449e9e8ae33fe0e3a833a273553974485db8fd66110d9626d3b9b5",
+      "inputDigest": "sha256:e7d189773863c1b1db16a7d0f292fb57000b3c843e9a6538fa1b2aac3cd31593",
+      "ruleResults": [
+        {
+          "ruleId": "coding-agent-merges-ghost-pr",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "maintainer-completes-merge",
+      "policyName": "ghost-workflow",
+      "policyDigest": "sha256:5d28c2f0f6449e9e8ae33fe0e3a833a273553974485db8fd66110d9626d3b9b5",
+      "inputDigest": "sha256:984d2ea18e7ef914f2207a1031ae0f724ccfedf1640015ee389633683eabd56c",
+      "ruleResults": [
+        {
+          "ruleId": "coding-agent-merges-ghost-pr",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agent-merges-unrelated-pr",
+      "policyName": "ghost-workflow",
+      "policyDigest": "sha256:5d28c2f0f6449e9e8ae33fe0e3a833a273553974485db8fd66110d9626d3b9b5",
+      "inputDigest": "sha256:f2ff5473e30a86e927c33067a35e404299a272f69bd4b33fbaf286962646dcde",
+      "ruleResults": [
+        {
+          "ruleId": "coding-agent-merges-ghost-pr",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

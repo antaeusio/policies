@@ -256,6 +256,10 @@
     {
       "source_id": "atlassian-pragmatic-drag-and-drop-conduct",
       "version_id": "2027-01-01.16"
+    },
+    {
+      "source_id": "ghost-workflow",
+      "version_id": "2027-01-01.18"
     }
   ]
 }

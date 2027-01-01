@@ -1134,6 +1134,20 @@
         "result": "readable"
       },
       "scope_notes": "Covers participants who publish another person’s private physical address in a Pragmatic Drag and Drop project space or in a public space while representing the project or its community."
+    },
+    {
+      "id": "ghost-workflow",
+      "organization": "Ghost (TryGhost)",
+      "title": "Coding agents must not merge Ghost pull requests",
+      "url": "https://raw.githubusercontent.com/TryGhost/Ghost/main/docs/contributing/workflow.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-01",
+        "result": "readable"
+      },
+      "scope_notes": "Covers completed merges of TryGhost/Ghost pull requests by coding agents."
     }
   ],
   "versions": [
@@ -2339,6 +2353,23 @@
         "fixtures.json": "sha256:194b47cb90c8eb443df866002b3695da11f15d8a20c53e9bae566895b9cf0f8c",
         "policy.json": "sha256:5a383bf3e5a67a227b4cda48132dddb06c0366ada9978b815f4f03f35478e6ac",
         "provenance.json": "sha256:f3bad54184c214c1fa58482b8f3a7638802ca6457d4dd2f226919c5af8b0a24d"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "ghost-workflow",
+      "version_id": "2027-01-01.18",
+      "policy_digest": "sha256:5d28c2f0f6449e9e8ae33fe0e3a833a273553974485db8fd66110d9626d3b9b5",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:5c7da092be21b4c6a4c1ec19d94d6ff3dfd090881e78cea074c97b954b2cc069",
+        "cases.json": "sha256:78862edf544902ebcb23423751b9a037b3add7fc053614f1c04fbcbbdbb22334",
+        "coverage.json": "sha256:4cede67cfc4a901d35c202053e6d3a87c7e89e3d3127748ffd88ad93649fa7b2",
+        "fixtures.json": "sha256:351c83d9eae69f1b089ee9c01eb6aa2e3904ace7d1da991ae0f8c2f020742e94",
+        "policy.json": "sha256:6fec898bb77999509889065a3383dba23561f1b630ffbc2a61301187693de917",
+        "provenance.json": "sha256:25f491f2e543640b247e10aee527f62a4ec96a8f47b19764be8c9728fcb9028b"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

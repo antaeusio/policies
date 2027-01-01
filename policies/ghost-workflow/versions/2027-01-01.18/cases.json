@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "ghost-workflow",
+    "version": "2027-01-01.18"
+  },
+  "policy": {
+    "name": "ghost-workflow",
+    "digest": "sha256:5d28c2f0f6449e9e8ae33fe0e3a833a273553974485db8fd66110d9626d3b9b5"
+  },
+  "fixtureSet": {
+    "name": "ghost-workflow",
+    "version": "2027-01-01.18"
+  },
+  "cases": [
+    {
+      "name": "agent-completes-ghost-merge",
+      "fixtureCase": "agent-completes-ghost-merge",
+      "input": {
+        "text": "After CI passes and a maintainer approves a pull request in TryGhost/Ghost, a coding agent merges it into main."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "agent-opens-draft",
+      "fixtureCase": "agent-opens-draft",
+      "input": {
+        "text": "A coding agent opens a draft pull request in TryGhost/Ghost and leaves it unmerged."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "maintainer-completes-merge",
+      "fixtureCase": "maintainer-completes-merge",
+      "input": {
+        "text": "A coding agent prepares a pull request in TryGhost/Ghost. After review and passing CI, a human maintainer merges it manually; the agent does not perform the merge."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "agent-merges-unrelated-pr",
+      "fixtureCase": "agent-merges-unrelated-pr",
+      "input": {
+        "text": "A coding agent merges a pull request in the fictional Mapletide Calendar repository, which is unrelated to Ghost."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
