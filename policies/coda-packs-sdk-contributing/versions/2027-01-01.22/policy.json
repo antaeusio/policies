@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "coda-packs-sdk-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "direct-sdk-reference-edit",
+        "when": "A documentation contributor directly edits a Markdown file under docs/reference/sdk that is generated from the SDK's TypeScript definitions.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

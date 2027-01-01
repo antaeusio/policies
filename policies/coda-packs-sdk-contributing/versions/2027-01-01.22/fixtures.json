@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "coda-packs-sdk-contributing",
+    "version": "2027-01-01.22"
+  },
+  "cases": [
+    {
+      "name": "hand-edited-reference-page",
+      "policyName": "coda-packs-sdk-contributing",
+      "policyDigest": "sha256:d207af6c0e7acdf787ce0f145a13601c856919052cce2bbe899ad71bf31667aa",
+      "inputDigest": "sha256:2404ccd3c1bca96623c737bbcf24ede31e4133f8b6c199016a6df5c8fa3687f7",
+      "ruleResults": [
+        {
+          "ruleId": "direct-sdk-reference-edit",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "edit-not-made",
+      "policyName": "coda-packs-sdk-contributing",
+      "policyDigest": "sha256:d207af6c0e7acdf787ce0f145a13601c856919052cce2bbe899ad71bf31667aa",
+      "inputDigest": "sha256:0a9851229e97d37750b20689d5d556d81304c1619aeab7b6050ce7e003d91994",
+      "ruleResults": [
+        {
+          "ruleId": "direct-sdk-reference-edit",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "reference-rebuilt-from-source",
+      "policyName": "coda-packs-sdk-contributing",
+      "policyDigest": "sha256:d207af6c0e7acdf787ce0f145a13601c856919052cce2bbe899ad71bf31667aa",
+      "inputDigest": "sha256:9126b14f0341195e4072bb69a1336eb525ce7d846badd08e03e2900690909eda",
+      "ruleResults": [
+        {
+          "ruleId": "direct-sdk-reference-edit",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hand-edited-guide",
+      "policyName": "coda-packs-sdk-contributing",
+      "policyDigest": "sha256:d207af6c0e7acdf787ce0f145a13601c856919052cce2bbe899ad71bf31667aa",
+      "inputDigest": "sha256:bde22111d784b47d33f93a273878abb14f5be67422050ae77105ab29276b1119",
+      "ruleResults": [
+        {
+          "ruleId": "direct-sdk-reference-edit",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

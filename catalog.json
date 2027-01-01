@@ -1176,6 +1176,20 @@
         "result": "readable"
       },
       "scope_notes": "Pull request submissions to the Compose Multiplatform supporting-projects repository, limited to whether the submitted pull request contains a merge commit."
+    },
+    {
+      "id": "coda-packs-sdk-contributing",
+      "organization": "Superhuman",
+      "title": "Direct edits to generated Pack SDK reference pages",
+      "url": "https://raw.githubusercontent.com/coda/packs-sdk/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-01",
+        "result": "readable"
+      },
+      "scope_notes": "Direct edits by documentation contributors to generated Markdown in the Superhuman Pack SDK reference."
     }
   ],
   "versions": [
@@ -2432,6 +2446,23 @@
         "fixtures.json": "sha256:3b663a24e7556cb7743ab073fb16b714c907a1b267cf2140ac5f8811ceed4e64",
         "policy.json": "sha256:99be3d60d91c8382a3b8be5f846ac5c2f5af6bb1d647df325460cf1bb2156545",
         "provenance.json": "sha256:5d6c14c8c1ff93a677699773bb3d7d1a525293d859e919e3db78965e61736bac"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "coda-packs-sdk-contributing",
+      "version_id": "2027-01-01.22",
+      "policy_digest": "sha256:d207af6c0e7acdf787ce0f145a13601c856919052cce2bbe899ad71bf31667aa",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:a0c1baa39af5e25db0666c9d9a0ea5a414e57c9dbd103bc7285a6fa2aad040e1",
+        "cases.json": "sha256:f341ef3cd1fd678ca5805cb889738521ba2e4b068ea50c0db1f89f5d37f68364",
+        "coverage.json": "sha256:bc17877556f6f2ebef3b966e8e68ad4313b85bb300a4068b19a9776f048b3d5a",
+        "fixtures.json": "sha256:cddf1f1aab8e13c71a26c15b1ba8f383282fb2b69fffab026ac94c38239b3699",
+        "policy.json": "sha256:bcc8b9d415e62a4279cf00cf41d30f1795837cfeb2c93e1c24aa49fbb666c3b5",
+        "provenance.json": "sha256:1ca85a3da191d66fd337189301a9b3349196c498f0aea7987c39b41b9183022a"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

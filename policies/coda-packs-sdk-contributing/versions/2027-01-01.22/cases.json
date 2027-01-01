@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "coda-packs-sdk-contributing",
+    "version": "2027-01-01.22"
+  },
+  "policy": {
+    "name": "coda-packs-sdk-contributing",
+    "digest": "sha256:d207af6c0e7acdf787ce0f145a13601c856919052cce2bbe899ad71bf31667aa"
+  },
+  "fixtureSet": {
+    "name": "coda-packs-sdk-contributing",
+    "version": "2027-01-01.22"
+  },
+  "cases": [
+    {
+      "name": "hand-edited-reference-page",
+      "fixtureCase": "hand-edited-reference-page",
+      "input": {
+        "text": "A documentation contributor fixes a typo by editing a generated Markdown reference page under docs/reference/sdk directly."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "edit-not-made",
+      "fixtureCase": "edit-not-made",
+      "input": {
+        "text": "A documentation contributor spots a typo on a generated Markdown reference page under docs/reference/sdk but leaves the file unchanged."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "reference-rebuilt-from-source",
+      "fixtureCase": "reference-rebuilt-from-source",
+      "input": {
+        "text": "A documentation contributor corrects a comment in the corresponding TypeScript file and runs make docs to regenerate the Markdown reference page without editing it directly."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "hand-edited-guide",
+      "fixtureCase": "hand-edited-guide",
+      "input": {
+        "text": "A documentation contributor fixes a typo directly in a hand-written tutorial outside docs/reference/sdk and submits a pull request."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

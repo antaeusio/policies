@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "coda-packs-sdk-contributing",
+  "version_id": "2027-01-01.22",
+  "policy_digest": "sha256:d207af6c0e7acdf787ce0f145a13601c856919052cce2bbe899ad71bf31667aa",
+  "source_url": "https://raw.githubusercontent.com/coda/packs-sdk/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/coda/packs-sdk/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-01T21:10:41.546Z",
+  "source_effective_date": null,
+  "response_sha256": "cde78529edc837b1db7c65e4fc214ddb60be3c2a780c8a1212fc666570ab6ee3",
+  "extracted_text_sha256": "cde78529edc837b1db7c65e4fc214ddb60be3c2a780c8a1212fc666570ab6ee3",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Direct edits by documentation contributors to generated Markdown in the Superhuman Pack SDK reference.",
+  "semantic_evaluation": "not_evaluated"
+}

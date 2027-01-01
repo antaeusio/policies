@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "coda-packs-sdk-contributing",
+  "version_id": "2027-01-01.22",
+  "policy_digest": "sha256:d207af6c0e7acdf787ce0f145a13601c856919052cce2bbe899ad71bf31667aa",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "direct-sdk-reference-edit",
+      "status": "converted",
+      "rule_ids": [
+        "direct-sdk-reference-edit"
+      ],
+      "reason": "Direct edits to generated SDK reference pages: Make corrections in the corresponding TypeScript comments and regenerate the pages rather than patching the generated output."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover changes made by regenerating reference pages from TypeScript definitions or direct edits to hand-written documentation outside the generated reference."
+    }
+  ],
+  "case_clauses": {
+    "hand-edited-reference-page": [
+      "direct-sdk-reference-edit"
+    ],
+    "edit-not-made": [
+      "outside-selected-scope"
+    ],
+    "reference-rebuilt-from-source": [
+      "outside-selected-scope"
+    ],
+    "hand-edited-guide": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover changes made by regenerating reference pages from TypeScript definitions or direct edits to hand-written documentation outside the generated reference.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}
