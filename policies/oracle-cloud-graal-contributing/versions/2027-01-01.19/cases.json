@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "oracle-cloud-graal-contributing",
+    "version": "2027-01-01.19"
+  },
+  "policy": {
+    "name": "oracle-cloud-graal-contributing",
+    "digest": "sha256:7c2c532620151ec4f487c10e3303c327b77c4f536498ef11907227a55e287d26"
+  },
+  "fixtureSet": {
+    "name": "oracle-cloud-graal-contributing",
+    "version": "2027-01-01.19"
+  },
+  "cases": [
+    {
+      "name": "public-security-issue",
+      "fixtureCase": "public-security-issue",
+      "input": {
+        "text": "Mira files a report about a GraalVM security vulnerability in the project's public GitHub issue tracker."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "private-security-report",
+      "fixtureCase": "private-security-report",
+      "input": {
+        "text": "Jon sends a GraalVM security vulnerability report directly to the Security Lead in a private message and does not post it in an issue tracker."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "ordinary-bug-report",
+      "fixtureCase": "ordinary-bug-report",
+      "input": {
+        "text": "Leena files a public GraalVM issue about a reproducible typo in a help message. Her report does not concern a security vulnerability."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unsubmitted-report",
+      "fixtureCase": "unsubmitted-report",
+      "input": {
+        "text": "Ravi drafts a report about a GraalVM security vulnerability with the intention of filing a public issue, but never submits it."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

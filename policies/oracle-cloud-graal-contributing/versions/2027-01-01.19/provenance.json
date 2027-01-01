@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "oracle-cloud-graal-contributing",
+  "version_id": "2027-01-01.19",
+  "policy_digest": "sha256:7c2c532620151ec4f487c10e3303c327b77c4f536498ef11907227a55e287d26",
+  "source_url": "https://raw.githubusercontent.com/oracle/graal/master/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/oracle/graal/master/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-01T18:10:41.644Z",
+  "source_effective_date": null,
+  "response_sha256": "6ba1acc1b9b91a09fd43d63806902a6aaa27bdc862e7068ab78ff4e4a32279cc",
+  "extracted_text_sha256": "6ba1acc1b9b91a09fd43d63806902a6aaa27bdc862e7068ab78ff4e4a32279cc",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Reports of GraalVM security vulnerabilities filed in public issue trackers.",
+  "semantic_evaluation": "not_evaluated"
+}

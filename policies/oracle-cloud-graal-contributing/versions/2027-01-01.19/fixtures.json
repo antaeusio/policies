@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "oracle-cloud-graal-contributing",
+    "version": "2027-01-01.19"
+  },
+  "cases": [
+    {
+      "name": "public-security-issue",
+      "policyName": "oracle-cloud-graal-contributing",
+      "policyDigest": "sha256:7c2c532620151ec4f487c10e3303c327b77c4f536498ef11907227a55e287d26",
+      "inputDigest": "sha256:936a20cdfcfe0a051b86aa4b3fa9de2034a3c20fef17a5af928c2ec94d4fc637",
+      "ruleResults": [
+        {
+          "ruleId": "public-vulnerability-report",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "private-security-report",
+      "policyName": "oracle-cloud-graal-contributing",
+      "policyDigest": "sha256:7c2c532620151ec4f487c10e3303c327b77c4f536498ef11907227a55e287d26",
+      "inputDigest": "sha256:e0d57987d9126b3c57b86befaff9990a5c132643079a37d36b56cb4ffaea3c5d",
+      "ruleResults": [
+        {
+          "ruleId": "public-vulnerability-report",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ordinary-bug-report",
+      "policyName": "oracle-cloud-graal-contributing",
+      "policyDigest": "sha256:7c2c532620151ec4f487c10e3303c327b77c4f536498ef11907227a55e287d26",
+      "inputDigest": "sha256:f30096be4a9fa76af6d31ea0e9f1a7e2886f327f6c29699483d41b2a9f26c9b6",
+      "ruleResults": [
+        {
+          "ruleId": "public-vulnerability-report",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unsubmitted-report",
+      "policyName": "oracle-cloud-graal-contributing",
+      "policyDigest": "sha256:7c2c532620151ec4f487c10e3303c327b77c4f536498ef11907227a55e287d26",
+      "inputDigest": "sha256:85abc0f08b8562d29b01a551dded3ced90dce4bc54541d17ed82987f9bbafd38",
+      "ruleResults": [
+        {
+          "ruleId": "public-vulnerability-report",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

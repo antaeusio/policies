@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "oracle-cloud-graal-contributing",
+  "version_id": "2027-01-01.19",
+  "policy_digest": "sha256:7c2c532620151ec4f487c10e3303c327b77c4f536498ef11907227a55e287d26",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "public-vulnerability-report",
+      "status": "converted",
+      "rule_ids": [
+        "public-vulnerability-report"
+      ],
+      "reason": "Public vulnerability reporting: The restriction is on filing the vulnerability report in a tracker open to the public, rather than on preparing a report or raising it privately."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover reports made outside public issue trackers, reports that do not concern GraalVM security vulnerabilities, or drafts that have not been submitted."
+    }
+  ],
+  "case_clauses": {
+    "public-security-issue": [
+      "public-vulnerability-report"
+    ],
+    "private-security-report": [
+      "outside-selected-scope"
+    ],
+    "ordinary-bug-report": [
+      "outside-selected-scope"
+    ],
+    "unsubmitted-report": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover reports made outside public issue trackers, reports that do not concern GraalVM security vulnerabilities, or drafts that have not been submitted.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

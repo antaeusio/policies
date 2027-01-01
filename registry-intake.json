@@ -260,6 +260,10 @@
     {
       "source_id": "ghost-workflow",
       "version_id": "2027-01-01.18"
+    },
+    {
+      "source_id": "oracle-cloud-graal-contributing",
+      "version_id": "2027-01-01.19"
     }
   ]
 }

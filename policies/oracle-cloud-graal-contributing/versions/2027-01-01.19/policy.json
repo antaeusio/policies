@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "oracle-cloud-graal-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "public-vulnerability-report",
+        "when": "A person files a report about a GraalVM security vulnerability in a public issue tracker.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

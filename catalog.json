@@ -1148,6 +1148,20 @@
         "result": "readable"
       },
       "scope_notes": "Covers completed merges of TryGhost/Ghost pull requests by coding agents."
+    },
+    {
+      "id": "oracle-cloud-graal-contributing",
+      "organization": "GraalVM",
+      "title": "Public reporting of GraalVM security vulnerabilities",
+      "url": "https://raw.githubusercontent.com/oracle/graal/master/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-01",
+        "result": "readable"
+      },
+      "scope_notes": "Reports of GraalVM security vulnerabilities filed in public issue trackers."
     }
   ],
   "versions": [
@@ -2370,6 +2384,23 @@
         "fixtures.json": "sha256:351c83d9eae69f1b089ee9c01eb6aa2e3904ace7d1da991ae0f8c2f020742e94",
         "policy.json": "sha256:6fec898bb77999509889065a3383dba23561f1b630ffbc2a61301187693de917",
         "provenance.json": "sha256:25f491f2e543640b247e10aee527f62a4ec96a8f47b19764be8c9728fcb9028b"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "oracle-cloud-graal-contributing",
+      "version_id": "2027-01-01.19",
+      "policy_digest": "sha256:7c2c532620151ec4f487c10e3303c327b77c4f536498ef11907227a55e287d26",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:79fdac14d3ad30159d0a1a03892dea6e6754d068b67b2a1ba2efbe0c2dabbb0b",
+        "cases.json": "sha256:66a1cef23706162951611cd465a3787d4807af6c415508861cdc16d976317d14",
+        "coverage.json": "sha256:156932aee16debf43fdd3f92e1157cb7737d76ee26d38765516aa5d41490d522",
+        "fixtures.json": "sha256:f813de4f8641bcd60c4d822293875a566b0c9ad6f6ebc4c098a4c52bdb749d9a",
+        "policy.json": "sha256:8a46afc88ed8f5bf082d3f1564512eb02a3115524228bc406ea9673e5498ed31",
+        "provenance.json": "sha256:5e3bb5259bf3522c5b2c9ddf9ba1bb16ebeac6d96da11ad118e45af0b9ec7601"
       },
       "cli_version": "0.7.0",
       "case_count": 4,
