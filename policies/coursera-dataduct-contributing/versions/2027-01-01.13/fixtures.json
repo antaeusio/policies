@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "coursera-dataduct-contributing",
+    "version": "2027-01-01.13"
+  },
+  "cases": [
+    {
+      "name": "patch-committed-on-master",
+      "policyName": "coursera-dataduct-contributing",
+      "policyDigest": "sha256:36a65ede941b3a24a807c58274eb90e6753f5deea01f826ff1ca686331f87b4c",
+      "inputDigest": "sha256:debb34b15acb3a34badb260e3be1f49d03963948dd5aa8ef6cc75bfd7e18347c",
+      "ruleResults": [
+        {
+          "ruleId": "work-directly-on-master",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "topic-branch-from-master",
+      "policyName": "coursera-dataduct-contributing",
+      "policyDigest": "sha256:36a65ede941b3a24a807c58274eb90e6753f5deea01f826ff1ca686331f87b4c",
+      "inputDigest": "sha256:b4ce3bcd0382516542e7da4f52d6aaf239a63bdf6bc852d346e6fc9e862c7e47",
+      "ruleResults": [
+        {
+          "ruleId": "work-directly-on-master",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "read-only-master-inspection",
+      "policyName": "coursera-dataduct-contributing",
+      "policyDigest": "sha256:36a65ede941b3a24a807c58274eb90e6753f5deea01f826ff1ca686331f87b4c",
+      "inputDigest": "sha256:847a7df63a05151bd92205dfcea45ce4b47e9fab31fe22a85b97f3fdc224ee7a",
+      "ruleResults": [
+        {
+          "ruleId": "work-directly-on-master",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unrelated-project-master",
+      "policyName": "coursera-dataduct-contributing",
+      "policyDigest": "sha256:36a65ede941b3a24a807c58274eb90e6753f5deea01f826ff1ca686331f87b4c",
+      "inputDigest": "sha256:d3c5ffe5565328119e623143a7c74778d70d6411355a88f0b9cbd14eda47ad96",
+      "ruleResults": [
+        {
+          "ruleId": "work-directly-on-master",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

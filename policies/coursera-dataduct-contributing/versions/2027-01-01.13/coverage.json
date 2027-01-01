@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "coursera-dataduct-contributing",
+  "version_id": "2027-01-01.13",
+  "policy_digest": "sha256:36a65ede941b3a24a807c58274eb90e6753f5deea01f826ff1ca686331f87b4c",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "work-directly-on-master",
+      "status": "converted",
+      "rule_ids": [
+        "work-directly-on-master"
+      ],
+      "reason": "Direct work on master: The rule concerns the branch on which a contributor makes changes, not the branch they use as a starting point."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover read-only inspection of master, changes made on a topic branch based on master, or work on master in an unrelated project."
+    }
+  ],
+  "case_clauses": {
+    "patch-committed-on-master": [
+      "work-directly-on-master"
+    ],
+    "topic-branch-from-master": [
+      "outside-selected-scope"
+    ],
+    "read-only-master-inspection": [
+      "outside-selected-scope"
+    ],
+    "unrelated-project-master": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover read-only inspection of master, changes made on a topic branch based on master, or work on master in an unrelated project.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

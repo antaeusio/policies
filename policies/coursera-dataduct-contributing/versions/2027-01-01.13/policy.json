@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "coursera-dataduct-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "work-directly-on-master",
+        "when": "A dataduct contributor makes contribution changes directly on the master branch.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "coursera-dataduct-contributing",
+  "version_id": "2027-01-01.13",
+  "policy_digest": "sha256:36a65ede941b3a24a807c58274eb90e6753f5deea01f826ff1ca686331f87b4c",
+  "source_url": "https://raw.githubusercontent.com/coursera/dataduct/develop/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/coursera/dataduct/develop/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-01T12:10:41.665Z",
+  "source_effective_date": null,
+  "response_sha256": "2f6f4847d2f37bda9b66a4a3363df1ab3d6932c11f6111f4fef591f0aec42fdc",
+  "extracted_text_sha256": "2f6f4847d2f37bda9b66a4a3363df1ab3d6932c11f6111f4fef591f0aec42fdc",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Covers the branch a dataduct contributor works on while making changes, including work in a fork of the repository.",
+  "semantic_evaluation": "not_evaluated"
+}

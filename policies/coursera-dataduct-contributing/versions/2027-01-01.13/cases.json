@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "coursera-dataduct-contributing",
+    "version": "2027-01-01.13"
+  },
+  "policy": {
+    "name": "coursera-dataduct-contributing",
+    "digest": "sha256:36a65ede941b3a24a807c58274eb90e6753f5deea01f826ff1ca686331f87b4c"
+  },
+  "fixtureSet": {
+    "name": "coursera-dataduct-contributing",
+    "version": "2027-01-01.13"
+  },
+  "cases": [
+    {
+      "name": "patch-committed-on-master",
+      "fixtureCase": "patch-committed-on-master",
+      "input": {
+        "text": "Nora checks out the master branch in her dataduct fork and commits her contribution directly on that branch."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "topic-branch-from-master",
+      "fixtureCase": "topic-branch-from-master",
+      "input": {
+        "text": "Dev starts a topic branch from master in his dataduct fork and makes all his contribution edits and commits on the topic branch."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "read-only-master-inspection",
+      "fixtureCase": "read-only-master-inspection",
+      "input": {
+        "text": "Inez reads the commit history on dataduct's master branch to understand a bug but makes no changes there."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unrelated-project-master",
+      "fixtureCase": "unrelated-project-master",
+      "input": {
+        "text": "Sam commits a change directly to master in a personal recipe repository unrelated to dataduct."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

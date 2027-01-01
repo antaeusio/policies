@@ -244,6 +244,10 @@
     {
       "source_id": "bluesky-atproto-contributing",
       "version_id": "2027-01-01.10"
+    },
+    {
+      "source_id": "coursera-dataduct-contributing",
+      "version_id": "2027-01-01.13"
     }
   ]
 }
