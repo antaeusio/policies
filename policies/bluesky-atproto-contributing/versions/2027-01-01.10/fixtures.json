@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "bluesky-atproto-contributing",
+    "version": "2027-01-01.10"
+  },
+  "cases": [
+    {
+      "name": "handwritten-dependent-package-bump",
+      "policyName": "bluesky-atproto-contributing",
+      "policyDigest": "sha256:fbc3d11fca399c2b583c0b47566533a59a826fd1f79bfc8e16b452df1aa7e2b7",
+      "inputDigest": "sha256:c72b3c5ff647bebd35a055e173a03cdf860918311bcb994d9060d9d90a615de4",
+      "ruleResults": [
+        {
+          "ruleId": "manual-dependency-only-bump",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "automatically-generated-bump",
+      "policyName": "bluesky-atproto-contributing",
+      "policyDigest": "sha256:fbc3d11fca399c2b583c0b47566533a59a826fd1f79bfc8e16b452df1aa7e2b7",
+      "inputDigest": "sha256:d7ba1059993b8bd8f80e7ec6822436965e292f17b0cb2976f39b8156820900fa",
+      "ruleResults": [
+        {
+          "ruleId": "manual-dependency-only-bump",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "changeset-for-direct-fix",
+      "policyName": "bluesky-atproto-contributing",
+      "policyDigest": "sha256:fbc3d11fca399c2b583c0b47566533a59a826fd1f79bfc8e16b452df1aa7e2b7",
+      "inputDigest": "sha256:ad8da6c8f2a783eb2494d38b2b095e347fa99f3f51ea31c186d84f3d470baae7",
+      "ruleResults": [
+        {
+          "ruleId": "manual-dependency-only-bump",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "bump-mentioned-in-pr-description",
+      "policyName": "bluesky-atproto-contributing",
+      "policyDigest": "sha256:fbc3d11fca399c2b583c0b47566533a59a826fd1f79bfc8e16b452df1aa7e2b7",
+      "inputDigest": "sha256:badabb89275c7ac9262e8b5036a749d6b007d1aa49894fd3583d63901a268249",
+      "ruleResults": [
+        {
+          "ruleId": "manual-dependency-only-bump",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

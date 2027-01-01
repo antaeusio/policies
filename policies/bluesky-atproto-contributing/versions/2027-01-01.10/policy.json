@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "bluesky-atproto-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "manual-dependency-only-bump",
+        "when": "A contributor manually lists a dependency-only version bump in a .changeset/ entry for a pull request to the atproto repository.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

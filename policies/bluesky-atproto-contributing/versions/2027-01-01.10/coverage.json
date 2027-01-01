@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "bluesky-atproto-contributing",
+  "version_id": "2027-01-01.10",
+  "policy_digest": "sha256:fbc3d11fca399c2b583c0b47566533a59a826fd1f79bfc8e16b452df1aa7e2b7",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "manual-dependency-only-bump",
+      "status": "converted",
+      "rule_ids": [
+        "manual-dependency-only-bump"
+      ],
+      "reason": "Handwritten dependency-only bumps: A contributor leaves this version bump to the release tooling because it results solely from a change to a dependency."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover automatically generated dependency-only bumps, changeset entries for direct package changes, or mentions of expected bumps outside changesets."
+    }
+  ],
+  "case_clauses": {
+    "handwritten-dependent-package-bump": [
+      "manual-dependency-only-bump"
+    ],
+    "automatically-generated-bump": [
+      "outside-selected-scope"
+    ],
+    "changeset-for-direct-fix": [
+      "outside-selected-scope"
+    ],
+    "bump-mentioned-in-pr-description": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover automatically generated dependency-only bumps, changeset entries for direct package changes, or mentions of expected bumps outside changesets.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

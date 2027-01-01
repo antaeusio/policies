@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "bluesky-atproto-contributing",
+  "version_id": "2027-01-01.10",
+  "policy_digest": "sha256:fbc3d11fca399c2b583c0b47566533a59a826fd1f79bfc8e16b452df1aa7e2b7",
+  "source_url": "https://raw.githubusercontent.com/bluesky-social/atproto/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/bluesky-social/atproto/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-01T09:10:43.605Z",
+  "source_effective_date": null,
+  "response_sha256": "c3390baebca71eab4bf5210cdafc222c148747aeef585fd2102e3bdb49ea3cd8",
+  "extracted_text_sha256": "c3390baebca71eab4bf5210cdafc222c148747aeef585fd2102e3bdb49ea3cd8",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Manual changeset entries for dependency-only version bumps in contributions to Bluesky's atproto repository.",
+  "semantic_evaluation": "not_evaluated"
+}

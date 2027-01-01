@@ -1078,6 +1078,20 @@
         "result": "readable"
       },
       "scope_notes": "Use in the client library of code attached to an issue by someone unable to become a contributor, before the steps to submit patches are done."
+    },
+    {
+      "id": "bluesky-atproto-contributing",
+      "organization": "Bluesky",
+      "title": "Manual changeset entries for dependency-only bumps",
+      "url": "https://raw.githubusercontent.com/bluesky-social/atproto/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-01",
+        "result": "readable"
+      },
+      "scope_notes": "Manual changeset entries for dependency-only version bumps in contributions to Bluesky's atproto repository."
     }
   ],
   "versions": [
@@ -2215,6 +2229,23 @@
         "fixtures.json": "sha256:2053841c5efe8cf059778a8797f838b59af7384d2b6d0ba8ae3dcac6307fe8be",
         "policy.json": "sha256:5d8bc802f35d674fbdcc6a101add416c7d761d0b9770a72e8bd05f9888f056c8",
         "provenance.json": "sha256:3e1a54831961d3bb6dfe661694e8ebb7d16729284a97b3796e86c00db671ea2d"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "bluesky-atproto-contributing",
+      "version_id": "2027-01-01.10",
+      "policy_digest": "sha256:fbc3d11fca399c2b583c0b47566533a59a826fd1f79bfc8e16b452df1aa7e2b7",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:579a2a9bfd0509035c2b933756bccdbf21282002b7a46e2f3acd198a84f37da9",
+        "cases.json": "sha256:95114378fd766035b4cb7774ec858a79d5908e7699c50e37553eb246d4a8a3cd",
+        "coverage.json": "sha256:b63fbc5187a32d4bb7d731ae0246b36ba9133114c9229533af46edb6db52b92f",
+        "fixtures.json": "sha256:53f12671cb190169da7a52b2730d04338340dc92df130efeedca5ebc9da6d4df",
+        "policy.json": "sha256:05fac31eb1e746b5114aad2530ed28d1c9e4e24b5d93bf0342f6624d8e5bc7d8",
+        "provenance.json": "sha256:1e0f9659ce5c66b2929d6d42845a5de976f2d2607fb76d717f904641726e83a3"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

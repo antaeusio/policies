@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "bluesky-atproto-contributing",
+    "version": "2027-01-01.10"
+  },
+  "policy": {
+    "name": "bluesky-atproto-contributing",
+    "digest": "sha256:fbc3d11fca399c2b583c0b47566533a59a826fd1f79bfc8e16b452df1aa7e2b7"
+  },
+  "fixtureSet": {
+    "name": "bluesky-atproto-contributing",
+    "version": "2027-01-01.10"
+  },
+  "cases": [
+    {
+      "name": "handwritten-dependent-package-bump",
+      "fixtureCase": "handwritten-dependent-package-bump",
+      "input": {
+        "text": "Mira submits an atproto pull request and manually lists a patch bump for an otherwise unchanged package in its .changeset/ entry. The package needs a bump solely because one of its workspace dependencies changed."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "automatically-generated-bump",
+      "fixtureCase": "automatically-generated-bump",
+      "input": {
+        "text": "In Jonah's atproto pull request, the release tooling generates a bump for an unchanged package whose dependency was updated. Jonah does not list that bump by hand in a changeset."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "changeset-for-direct-fix",
+      "fixtureCase": "changeset-for-direct-fix",
+      "input": {
+        "text": "Priya fixes a bug in an atproto package and manually adds a patch changeset entry for that package. The bump is for the bug fix in the package itself, not solely for a dependency change."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "bump-mentioned-in-pr-description",
+      "fixtureCase": "bump-mentioned-in-pr-description",
+      "input": {
+        "text": "Luis notes an expected dependency-only bump in the description of his atproto pull request. He leaves that bump out of the changeset."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
