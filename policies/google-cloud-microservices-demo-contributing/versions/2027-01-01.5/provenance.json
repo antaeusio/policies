@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "google-cloud-microservices-demo-contributing",
+  "version_id": "2027-01-01.5",
+  "policy_digest": "sha256:33fec9d25f69deb7e762b873f036120a32f8c0244ef0d2109c068c2891e15e63",
+  "source_url": "https://raw.githubusercontent.com/GoogleCloudPlatform/microservices-demo/main/.github/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/GoogleCloudPlatform/microservices-demo/main/.github/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-01T04:10:42.182Z",
+  "source_effective_date": null,
+  "response_sha256": "499bf43cfa4bfb17fffb6e33bfa393d93deb5c7b09e990f1fbc088384f34f728",
+  "extracted_text_sha256": "499bf43cfa4bfb17fffb6e33bfa393d93deb5c7b09e990f1fbc088384f34f728",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Contributions submitted to Online Boutique without a Contributor License Agreement covering the submission.",
+  "semantic_evaluation": "not_evaluated"
+}

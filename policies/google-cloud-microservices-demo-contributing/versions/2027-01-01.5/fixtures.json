@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "google-cloud-microservices-demo-contributing",
+    "version": "2027-01-01.5"
+  },
+  "cases": [
+    {
+      "name": "patch-submitted-without-cla",
+      "policyName": "google-cloud-microservices-demo-contributing",
+      "policyDigest": "sha256:33fec9d25f69deb7e762b873f036120a32f8c0244ef0d2109c068c2891e15e63",
+      "inputDigest": "sha256:b686d162103687bb2c464dd33e85dc1d9ada84f142319c6f83e4e1ada4ed16d8",
+      "ruleResults": [
+        {
+          "ruleId": "contribute-without-cla",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agreement-status-unknown",
+      "policyName": "google-cloud-microservices-demo-contributing",
+      "policyDigest": "sha256:33fec9d25f69deb7e762b873f036120a32f8c0244ef0d2109c068c2891e15e63",
+      "inputDigest": "sha256:e4c5e353b5252ad6a5380f4839544c99bb4caaf5fe579b15a7e0c8bf1d712ac6",
+      "ruleResults": [
+        {
+          "ruleId": "contribute-without-cla",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "private-fork-only",
+      "policyName": "google-cloud-microservices-demo-contributing",
+      "policyDigest": "sha256:33fec9d25f69deb7e762b873f036120a32f8c0244ef0d2109c068c2891e15e63",
+      "inputDigest": "sha256:de8c1d9a9e18f8c42288d44e9e39d7ce3bd926894aca1300707eac639cb5220b",
+      "ruleResults": [
+        {
+          "ruleId": "contribute-without-cla",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "existing-agreement-covers-patch",
+      "policyName": "google-cloud-microservices-demo-contributing",
+      "policyDigest": "sha256:33fec9d25f69deb7e762b873f036120a32f8c0244ef0d2109c068c2891e15e63",
+      "inputDigest": "sha256:09a72ad4eee90a943b8ee07b8b09c350ecc1e01d9f0379d674dde2a310085a2d",
+      "ruleResults": [
+        {
+          "ruleId": "contribute-without-cla",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

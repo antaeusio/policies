@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "google-cloud-microservices-demo-contributing",
+  "version_id": "2027-01-01.5",
+  "policy_digest": "sha256:33fec9d25f69deb7e762b873f036120a32f8c0244ef0d2109c068c2891e15e63",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "contribute-without-cla",
+      "status": "converted",
+      "rule_ids": [
+        "contribute-without-cla"
+      ],
+      "reason": "Contributing without a CLA: The relevant question is whether an agreement covers the contribution when it is made, not whether the contributor signed a new agreement for that submission."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover work that is not contributed to Online Boutique or contributions covered by an applicable Contributor License Agreement already on file."
+    }
+  ],
+  "case_clauses": {
+    "patch-submitted-without-cla": [
+      "contribute-without-cla"
+    ],
+    "agreement-status-unknown": [
+      "outside-selected-scope"
+    ],
+    "private-fork-only": [
+      "outside-selected-scope"
+    ],
+    "existing-agreement-covers-patch": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover work that is not contributed to Online Boutique or contributions covered by an applicable Contributor License Agreement already on file.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

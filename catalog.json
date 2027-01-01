@@ -1022,6 +1022,20 @@
         "result": "readable"
       },
       "scope_notes": "Creation of public GitHub issues to report potential security issues discovered in the Amazon SageMaker Examples project."
+    },
+    {
+      "id": "google-cloud-microservices-demo-contributing",
+      "organization": "Online Boutique",
+      "title": "Contributing to Online Boutique without a CLA",
+      "url": "https://raw.githubusercontent.com/GoogleCloudPlatform/microservices-demo/main/.github/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-01",
+        "result": "readable"
+      },
+      "scope_notes": "Contributions submitted to Online Boutique without a Contributor License Agreement covering the submission."
     }
   ],
   "versions": [
@@ -2091,6 +2105,23 @@
         "fixtures.json": "sha256:04c4d028a1a41758b140f571338482670b0c4b1a4ad1a786dca82b73dbc50933",
         "policy.json": "sha256:387f4c16fe20d0b1b834eadff68975a23f6448c4688ac337c96f4f8c894715bb",
         "provenance.json": "sha256:f15101464912b202bd3c07afe112078070a2eb6ba6c40a5ce45f8cd0938f850e"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "google-cloud-microservices-demo-contributing",
+      "version_id": "2027-01-01.5",
+      "policy_digest": "sha256:33fec9d25f69deb7e762b873f036120a32f8c0244ef0d2109c068c2891e15e63",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:4c493a072df613892424b554e32a4692a780f2a6cf45545b0b7afa8060d10cc1",
+        "cases.json": "sha256:2de8657438e7dd7d3c251a4f8700265ef541f10b039349c4a09a0ddad32c7419",
+        "coverage.json": "sha256:54076c0fad2190124f0f20fb8fe5efe6b74306a63f18192fb16d11eb7506cc61",
+        "fixtures.json": "sha256:72bc39969e91643f0bdeb6411711c9eb5cedecf309f4ef9b58a0efd61003de1d",
+        "policy.json": "sha256:44ef45eebf8733055f34ad236e54bd6d60d4ed67e27b08268cb552b124c341d6",
+        "provenance.json": "sha256:57bdff1fc547a92807e5bad177500f81949f405b2f0cf7ea9087841ebe124935"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

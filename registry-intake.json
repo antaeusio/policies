@@ -224,6 +224,10 @@
     {
       "source_id": "aws-amazon-sagemaker-examples-contributing",
       "version_id": "2027-01-01.4"
+    },
+    {
+      "source_id": "google-cloud-microservices-demo-contributing",
+      "version_id": "2027-01-01.5"
     }
   ]
 }

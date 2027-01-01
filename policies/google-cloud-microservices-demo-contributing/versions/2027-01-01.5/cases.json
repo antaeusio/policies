@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "google-cloud-microservices-demo-contributing",
+    "version": "2027-01-01.5"
+  },
+  "policy": {
+    "name": "google-cloud-microservices-demo-contributing",
+    "digest": "sha256:33fec9d25f69deb7e762b873f036120a32f8c0244ef0d2109c068c2891e15e63"
+  },
+  "fixtureSet": {
+    "name": "google-cloud-microservices-demo-contributing",
+    "version": "2027-01-01.5"
+  },
+  "cases": [
+    {
+      "name": "patch-submitted-without-cla",
+      "fixtureCase": "patch-submitted-without-cla",
+      "input": {
+        "text": "A contributor submits a spelling correction to Online Boutique without a Contributor License Agreement covering the contribution."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "agreement-status-unknown",
+      "fixtureCase": "agreement-status-unknown",
+      "input": {
+        "text": "A contributor submits a documentation correction to Online Boutique. The case does not establish whether a Contributor License Agreement covers the contribution."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "private-fork-only",
+      "fixtureCase": "private-fork-only",
+      "input": {
+        "text": "A developer edits a private fork of Online Boutique without signing a Contributor License Agreement and does not contribute the edits to Online Boutique."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "existing-agreement-covers-patch",
+      "fixtureCase": "existing-agreement-covers-patch",
+      "input": {
+        "text": "A contributor submits a bug fix to Online Boutique. A Contributor License Agreement already on file covers the contribution, so the contributor does not sign a new one."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
