@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "digitalocean-doctl-contributing",
+    "version": "2027-01-01.6"
+  },
+  "cases": [
+    {
+      "name": "upstream-branch-pull-request",
+      "policyName": "digitalocean-doctl-contributing",
+      "policyDigest": "sha256:db414b0a5e0e769113e44198f844674932eed0774da4f58db1d60505b5657e47",
+      "inputDigest": "sha256:9e4951683d1f605bb7eedd7fbce9567390d70cb26da6604ede813238c8218795",
+      "ruleResults": [
+        {
+          "ruleId": "opening-doctl-pr-from-non-fork",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fork-pull-request",
+      "policyName": "digitalocean-doctl-contributing",
+      "policyDigest": "sha256:db414b0a5e0e769113e44198f844674932eed0774da4f58db1d60505b5657e47",
+      "inputDigest": "sha256:e54c81c0ca81ccf0bcafc2b5544381ca080c181b264424b3720a16cdbfa09314",
+      "ruleResults": [
+        {
+          "ruleId": "opening-doctl-pr-from-non-fork",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "patch-not-submitted",
+      "policyName": "digitalocean-doctl-contributing",
+      "policyDigest": "sha256:db414b0a5e0e769113e44198f844674932eed0774da4f58db1d60505b5657e47",
+      "inputDigest": "sha256:5e38125dc1838fea4e1d3115aaa20b45bca5713c7df91a919f0aee2e9b21d4e9",
+      "ruleResults": [
+        {
+          "ruleId": "opening-doctl-pr-from-non-fork",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unrelated-project-pull-request",
+      "policyName": "digitalocean-doctl-contributing",
+      "policyDigest": "sha256:db414b0a5e0e769113e44198f844674932eed0774da4f58db1d60505b5657e47",
+      "inputDigest": "sha256:77195eaf55e662a1a8841ad143b8389dc36628cde0eced814eaf59be5a80cb3f",
+      "ruleResults": [
+        {
+          "ruleId": "opening-doctl-pr-from-non-fork",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

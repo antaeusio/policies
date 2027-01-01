@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "digitalocean-doctl-contributing",
+  "version_id": "2027-01-01.6",
+  "policy_digest": "sha256:db414b0a5e0e769113e44198f844674932eed0774da4f58db1d60505b5657e47",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "opening-doctl-pr-from-non-fork",
+      "status": "converted",
+      "rule_ids": [
+        "opening-doctl-pr-from-non-fork"
+      ],
+      "reason": "Deny opening a doctl pull request from a non-fork source. Commit rights do not exempt a contributor from the fork requirement."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover pull requests opened from a fork of doctl, changes for which no pull request is opened, or pull requests to other projects."
+    }
+  ],
+  "case_clauses": {
+    "upstream-branch-pull-request": [
+      "opening-doctl-pr-from-non-fork"
+    ],
+    "fork-pull-request": [
+      "outside-selected-scope"
+    ],
+    "patch-not-submitted": [
+      "outside-selected-scope"
+    ],
+    "unrelated-project-pull-request": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover pull requests opened from a fork of doctl, changes for which no pull request is opened, or pull requests to other projects.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

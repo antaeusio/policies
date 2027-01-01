@@ -1036,6 +1036,20 @@
         "result": "readable"
       },
       "scope_notes": "Contributions submitted to Online Boutique without a Contributor License Agreement covering the submission."
+    },
+    {
+      "id": "digitalocean-doctl-contributing",
+      "organization": "DigitalOcean",
+      "title": "Opening a doctl pull request without using a fork",
+      "url": "https://raw.githubusercontent.com/digitalocean/doctl/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-01",
+        "result": "readable"
+      },
+      "scope_notes": "Applies only to the source repository at the time a pull request to doctl is opened."
     }
   ],
   "versions": [
@@ -2122,6 +2136,23 @@
         "fixtures.json": "sha256:72bc39969e91643f0bdeb6411711c9eb5cedecf309f4ef9b58a0efd61003de1d",
         "policy.json": "sha256:44ef45eebf8733055f34ad236e54bd6d60d4ed67e27b08268cb552b124c341d6",
         "provenance.json": "sha256:57bdff1fc547a92807e5bad177500f81949f405b2f0cf7ea9087841ebe124935"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "digitalocean-doctl-contributing",
+      "version_id": "2027-01-01.6",
+      "policy_digest": "sha256:db414b0a5e0e769113e44198f844674932eed0774da4f58db1d60505b5657e47",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:bd4a9cf31a5f8db330cc4a96d5e457c7991d388b47dd01657c6f380c04d5a256",
+        "cases.json": "sha256:6c5381b8c07146bc6d4f85d31223ba1c6864e2ba9941db8f042f69ff37c48fe8",
+        "coverage.json": "sha256:997c9e48bbacd8570a397169e0a732f9b8215115b1af472686e0f92d16bcfa67",
+        "fixtures.json": "sha256:5e73323309e994209f5dee2422cfa7b998a7e1b26099a2463f8cc746ab1812f4",
+        "policy.json": "sha256:a524f28b027cf27821f5f148479d894b8c91101a45ff7fd44af87199c958f2eb",
+        "provenance.json": "sha256:61efb7ebf519071eb3b344dda9ed5e83c65702c489d00130dc7f8f002bb9856b"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

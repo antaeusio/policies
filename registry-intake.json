@@ -228,6 +228,10 @@
     {
       "source_id": "google-cloud-microservices-demo-contributing",
       "version_id": "2027-01-01.5"
+    },
+    {
+      "source_id": "digitalocean-doctl-contributing",
+      "version_id": "2027-01-01.6"
     }
   ]
 }

@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "digitalocean-doctl-contributing",
+    "version": "2027-01-01.6"
+  },
+  "policy": {
+    "name": "digitalocean-doctl-contributing",
+    "digest": "sha256:db414b0a5e0e769113e44198f844674932eed0774da4f58db1d60505b5657e47"
+  },
+  "fixtureSet": {
+    "name": "digitalocean-doctl-contributing",
+    "version": "2027-01-01.6"
+  },
+  "cases": [
+    {
+      "name": "upstream-branch-pull-request",
+      "fixtureCase": "upstream-branch-pull-request",
+      "input": {
+        "text": "Mira has commit rights to doctl. She opens a pull request to doctl from a branch in the original doctl repository rather than from a fork."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "fork-pull-request",
+      "fixtureCase": "fork-pull-request",
+      "input": {
+        "text": "Jules opens a pull request to doctl from a branch in a fork of doctl."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "patch-not-submitted",
+      "fixtureCase": "patch-not-submitted",
+      "input": {
+        "text": "Ren prepares a doctl patch on a branch that is not in a fork, but never opens a pull request."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unrelated-project-pull-request",
+      "fixtureCase": "unrelated-project-pull-request",
+      "input": {
+        "text": "Avery opens a pull request from a branch in the original repository of an unrelated recipe organizer, not to doctl."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

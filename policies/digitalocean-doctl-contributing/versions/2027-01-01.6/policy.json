@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "digitalocean-doctl-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "opening-doctl-pr-from-non-fork",
+        "when": "A contributor opens a pull request to doctl from a source other than a fork of doctl, regardless of whether the contributor has commit rights to the doctl repository.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

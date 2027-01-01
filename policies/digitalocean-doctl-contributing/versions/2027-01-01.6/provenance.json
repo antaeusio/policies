@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "digitalocean-doctl-contributing",
+  "version_id": "2027-01-01.6",
+  "policy_digest": "sha256:db414b0a5e0e769113e44198f844674932eed0774da4f58db1d60505b5657e47",
+  "source_url": "https://raw.githubusercontent.com/digitalocean/doctl/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/digitalocean/doctl/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-01T05:10:42.549Z",
+  "source_effective_date": null,
+  "response_sha256": "c853ae1fc58d6962bcfe8d7646ed34bae4088dab678a5021e132393bc071fe8c",
+  "extracted_text_sha256": "c853ae1fc58d6962bcfe8d7646ed34bae4088dab678a5021e132393bc071fe8c",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Applies only to the source repository at the time a pull request to doctl is opened.",
+  "semantic_evaluation": "not_evaluated"
+}
