@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "linkedin-liger-kernel-contributing",
+    "version": "2027-01-01.3"
+  },
+  "cases": [
+    {
+      "name": "contributor-creates-release",
+      "policyName": "linkedin-liger-kernel-contributing",
+      "policyDigest": "sha256:255b72abdccdc054d641c77ae6441d1bfa3784927da5b42a5b0459b1f7c1afac",
+      "inputDigest": "sha256:f164a6526c9f5460f102c2ab4d7dcebefb7ef73e830d103b30bd7e55e830ba75",
+      "ruleResults": [
+        {
+          "ruleId": "non-maintainer-release-creation",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "maintainer-creates-release",
+      "policyName": "linkedin-liger-kernel-contributing",
+      "policyDigest": "sha256:255b72abdccdc054d641c77ae6441d1bfa3784927da5b42a5b0459b1f7c1afac",
+      "inputDigest": "sha256:4ee3008c4593b4aea2ae3033e7a9f48b663043756b9ad79a4c2479417f3006fc",
+      "ruleResults": [
+        {
+          "ruleId": "non-maintainer-release-creation",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "contributor-opens-test-pr",
+      "policyName": "linkedin-liger-kernel-contributing",
+      "policyDigest": "sha256:255b72abdccdc054d641c77ae6441d1bfa3784927da5b42a5b0459b1f7c1afac",
+      "inputDigest": "sha256:4c22d2f49f4e54b7609b9552cffe0ede455d3e9a9b4051ae9817dbbc5a8c5945",
+      "ruleResults": [
+        {
+          "ruleId": "non-maintainer-release-creation",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "release-for-unrelated-project",
+      "policyName": "linkedin-liger-kernel-contributing",
+      "policyDigest": "sha256:255b72abdccdc054d641c77ae6441d1bfa3784927da5b42a5b0459b1f7c1afac",
+      "inputDigest": "sha256:b06f5aab9225bbe421fdf47277c1bef5554bca1c8f2c44fba5cb642c09d2699b",
+      "ruleResults": [
+        {
+          "ruleId": "non-maintainer-release-creation",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

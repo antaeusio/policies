@@ -994,6 +994,20 @@
         "result": "readable"
       },
       "scope_notes": "Acceptance by the Cobalt team of a contributor's original source code into the main Cobalt repository when that contributor has not signed the CLA."
+    },
+    {
+      "id": "linkedin-liger-kernel-contributing",
+      "organization": "Liger-Kernel",
+      "title": "Liger-Kernel release creation by non-maintainers",
+      "url": "https://raw.githubusercontent.com/linkedin/Liger-Kernel/main/docs/contributing.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-01",
+        "result": "readable"
+      },
+      "scope_notes": "Creation of a new Liger-Kernel release by someone who is not a maintainer of the project."
     }
   ],
   "versions": [
@@ -2029,6 +2043,23 @@
         "fixtures.json": "sha256:4ab5b8295500b3ee7fdeb1e76e5f9dd934a480fac029d8185899cc516fe09553",
         "policy.json": "sha256:d7c1ad07639527957431bdbe355bb9be475e25aaae166ab2cd2774c8346dcf31",
         "provenance.json": "sha256:e801e17239570d7c3b2cdeb2a4e4e11ebefc1206ae58ce6dfa9bf4777ea760aa"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "linkedin-liger-kernel-contributing",
+      "version_id": "2027-01-01.3",
+      "policy_digest": "sha256:255b72abdccdc054d641c77ae6441d1bfa3784927da5b42a5b0459b1f7c1afac",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:0208549048225ecd365ff6c7bbef80197a9411110f6e87a39674467c9086f873",
+        "cases.json": "sha256:0b833f61d9d360a27c5b24306d0b3e112efb1c7597ec34bc45737f5bb7082a07",
+        "coverage.json": "sha256:7254209e22c6eeaeb22638ea3d536b439e60a45efb30f95aa99ceb4cce595119",
+        "fixtures.json": "sha256:84e8f978cfb60aa53de14f43954fa1d9107d07f3513d2085b5c107a4a9eb5ee0",
+        "policy.json": "sha256:d2cec833fcffab3a9fd9e3a56c898c766b0a53544185fe159d4b119e1318c1af",
+        "provenance.json": "sha256:b6e4acbcd90f61e3ae93b1bf5a9103d98c66c8562bd9530e6229d305047902bd"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

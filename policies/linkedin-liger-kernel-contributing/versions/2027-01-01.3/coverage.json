@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "linkedin-liger-kernel-contributing",
+  "version_id": "2027-01-01.3",
+  "policy_digest": "sha256:255b72abdccdc054d641c77ae6441d1bfa3784927da5b42a5b0459b1f7c1afac",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "non-maintainer-release-creation",
+      "status": "converted",
+      "rule_ids": [
+        "non-maintainer-release-creation"
+      ],
+      "reason": "Release creation by non-maintainers: The guide reserves the act of creating a Liger-Kernel release for maintainers. Contributing code does not confer that role."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover release creation by Liger-Kernel maintainers, activity that stops short of creating a release, or releases of other projects."
+    }
+  ],
+  "case_clauses": {
+    "contributor-creates-release": [
+      "non-maintainer-release-creation"
+    ],
+    "maintainer-creates-release": [
+      "outside-selected-scope"
+    ],
+    "contributor-opens-test-pr": [
+      "outside-selected-scope"
+    ],
+    "release-for-unrelated-project": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover release creation by Liger-Kernel maintainers, activity that stops short of creating a release, or releases of other projects.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

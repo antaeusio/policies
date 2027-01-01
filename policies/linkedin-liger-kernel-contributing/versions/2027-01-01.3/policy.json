@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "linkedin-liger-kernel-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "non-maintainer-release-creation",
+        "when": "A person who is not a Liger-Kernel maintainer creates a new release for Liger-Kernel.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

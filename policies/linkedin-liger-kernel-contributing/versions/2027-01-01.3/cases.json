@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "linkedin-liger-kernel-contributing",
+    "version": "2027-01-01.3"
+  },
+  "policy": {
+    "name": "linkedin-liger-kernel-contributing",
+    "digest": "sha256:255b72abdccdc054d641c77ae6441d1bfa3784927da5b42a5b0459b1f7c1afac"
+  },
+  "fixtureSet": {
+    "name": "linkedin-liger-kernel-contributing",
+    "version": "2027-01-01.3"
+  },
+  "cases": [
+    {
+      "name": "contributor-creates-release",
+      "fixtureCase": "contributor-creates-release",
+      "input": {
+        "text": "Mira contributes to Liger-Kernel but is not a maintainer. She creates a new release for the project."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "maintainer-creates-release",
+      "fixtureCase": "maintainer-creates-release",
+      "input": {
+        "text": "Ivo is a Liger-Kernel maintainer. He creates a new release for the project."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "contributor-opens-test-pr",
+      "fixtureCase": "contributor-opens-test-pr",
+      "input": {
+        "text": "Nia is not a Liger-Kernel maintainer. She opens a pull request adding a unit test and does not create a release."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "release-for-unrelated-project",
+      "fixtureCase": "release-for-unrelated-project",
+      "input": {
+        "text": "Teo is not a Liger-Kernel maintainer. He creates a release for his own unrelated project and does not create a Liger-Kernel release."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
