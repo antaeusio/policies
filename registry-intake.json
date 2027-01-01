@@ -252,6 +252,10 @@
     {
       "source_id": "epic-games-lore-conduct",
       "version_id": "2027-01-01.14"
+    },
+    {
+      "source_id": "atlassian-pragmatic-drag-and-drop-conduct",
+      "version_id": "2027-01-01.16"
     }
   ]
 }

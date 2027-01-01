@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "atlassian-pragmatic-drag-and-drop-conduct",
+    "version": "2027-01-01.16"
+  },
+  "policy": {
+    "name": "atlassian-pragmatic-drag-and-drop-conduct",
+    "digest": "sha256:c839c4e750b975d5eb29c8d59588764abd151a95bc157d291a68966f450c5992"
+  },
+  "fixtureSet": {
+    "name": "atlassian-pragmatic-drag-and-drop-conduct",
+    "version": "2027-01-01.16"
+  },
+  "cases": [
+    {
+      "name": "private-address-in-project-issue",
+      "fixtureCase": "private-address-in-project-issue",
+      "input": {
+        "text": "A participant publishes another contributor’s private home address in the project’s issue tracker without that contributor’s explicit permission."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "address-shared-with-explicit-permission",
+      "fixtureCase": "address-shared-with-explicit-permission",
+      "input": {
+        "text": "A participant publishes another contributor’s private home address in the project’s issue tracker after that contributor explicitly gives permission to publish it there."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "participant-shares-own-address",
+      "fixtureCase": "participant-shares-own-address",
+      "input": {
+        "text": "A participant publishes only their own private mailing address in the project’s discussion space."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "address-in-unsent-draft",
+      "fixtureCase": "address-in-unsent-draft",
+      "input": {
+        "text": "While drafting a project issue, a participant puts another contributor’s private home address in a local draft without that contributor’s explicit permission. The participant never posts or shares the draft."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

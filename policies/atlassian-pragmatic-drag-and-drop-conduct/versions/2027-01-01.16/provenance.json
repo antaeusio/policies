@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "atlassian-pragmatic-drag-and-drop-conduct",
+  "version_id": "2027-01-01.16",
+  "policy_digest": "sha256:c839c4e750b975d5eb29c8d59588764abd151a95bc157d291a68966f450c5992",
+  "source_url": "https://raw.githubusercontent.com/atlassian/pragmatic-drag-and-drop/main/CODE_OF_CONDUCT.md",
+  "final_url": "https://raw.githubusercontent.com/atlassian/pragmatic-drag-and-drop/main/CODE_OF_CONDUCT.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-01T15:10:42.571Z",
+  "source_effective_date": null,
+  "response_sha256": "f8a5466e18de65e25ee3aa5d1768b14c54090e20811095bc91b5b6ab86196f47",
+  "extracted_text_sha256": "f8a5466e18de65e25ee3aa5d1768b14c54090e20811095bc91b5b6ab86196f47",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Covers participants who publish another person’s private physical address in a Pragmatic Drag and Drop project space or in a public space while representing the project or its community.",
+  "semantic_evaluation": "not_evaluated"
+}

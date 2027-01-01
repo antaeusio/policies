@@ -1120,6 +1120,20 @@
         "result": "readable"
       },
       "scope_notes": "Disclosure of personal or private information in Lore community spaces or while officially representing the Lore community elsewhere."
+    },
+    {
+      "id": "atlassian-pragmatic-drag-and-drop-conduct",
+      "organization": "Atlassian",
+      "title": "Publishing another person’s private physical address without explicit permission",
+      "url": "https://raw.githubusercontent.com/atlassian/pragmatic-drag-and-drop/main/CODE_OF_CONDUCT.md",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-01",
+        "result": "readable"
+      },
+      "scope_notes": "Covers participants who publish another person’s private physical address in a Pragmatic Drag and Drop project space or in a public space while representing the project or its community."
     }
   ],
   "versions": [
@@ -2308,6 +2322,23 @@
         "fixtures.json": "sha256:2be0782a7137c79bb0b1b0951ff6b2692eb99cbea70db7d8227f1f4ec773516c",
         "policy.json": "sha256:5edd2a4331e729ac2cabc63f73449cc4e032dd6837e19bedb6f8986f85661da0",
         "provenance.json": "sha256:22ae25d4e90f282b42b7499831b28e393860ceb0dec2fe6d67ff5b37f852db16"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "atlassian-pragmatic-drag-and-drop-conduct",
+      "version_id": "2027-01-01.16",
+      "policy_digest": "sha256:c839c4e750b975d5eb29c8d59588764abd151a95bc157d291a68966f450c5992",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:7769dc932de87f6db3a57871ef572c3bd5d813d63a454a1b5836e0553444b517",
+        "cases.json": "sha256:dfb6d987197a9381f93aacea85495c2aa1b0a6772d88c5c978aa7829d86287e0",
+        "coverage.json": "sha256:022fda658efb6f6c86f2ad0d4c9d598d921367433a62e857ab4880ee0e1dfc6c",
+        "fixtures.json": "sha256:194b47cb90c8eb443df866002b3695da11f15d8a20c53e9bae566895b9cf0f8c",
+        "policy.json": "sha256:5a383bf3e5a67a227b4cda48132dddb06c0366ada9978b815f4f03f35478e6ac",
+        "provenance.json": "sha256:f3bad54184c214c1fa58482b8f3a7638802ca6457d4dd2f226919c5af8b0a24d"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

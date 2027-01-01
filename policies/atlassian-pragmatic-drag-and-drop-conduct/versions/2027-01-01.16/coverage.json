@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "atlassian-pragmatic-drag-and-drop-conduct",
+  "version_id": "2027-01-01.16",
+  "policy_digest": "sha256:c839c4e750b975d5eb29c8d59588764abd151a95bc157d291a68966f450c5992",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "publish-private-physical-address",
+      "status": "converted",
+      "rule_ids": [
+        "publish-private-physical-address"
+      ],
+      "reason": "Unauthorized publication of a private physical address: Deny the disclosure itself when the person whose address it is has not expressly agreed to its publication."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover unpublished drafts, a participant publishing their own address, or publication with the address holder’s explicit permission."
+    }
+  ],
+  "case_clauses": {
+    "private-address-in-project-issue": [
+      "publish-private-physical-address"
+    ],
+    "address-shared-with-explicit-permission": [
+      "outside-selected-scope"
+    ],
+    "participant-shares-own-address": [
+      "outside-selected-scope"
+    ],
+    "address-in-unsent-draft": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover unpublished drafts, a participant publishing their own address, or publication with the address holder’s explicit permission.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

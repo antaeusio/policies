@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "atlassian-pragmatic-drag-and-drop-conduct",
+    "version": "2027-01-01.16"
+  },
+  "cases": [
+    {
+      "name": "private-address-in-project-issue",
+      "policyName": "atlassian-pragmatic-drag-and-drop-conduct",
+      "policyDigest": "sha256:c839c4e750b975d5eb29c8d59588764abd151a95bc157d291a68966f450c5992",
+      "inputDigest": "sha256:9d9636e2b30ebada7c18b4a15aec0ec9b95d250ecde6d090e49ae85924fbf945",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-physical-address",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "address-shared-with-explicit-permission",
+      "policyName": "atlassian-pragmatic-drag-and-drop-conduct",
+      "policyDigest": "sha256:c839c4e750b975d5eb29c8d59588764abd151a95bc157d291a68966f450c5992",
+      "inputDigest": "sha256:65d1746efd90e0d2b23bee1980e0580ba6c72c67f772d1144301b9eb1f96d06f",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-physical-address",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "participant-shares-own-address",
+      "policyName": "atlassian-pragmatic-drag-and-drop-conduct",
+      "policyDigest": "sha256:c839c4e750b975d5eb29c8d59588764abd151a95bc157d291a68966f450c5992",
+      "inputDigest": "sha256:63e4e074fdab94d0106b5f6aa39b1495e62caaf90703ac5891165cfeb3a87373",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-physical-address",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "address-in-unsent-draft",
+      "policyName": "atlassian-pragmatic-drag-and-drop-conduct",
+      "policyDigest": "sha256:c839c4e750b975d5eb29c8d59588764abd151a95bc157d291a68966f450c5992",
+      "inputDigest": "sha256:6026d6c18bba9f9fd939d5cfec12f55a5451c0b92af70f702445552fc122961d",
+      "ruleResults": [
+        {
+          "ruleId": "publish-private-physical-address",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}
