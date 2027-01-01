@@ -236,6 +236,10 @@
     {
       "source_id": "paypal-junodb-contributing",
       "version_id": "2027-01-01.8"
+    },
+    {
+      "source_id": "google-ads-googleads-python-lib-contributing",
+      "version_id": "2027-01-01.9"
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "google-ads-googleads-python-lib-contributing",
+  "version_id": "2027-01-01.9",
+  "policy_digest": "sha256:b275093c363b3693977efb3179851b8576a9c9722d6b4609b6495db5c29702ed",
+  "source_url": "https://raw.githubusercontent.com/googleads/googleads-python-lib/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/googleads/googleads-python-lib/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-01T08:10:42.041Z",
+  "source_effective_date": null,
+  "response_sha256": "1d100906a5d17e94a757afaf691eb1227687d28affc4b6ecb850ab053e33cc8f",
+  "extracted_text_sha256": "1d100906a5d17e94a757afaf691eb1227687d28affc4b6ecb850ab053e33cc8f",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Use in the client library of code attached to an issue by someone unable to become a contributor, before the steps to submit patches are done.",
+  "semantic_evaluation": "not_evaluated"
+}

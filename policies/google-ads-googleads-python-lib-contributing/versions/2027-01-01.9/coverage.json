@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "google-ads-googleads-python-lib-contributing",
+  "version_id": "2027-01-01.9",
+  "policy_digest": "sha256:b275093c363b3693977efb3179851b8576a9c9722d6b4609b6495db5c29702ed",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "use-issue-code-before-patch-steps",
+      "status": "converted",
+      "rule_ids": [
+        "use-issue-code-before-patch-steps"
+      ],
+      "reason": "Incorporating issue-tracker code before patch submission: An attachment can help the team diagnose an issue, but sharing code that way does not substitute for completing the patch submission process before that code goes into the library."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover troubleshooting without incorporating the attached code into the library, independently written fixes, or incorporation after the steps to submit patches are done."
+    }
+  ],
+  "case_clauses": {
+    "attachment-incorporated-before-submission": [
+      "use-issue-code-before-patch-steps"
+    ],
+    "attachment-used-only-to-troubleshoot": [
+      "outside-selected-scope"
+    ],
+    "independently-written-fix": [
+      "outside-selected-scope"
+    ],
+    "attachment-used-after-submission": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover troubleshooting without incorporating the attached code into the library, independently written fixes, or incorporation after the steps to submit patches are done.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

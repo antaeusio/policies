@@ -1064,6 +1064,20 @@
         "result": "readable"
       },
       "scope_notes": "Changes included in pull requests that contributors submit to JunoDB to resolve an issue."
+    },
+    {
+      "id": "google-ads-googleads-python-lib-contributing",
+      "organization": "Google",
+      "title": "Incorporating issue-tracker code before patch submission",
+      "url": "https://raw.githubusercontent.com/googleads/googleads-python-lib/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-01",
+        "result": "readable"
+      },
+      "scope_notes": "Use in the client library of code attached to an issue by someone unable to become a contributor, before the steps to submit patches are done."
     }
   ],
   "versions": [
@@ -2184,6 +2198,23 @@
         "fixtures.json": "sha256:9caf3d89de8a6774c38b9999e206ec5bdd470840e3fc72dc4dc0d94ef1ade075",
         "policy.json": "sha256:88ee79fcc05dc3286d251a5feafe9aaeb26d4a0c1b3d3b328cd6dfe95480370d",
         "provenance.json": "sha256:cf846c002351e47e8c96249eefa92869709344bc1595687636e67046026497f6"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "google-ads-googleads-python-lib-contributing",
+      "version_id": "2027-01-01.9",
+      "policy_digest": "sha256:b275093c363b3693977efb3179851b8576a9c9722d6b4609b6495db5c29702ed",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:1735c59d31cae0c63047707092341ed44a5806a7de27b93617cf7d73d3cacdc1",
+        "cases.json": "sha256:8acae60c94293aa190962725a841eb7fea8e2cc834806f7e289b6dba50f2e341",
+        "coverage.json": "sha256:14bd43d201fbf43aba7fcf5463dccc3bc8890ce82db88abb1efa62ec1c2ddaf7",
+        "fixtures.json": "sha256:2053841c5efe8cf059778a8797f838b59af7384d2b6d0ba8ae3dcac6307fe8be",
+        "policy.json": "sha256:5d8bc802f35d674fbdcc6a101add416c7d761d0b9770a72e8bd05f9888f056c8",
+        "provenance.json": "sha256:3e1a54831961d3bb6dfe661694e8ebb7d16729284a97b3796e86c00db671ea2d"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "google-ads-googleads-python-lib-contributing",
+    "version": "2027-01-01.9"
+  },
+  "policy": {
+    "name": "google-ads-googleads-python-lib-contributing",
+    "digest": "sha256:b275093c363b3693977efb3179851b8576a9c9722d6b4609b6495db5c29702ed"
+  },
+  "fixtureSet": {
+    "name": "google-ads-googleads-python-lib-contributing",
+    "version": "2027-01-01.9"
+  },
+  "cases": [
+    {
+      "name": "attachment-incorporated-before-submission",
+      "fixtureCase": "attachment-incorporated-before-submission",
+      "input": {
+        "text": "Mira cannot become a contributor. She attaches a code sample to an issue on the library issue tracker to show a possible fix. The library team incorporates that sample into the client library before the steps to submit patches are done."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "attachment-used-only-to-troubleshoot",
+      "fixtureCase": "attachment-used-only-to-troubleshoot",
+      "input": {
+        "text": "Noah cannot become a contributor, so he attaches a code sample to an issue to illustrate a bug. The patch submission steps are not done. The library team runs the sample separately to diagnose the bug without incorporating it into the client library."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "independently-written-fix",
+      "fixtureCase": "independently-written-fix",
+      "input": {
+        "text": "Ava cannot become a contributor and files an issue with a prose description and no code. The library team writes its own fix and adds that independently written code to the client library."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "attachment-used-after-submission",
+      "fixtureCase": "attachment-used-after-submission",
+      "input": {
+        "text": "While unable to become a contributor, Leo attaches a code sample to an issue to show a possible fix. His circumstances later change, and he completes the steps to submit patches. Only then does the library team incorporate the sample into the client library."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

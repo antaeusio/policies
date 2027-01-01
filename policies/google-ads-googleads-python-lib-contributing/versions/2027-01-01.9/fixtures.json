@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "google-ads-googleads-python-lib-contributing",
+    "version": "2027-01-01.9"
+  },
+  "cases": [
+    {
+      "name": "attachment-incorporated-before-submission",
+      "policyName": "google-ads-googleads-python-lib-contributing",
+      "policyDigest": "sha256:b275093c363b3693977efb3179851b8576a9c9722d6b4609b6495db5c29702ed",
+      "inputDigest": "sha256:e4dae1bd84e1c2596b44fad26caef193c4394114afcdf47879f482ab76e78a5f",
+      "ruleResults": [
+        {
+          "ruleId": "use-issue-code-before-patch-steps",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "attachment-used-only-to-troubleshoot",
+      "policyName": "google-ads-googleads-python-lib-contributing",
+      "policyDigest": "sha256:b275093c363b3693977efb3179851b8576a9c9722d6b4609b6495db5c29702ed",
+      "inputDigest": "sha256:7ec9acfb1cc7aedc199736a3b5bea8307e65802d570356f732dd94b6f2861e47",
+      "ruleResults": [
+        {
+          "ruleId": "use-issue-code-before-patch-steps",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "independently-written-fix",
+      "policyName": "google-ads-googleads-python-lib-contributing",
+      "policyDigest": "sha256:b275093c363b3693977efb3179851b8576a9c9722d6b4609b6495db5c29702ed",
+      "inputDigest": "sha256:e29fdbb65765b2b00c477e5f43f80a0d4d9b85d59f001558624a6e07a3d3eb64",
+      "ruleResults": [
+        {
+          "ruleId": "use-issue-code-before-patch-steps",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "attachment-used-after-submission",
+      "policyName": "google-ads-googleads-python-lib-contributing",
+      "policyDigest": "sha256:b275093c363b3693977efb3179851b8576a9c9722d6b4609b6495db5c29702ed",
+      "inputDigest": "sha256:f60d56eba19d5e323459728fff5a1418475c2dfdfd8e8f8cfbf6d7c83fbe1baa",
+      "ruleResults": [
+        {
+          "ruleId": "use-issue-code-before-patch-steps",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "google-ads-googleads-python-lib-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "use-issue-code-before-patch-steps",
+        "when": "The library team incorporates code into the client library before the steps to submit patches are done, and the code was attached to an issue on the library issue tracker by someone unable to become a contributor to illustrate the issue or show a possible fix.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}
