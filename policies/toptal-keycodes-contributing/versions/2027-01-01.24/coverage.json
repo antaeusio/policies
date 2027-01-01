@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "toptal-keycodes-contributing",
+  "version_id": "2027-01-01.24",
+  "policy_digest": "sha256:56ba2c5bb8d5777f32473eaaa86b9803740053cf956ac5f5d487feb4e70f79e8",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "multiple-component-exports",
+      "status": "converted",
+      "rule_ids": [
+        "multiple-component-exports"
+      ],
+      "reason": "Deny multiple React component exports from a single component file. Count the React components the file exports, not the components it merely defines or imports."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover unexported components, non-component exports, or components exported from separate files."
+    }
+  ],
+  "case_clauses": {
+    "two-exports-from-one-component-file": [
+      "multiple-component-exports"
+    ],
+    "second-component-not-exported": [
+      "outside-selected-scope"
+    ],
+    "each-component-in-its-own-file": [
+      "outside-selected-scope"
+    ],
+    "utility-file-with-two-exports": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover unexported components, non-component exports, or components exported from separate files.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

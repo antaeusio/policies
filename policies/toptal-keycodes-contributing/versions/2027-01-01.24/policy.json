@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "toptal-keycodes-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "multiple-component-exports",
+        "when": "A keycodes contributor exports more than one React component from the same component file (`ComponentName/index.tsx`).",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

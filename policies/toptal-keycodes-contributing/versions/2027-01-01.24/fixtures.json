@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "toptal-keycodes-contributing",
+    "version": "2027-01-01.24"
+  },
+  "cases": [
+    {
+      "name": "two-exports-from-one-component-file",
+      "policyName": "toptal-keycodes-contributing",
+      "policyDigest": "sha256:56ba2c5bb8d5777f32473eaaa86b9803740053cf956ac5f5d487feb4e70f79e8",
+      "inputDigest": "sha256:5c9cdbe08c2c0a45130849b7baea710e9550bddf261570d70681957cfbf3140c",
+      "ruleResults": [
+        {
+          "ruleId": "multiple-component-exports",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "second-component-not-exported",
+      "policyName": "toptal-keycodes-contributing",
+      "policyDigest": "sha256:56ba2c5bb8d5777f32473eaaa86b9803740053cf956ac5f5d487feb4e70f79e8",
+      "inputDigest": "sha256:9ba8142c284cc72b34e6345260d95ef59899eccf6a3ae2ea0e18e943f641eda0",
+      "ruleResults": [
+        {
+          "ruleId": "multiple-component-exports",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "each-component-in-its-own-file",
+      "policyName": "toptal-keycodes-contributing",
+      "policyDigest": "sha256:56ba2c5bb8d5777f32473eaaa86b9803740053cf956ac5f5d487feb4e70f79e8",
+      "inputDigest": "sha256:b88ebdfa583d08d166dda6602595f57bd1a3f468725c2a7d7636e64241181c6f",
+      "ruleResults": [
+        {
+          "ruleId": "multiple-component-exports",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "utility-file-with-two-exports",
+      "policyName": "toptal-keycodes-contributing",
+      "policyDigest": "sha256:56ba2c5bb8d5777f32473eaaa86b9803740053cf956ac5f5d487feb4e70f79e8",
+      "inputDigest": "sha256:6cf53249646dd71ba7fa10a03413ff884ab5b2f2b2f98259a423933d3d5be296",
+      "ruleResults": [
+        {
+          "ruleId": "multiple-component-exports",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "toptal-keycodes-contributing",
+  "version_id": "2027-01-01.24",
+  "policy_digest": "sha256:56ba2c5bb8d5777f32473eaaa86b9803740053cf956ac5f5d487feb4e70f79e8",
+  "source_url": "https://raw.githubusercontent.com/toptal/keycodes/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/toptal/keycodes/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-01T23:10:41.264Z",
+  "source_effective_date": null,
+  "response_sha256": "8b1fda396c7d962c4d2b7ce57ba39a64912fa767d6332d7d6c7811476128d5b4",
+  "extracted_text_sha256": "8b1fda396c7d962c4d2b7ce57ba39a64912fa767d6332d7d6c7811476128d5b4",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "React component exports from individual component files in contributions to Toptal's keycodes repository.",
+  "semantic_evaluation": "not_evaluated"
+}

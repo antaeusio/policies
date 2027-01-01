@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "toptal-keycodes-contributing",
+    "version": "2027-01-01.24"
+  },
+  "policy": {
+    "name": "toptal-keycodes-contributing",
+    "digest": "sha256:56ba2c5bb8d5777f32473eaaa86b9803740053cf956ac5f5d487feb4e70f79e8"
+  },
+  "fixtureSet": {
+    "name": "toptal-keycodes-contributing",
+    "version": "2027-01-01.24"
+  },
+  "cases": [
+    {
+      "name": "two-exports-from-one-component-file",
+      "fixtureCase": "two-exports-from-one-component-file",
+      "input": {
+        "text": "In a keycodes contribution, Mina exports both KeyLabel and KeyBadge as React components from the same component file, KeyLabel/index.tsx."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "second-component-not-exported",
+      "fixtureCase": "second-component-not-exported",
+      "input": {
+        "text": "In a keycodes contribution, Omar defines two React components in KeyLabel/index.tsx but exports only KeyLabel. The other component is private to the file."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "each-component-in-its-own-file",
+      "fixtureCase": "each-component-in-its-own-file",
+      "input": {
+        "text": "In a keycodes contribution, Leila exports KeyLabel from KeyLabel/index.tsx and KeyBadge from KeyBadge/index.tsx. Each file exports just one React component."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "utility-file-with-two-exports",
+      "fixtureCase": "utility-file-with-two-exports",
+      "input": {
+        "text": "In a keycodes contribution, Theo exports two string-formatting functions and no React components from lib/utils/format-keys.ts."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
