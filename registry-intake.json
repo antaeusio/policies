@@ -264,6 +264,10 @@
     {
       "source_id": "oracle-cloud-graal-contributing",
       "version_id": "2027-01-01.19"
+    },
+    {
+      "source_id": "jetbrains-compose-multiplatform-contributing",
+      "version_id": "2027-01-01.20"
     }
   ]
 }

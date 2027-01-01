@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "jetbrains-compose-multiplatform-contributing",
+  "version_id": "2027-01-01.20",
+  "policy_digest": "sha256:e779c57602ee2fe3f96e8bc598c9a63bfd499c5bd77cc3e37ef29ec08cd6ae8b",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "submit-pr-with-merge-commit",
+      "status": "converted",
+      "rule_ids": [
+        "submit-pr-with-merge-commit"
+      ],
+      "reason": "Submitting a pull request with a merge commit: The checklist looks at the commits included in the pull request, not at whether the contributor has ever made a merge commit locally."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover local changes that have not been submitted in a pull request, pull requests without merge commits, or pull requests to other repositories."
+    }
+  ],
+  "case_clauses": {
+    "merge-commit-in-submitted-pr": [
+      "submit-pr-with-merge-commit"
+    ],
+    "submitted-pr-with-linear-history": [
+      "outside-selected-scope"
+    ],
+    "merge-commit-on-local-branch": [
+      "outside-selected-scope"
+    ],
+    "merge-commit-in-unrelated-repository": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover local changes that have not been submitted in a pull request, pull requests without merge commits, or pull requests to other repositories.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

@@ -1162,6 +1162,20 @@
         "result": "readable"
       },
       "scope_notes": "Reports of GraalVM security vulnerabilities filed in public issue trackers."
+    },
+    {
+      "id": "jetbrains-compose-multiplatform-contributing",
+      "organization": "JetBrains",
+      "title": "Submitting a pull request with a merge commit",
+      "url": "https://raw.githubusercontent.com/JetBrains/compose-multiplatform/master/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-01",
+        "result": "readable"
+      },
+      "scope_notes": "Pull request submissions to the Compose Multiplatform supporting-projects repository, limited to whether the submitted pull request contains a merge commit."
     }
   ],
   "versions": [
@@ -2401,6 +2415,23 @@
         "fixtures.json": "sha256:f813de4f8641bcd60c4d822293875a566b0c9ad6f6ebc4c098a4c52bdb749d9a",
         "policy.json": "sha256:8a46afc88ed8f5bf082d3f1564512eb02a3115524228bc406ea9673e5498ed31",
         "provenance.json": "sha256:5e3bb5259bf3522c5b2c9ddf9ba1bb16ebeac6d96da11ad118e45af0b9ec7601"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "jetbrains-compose-multiplatform-contributing",
+      "version_id": "2027-01-01.20",
+      "policy_digest": "sha256:e779c57602ee2fe3f96e8bc598c9a63bfd499c5bd77cc3e37ef29ec08cd6ae8b",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:a3d4ca11134552ca9457952f7f8c2250dc093bf42c9195f8e331d99c8e648f45",
+        "cases.json": "sha256:654a67d8904281fed574bf416d04c12fc0bc120bbc5368b12e6414ba35d3d86b",
+        "coverage.json": "sha256:a390e9c82eb79a3c71f54a2c691b44d23c58d8037ce81aa51c4fbc03e129ed00",
+        "fixtures.json": "sha256:3b663a24e7556cb7743ab073fb16b714c907a1b267cf2140ac5f8811ceed4e64",
+        "policy.json": "sha256:99be3d60d91c8382a3b8be5f846ac5c2f5af6bb1d647df325460cf1bb2156545",
+        "provenance.json": "sha256:5d6c14c8c1ff93a677699773bb3d7d1a525293d859e919e3db78965e61736bac"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

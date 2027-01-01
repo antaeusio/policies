@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "jetbrains-compose-multiplatform-contributing",
+    "version": "2027-01-01.20"
+  },
+  "cases": [
+    {
+      "name": "merge-commit-in-submitted-pr",
+      "policyName": "jetbrains-compose-multiplatform-contributing",
+      "policyDigest": "sha256:e779c57602ee2fe3f96e8bc598c9a63bfd499c5bd77cc3e37ef29ec08cd6ae8b",
+      "inputDigest": "sha256:c4fa579c4f12c1912dfa652ad6965901e198ef77a7e3f301a9fa9c2a6ef5e77e",
+      "ruleResults": [
+        {
+          "ruleId": "submit-pr-with-merge-commit",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "submitted-pr-with-linear-history",
+      "policyName": "jetbrains-compose-multiplatform-contributing",
+      "policyDigest": "sha256:e779c57602ee2fe3f96e8bc598c9a63bfd499c5bd77cc3e37ef29ec08cd6ae8b",
+      "inputDigest": "sha256:066e0ddcdd4df30adf437703cc9891d814aa6a9bbf17ae60b5ff9134e374f560",
+      "ruleResults": [
+        {
+          "ruleId": "submit-pr-with-merge-commit",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "merge-commit-on-local-branch",
+      "policyName": "jetbrains-compose-multiplatform-contributing",
+      "policyDigest": "sha256:e779c57602ee2fe3f96e8bc598c9a63bfd499c5bd77cc3e37ef29ec08cd6ae8b",
+      "inputDigest": "sha256:1b7c151efcbf2e7133d8c013b57fa76df0861106dbc3f871386c422f4d9b7eb6",
+      "ruleResults": [
+        {
+          "ruleId": "submit-pr-with-merge-commit",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "merge-commit-in-unrelated-repository",
+      "policyName": "jetbrains-compose-multiplatform-contributing",
+      "policyDigest": "sha256:e779c57602ee2fe3f96e8bc598c9a63bfd499c5bd77cc3e37ef29ec08cd6ae8b",
+      "inputDigest": "sha256:c3e3ecda2911da3890c185715082038c296daba350546c7b59373f73f2afb0e4",
+      "ruleResults": [
+        {
+          "ruleId": "submit-pr-with-merge-commit",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "jetbrains-compose-multiplatform-contributing",
+    "version": "2027-01-01.20"
+  },
+  "policy": {
+    "name": "jetbrains-compose-multiplatform-contributing",
+    "digest": "sha256:e779c57602ee2fe3f96e8bc598c9a63bfd499c5bd77cc3e37ef29ec08cd6ae8b"
+  },
+  "fixtureSet": {
+    "name": "jetbrains-compose-multiplatform-contributing",
+    "version": "2027-01-01.20"
+  },
+  "cases": [
+    {
+      "name": "merge-commit-in-submitted-pr",
+      "fixtureCase": "merge-commit-in-submitted-pr",
+      "input": {
+        "text": "Mira submits a Gradle plugin pull request to the Compose Multiplatform supporting-projects repository. The pull request contains one merge commit."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "submitted-pr-with-linear-history",
+      "fixtureCase": "submitted-pr-with-linear-history",
+      "input": {
+        "text": "Noah submits a Resources pull request to the Compose Multiplatform supporting-projects repository. None of the commits in the pull request is a merge commit."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "merge-commit-on-local-branch",
+      "fixtureCase": "merge-commit-on-local-branch",
+      "input": {
+        "text": "Leila makes a merge commit on a local branch while preparing a sample update for the Compose Multiplatform supporting-projects repository. She has not submitted a pull request."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "merge-commit-in-unrelated-repository",
+      "fixtureCase": "merge-commit-in-unrelated-repository",
+      "input": {
+        "text": "Sam submits a pull request containing a merge commit to a fictional book catalog repository unrelated to Compose Multiplatform."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

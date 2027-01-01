@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "jetbrains-compose-multiplatform-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "submit-pr-with-merge-commit",
+        "when": "A contributor submits a pull request to the Compose Multiplatform supporting-projects repository, and the pull request contains at least one merge commit.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

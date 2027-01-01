@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "jetbrains-compose-multiplatform-contributing",
+  "version_id": "2027-01-01.20",
+  "policy_digest": "sha256:e779c57602ee2fe3f96e8bc598c9a63bfd499c5bd77cc3e37ef29ec08cd6ae8b",
+  "source_url": "https://raw.githubusercontent.com/JetBrains/compose-multiplatform/master/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/JetBrains/compose-multiplatform/master/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-01T19:10:41.417Z",
+  "source_effective_date": null,
+  "response_sha256": "80cdae24134b33f3353d695a065b24f65b73b3f75fac0aaca85a90091ecf5ab2",
+  "extracted_text_sha256": "80cdae24134b33f3353d695a065b24f65b73b3f75fac0aaca85a90091ecf5ab2",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Pull request submissions to the Compose Multiplatform supporting-projects repository, limited to whether the submitted pull request contains a merge commit.",
+  "semantic_evaluation": "not_evaluated"
+}
