@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "epic-games-lore-conduct",
+    "version": "2027-01-01.14"
+  },
+  "cases": [
+    {
+      "name": "private-number-posted",
+      "policyName": "epic-games-lore-conduct",
+      "policyDigest": "sha256:8654e5bf9046785052f9bcd7dec6574d2319a64b107208a0e46e63189d05379c",
+      "inputDigest": "sha256:3e67490bf59d89b5a190de6e03b8affa3e4d7c25d08bd8042192a7129a71fe86",
+      "ruleResults": [
+        {
+          "ruleId": "share-information-without-permission",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "member-authorizes-sharing",
+      "policyName": "epic-games-lore-conduct",
+      "policyDigest": "sha256:8654e5bf9046785052f9bcd7dec6574d2319a64b107208a0e46e63189d05379c",
+      "inputDigest": "sha256:5f993601c430ce9f1366f6eaa42f1fc20cc2449082b13457b0fffe47ad9996fd",
+      "ruleResults": [
+        {
+          "ruleId": "share-information-without-permission",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "public-event-time",
+      "policyName": "epic-games-lore-conduct",
+      "policyDigest": "sha256:8654e5bf9046785052f9bcd7dec6574d2319a64b107208a0e46e63189d05379c",
+      "inputDigest": "sha256:1d75b0111f4dda596a8c4b4dd69090d4f8031d6526f4aa965911f7b6a50a26d5",
+      "ruleResults": [
+        {
+          "ruleId": "share-information-without-permission",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "outside-community-role",
+      "policyName": "epic-games-lore-conduct",
+      "policyDigest": "sha256:8654e5bf9046785052f9bcd7dec6574d2319a64b107208a0e46e63189d05379c",
+      "inputDigest": "sha256:613dbc269c9b91168fd8b41f926ac3a056ea7e5a4c4875796b2f602bdf182fb1",
+      "ruleResults": [
+        {
+          "ruleId": "share-information-without-permission",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

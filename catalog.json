@@ -1106,6 +1106,20 @@
         "result": "readable"
       },
       "scope_notes": "Covers the branch a dataduct contributor works on while making changes, including work in a fork of the repository."
+    },
+    {
+      "id": "epic-games-lore-conduct",
+      "organization": "Epic Games (Lore community)",
+      "title": "Lore Code of Conduct: Unauthorized Disclosure",
+      "url": "https://raw.githubusercontent.com/EpicGames/lore/main/CODE_OF_CONDUCT.md",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-01",
+        "result": "readable"
+      },
+      "scope_notes": "Disclosure of personal or private information in Lore community spaces or while officially representing the Lore community elsewhere."
     }
   ],
   "versions": [
@@ -2277,6 +2291,23 @@
         "fixtures.json": "sha256:567b324addd00ed9ec6c6b764b4de579480eedf51e74488ff0f1a4dd9e81948e",
         "policy.json": "sha256:bb1e047567c5c524cfc80b8510d186ebe6da015ba35d02409ae60ff318ac82a9",
         "provenance.json": "sha256:4ec712e0f935fac260f2d9276bf66f96a41678dbd6410b7aae99c9dd7ba6819b"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "epic-games-lore-conduct",
+      "version_id": "2027-01-01.14",
+      "policy_digest": "sha256:8654e5bf9046785052f9bcd7dec6574d2319a64b107208a0e46e63189d05379c",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:6c40f19ccada0ea1e0a19c7e06ba37d47bc43627f7a6a709d841c594478dac0d",
+        "cases.json": "sha256:621924c170a9fcfde10d0e2567492f41f6ebfc224f30a30d745663c06f2f6cd6",
+        "coverage.json": "sha256:d195d70a2f6314476522326ab09d45202fd8eb9466c5e220909807cd69ab14db",
+        "fixtures.json": "sha256:2be0782a7137c79bb0b1b0951ff6b2692eb99cbea70db7d8227f1f4ec773516c",
+        "policy.json": "sha256:5edd2a4331e729ac2cabc63f73449cc4e032dd6837e19bedb6f8986f85661da0",
+        "provenance.json": "sha256:22ae25d4e90f282b42b7499831b28e393860ceb0dec2fe6d67ff5b37f852db16"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

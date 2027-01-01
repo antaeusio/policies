@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "epic-games-lore-conduct",
+  "version_id": "2027-01-01.14",
+  "policy_digest": "sha256:8654e5bf9046785052f9bcd7dec6574d2319a64b107208a0e46e63189d05379c",
+  "source_url": "https://raw.githubusercontent.com/EpicGames/lore/main/CODE_OF_CONDUCT.md",
+  "final_url": "https://raw.githubusercontent.com/EpicGames/lore/main/CODE_OF_CONDUCT.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-01T13:10:41.730Z",
+  "source_effective_date": null,
+  "response_sha256": "714910c8f445654675d1e605f348d0977a7333ce6220239e4ac7fd0c3533b957",
+  "extracted_text_sha256": "714910c8f445654675d1e605f348d0977a7333ce6220239e4ac7fd0c3533b957",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Disclosure of personal or private information in Lore community spaces or while officially representing the Lore community elsewhere.",
+  "semantic_evaluation": "not_evaluated"
+}

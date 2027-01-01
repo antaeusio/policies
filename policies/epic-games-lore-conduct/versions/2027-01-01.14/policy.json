@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "epic-games-lore-conduct"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "share-information-without-permission",
+        "when": "In a Lore community space or while officially representing the Lore community, a person discloses someone else's personal or private information without that individual's permission.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}
