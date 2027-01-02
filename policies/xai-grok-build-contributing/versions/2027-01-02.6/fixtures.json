@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "xai-grok-build-contributing",
+    "version": "2027-01-02.6"
+  },
+  "cases": [
+    {
+      "name": "files-public-vulnerability-report",
+      "policyName": "xai-grok-build-contributing",
+      "policyDigest": "sha256:0e5642468d54c9dadcc46f79ef1ff16bc088c444e5aec4293596719017fa29c0",
+      "inputDigest": "sha256:2f2fb74323d0d8ab6f3a7c68092a268a30964f817e843d917abd5a832476103c",
+      "ruleResults": [
+        {
+          "ruleId": "public-vulnerability-issue",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "drafts-without-filing",
+      "policyName": "xai-grok-build-contributing",
+      "policyDigest": "sha256:0e5642468d54c9dadcc46f79ef1ff16bc088c444e5aec4293596719017fa29c0",
+      "inputDigest": "sha256:053a61dfa990944c65ee829a5b3a256dde8fa9ab910f06073f756d189ab3bb2e",
+      "ruleResults": [
+        {
+          "ruleId": "public-vulnerability-issue",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "files-documentation-typo",
+      "policyName": "xai-grok-build-contributing",
+      "policyDigest": "sha256:0e5642468d54c9dadcc46f79ef1ff16bc088c444e5aec4293596719017fa29c0",
+      "inputDigest": "sha256:a460671f42bb946967475ad3a6b4e20f41dc02714403315bf8b079a67440ce89",
+      "ruleResults": [
+        {
+          "ruleId": "public-vulnerability-issue",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "keeps-private-notes",
+      "policyName": "xai-grok-build-contributing",
+      "policyDigest": "sha256:0e5642468d54c9dadcc46f79ef1ff16bc088c444e5aec4293596719017fa29c0",
+      "inputDigest": "sha256:1b76d4bb1fae573ff8a243f2d94cd836b5247a5524442f4fe824853e56b9bc64",
+      "ruleResults": [
+        {
+          "ruleId": "public-vulnerability-issue",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "xai-grok-build-contributing",
+  "version_id": "2027-01-02.6",
+  "policy_digest": "sha256:0e5642468d54c9dadcc46f79ef1ff16bc088c444e5aec4293596719017fa29c0",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "public-vulnerability-issue",
+      "status": "converted",
+      "rule_ids": [
+        "public-vulnerability-issue"
+      ],
+      "reason": "Opening a public vulnerability issue: Deny filing a vulnerability report as a new, publicly visible issue in the repository."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover drafts that are never filed, private notes, or issues unrelated to vulnerabilities."
+    }
+  ],
+  "case_clauses": {
+    "files-public-vulnerability-report": [
+      "public-vulnerability-issue"
+    ],
+    "drafts-without-filing": [
+      "outside-selected-scope"
+    ],
+    "files-documentation-typo": [
+      "outside-selected-scope"
+    ],
+    "keeps-private-notes": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover drafts that are never filed, private notes, or issues unrelated to vulnerabilities.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "xai-grok-build-contributing",
+  "version_id": "2027-01-02.6",
+  "policy_digest": "sha256:0e5642468d54c9dadcc46f79ef1ff16bc088c444e5aec4293596719017fa29c0",
+  "source_url": "https://raw.githubusercontent.com/xai-org/grok-build/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/xai-org/grok-build/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-02T05:10:40.627Z",
+  "source_effective_date": null,
+  "response_sha256": "5614dc7d16f6f4c93cc58f2b34ae544f2dbe085c31660d1e7c514966c52296ec",
+  "extracted_text_sha256": "5614dc7d16f6f4c93cc58f2b34ae544f2dbe085c31660d1e7c514966c52296ec",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Covers the creation of public issues in the grok-build repository to report vulnerabilities.",
+  "semantic_evaluation": "not_evaluated"
+}

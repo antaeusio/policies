@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "xai-grok-build-contributing",
+    "version": "2027-01-02.6"
+  },
+  "policy": {
+    "name": "xai-grok-build-contributing",
+    "digest": "sha256:0e5642468d54c9dadcc46f79ef1ff16bc088c444e5aec4293596719017fa29c0"
+  },
+  "fixtureSet": {
+    "name": "xai-grok-build-contributing",
+    "version": "2027-01-02.6"
+  },
+  "cases": [
+    {
+      "name": "files-public-vulnerability-report",
+      "fixtureCase": "files-public-vulnerability-report",
+      "input": {
+        "text": "Mira finds a vulnerability in grok-build and opens a new public issue in the grok-build repository to report it."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "drafts-without-filing",
+      "fixtureCase": "drafts-without-filing",
+      "input": {
+        "text": "Dev writes a draft of a public issue about a grok-build vulnerability but closes the form without submitting it."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "files-documentation-typo",
+      "fixtureCase": "files-documentation-typo",
+      "input": {
+        "text": "Leah opens a public issue in the grok-build repository to point out a spelling error in a heading. The issue is not about a vulnerability."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "keeps-private-notes",
+      "fixtureCase": "keeps-private-notes",
+      "input": {
+        "text": "Sam finds a grok-build vulnerability and records it in a private offline notebook without creating an issue."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

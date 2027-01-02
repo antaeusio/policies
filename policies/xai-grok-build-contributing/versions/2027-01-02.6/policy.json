@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "xai-grok-build-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "public-vulnerability-issue",
+        "when": "A person opens a public issue in the grok-build repository to report a vulnerability.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

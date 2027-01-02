@@ -296,6 +296,10 @@
     {
       "source_id": "target-strelka-contributing",
       "version_id": "2027-01-02.5"
+    },
+    {
+      "source_id": "xai-grok-build-contributing",
+      "version_id": "2027-01-02.6"
     }
   ]
 }

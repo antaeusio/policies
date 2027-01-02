@@ -1274,6 +1274,20 @@
         "result": "readable"
       },
       "scope_notes": "Covers the field structure of event data written by contributors to Strelka scanners."
+    },
+    {
+      "id": "xai-grok-build-contributing",
+      "organization": "SpaceXAI",
+      "title": "Opening a Public Issue to Report a Vulnerability",
+      "url": "https://raw.githubusercontent.com/xai-org/grok-build/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-02",
+        "result": "readable"
+      },
+      "scope_notes": "Covers the creation of public issues in the grok-build repository to report vulnerabilities."
     }
   ],
   "versions": [
@@ -2649,6 +2663,23 @@
         "fixtures.json": "sha256:e8ccba7cf2de053648ecab6904be7d26cbb81eddb6f7ccba6036601a62051bb2",
         "policy.json": "sha256:b5f96dad6333bc60bf06c6403e677b7388de60cc97d07cb0614fac4979f3c56a",
         "provenance.json": "sha256:d8b95cca16a9f2bd4f1cb9f99ad40820f6789572e127d86603fbd04046d8b74a"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "xai-grok-build-contributing",
+      "version_id": "2027-01-02.6",
+      "policy_digest": "sha256:0e5642468d54c9dadcc46f79ef1ff16bc088c444e5aec4293596719017fa29c0",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:474d213bf5ca94664c8dd3e0671351331339f6b29c9614b21915b018411b87ae",
+        "cases.json": "sha256:e798f97a19b8e1d04dba2fbe9e866dd3db54b8210a4a528790ace29e5d6a16de",
+        "coverage.json": "sha256:1d930764af43ad943a0934e8543f6b2c4bf82c6fd07ac9312ae2f982105b65ae",
+        "fixtures.json": "sha256:0b675a665d592d9186d5ca54150d176ef3216b3ecf29d42959355a7ce271b6a8",
+        "policy.json": "sha256:2bff24d057a2a7d4e6df6c063155fa3f2fceaada7ca5ef02c5d70167a25d52ac",
+        "provenance.json": "sha256:68d471007b1c703403d57f5951e2e3936f3dcb8017aef440ab19ec192a32a8e1"
       },
       "cli_version": "0.7.0",
       "case_count": 4,
