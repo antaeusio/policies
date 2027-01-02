@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "smartsheet-smartsheet-python-sdk-contributing",
+  "version_id": "2027-01-02.12",
+  "policy_digest": "sha256:549746fabbc4fbc7426f8568bbd33e4dfc2c5ac317b9ef11e70390633f92f944",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "documentation-without-issue",
+      "status": "converted",
+      "rule_ids": [
+        "documentation-without-issue"
+      ],
+      "reason": "Starting a documentation contribution without an issue: The issue-first requirement applies at the outset of a documentation improvement, so opening a pull request is not necessary for this rule to apply."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover work on other projects, activity that does not start a documentation improvement contribution, or contributions that begin with a GitHub issue."
+    }
+  ],
+  "case_clauses": {
+    "edits-before-issue": [
+      "documentation-without-issue"
+    ],
+    "issue-before-edits": [
+      "outside-selected-scope"
+    ],
+    "different-sdk": [
+      "outside-selected-scope"
+    ],
+    "usage-question-only": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover work on other projects, activity that does not start a documentation improvement contribution, or contributions that begin with a GitHub issue.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

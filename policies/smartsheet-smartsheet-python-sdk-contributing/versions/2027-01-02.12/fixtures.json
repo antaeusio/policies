@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "smartsheet-smartsheet-python-sdk-contributing",
+    "version": "2027-01-02.12"
+  },
+  "cases": [
+    {
+      "name": "edits-before-issue",
+      "policyName": "smartsheet-smartsheet-python-sdk-contributing",
+      "policyDigest": "sha256:549746fabbc4fbc7426f8568bbd33e4dfc2c5ac317b9ef11e70390633f92f944",
+      "inputDigest": "sha256:62bff7c797702a72d3374212080bb0188afaed54306e5cc4c1aec0a0b3103667",
+      "ruleResults": [
+        {
+          "ruleId": "documentation-without-issue",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "issue-before-edits",
+      "policyName": "smartsheet-smartsheet-python-sdk-contributing",
+      "policyDigest": "sha256:549746fabbc4fbc7426f8568bbd33e4dfc2c5ac317b9ef11e70390633f92f944",
+      "inputDigest": "sha256:3342a3ff9b302ca9db433771641b3786bd6f75e5c01b3d81f9888d655a28de53",
+      "ruleResults": [
+        {
+          "ruleId": "documentation-without-issue",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "different-sdk",
+      "policyName": "smartsheet-smartsheet-python-sdk-contributing",
+      "policyDigest": "sha256:549746fabbc4fbc7426f8568bbd33e4dfc2c5ac317b9ef11e70390633f92f944",
+      "inputDigest": "sha256:3b2415564eda0cb655a0629fb17dca08459244e2c86d27e9daf614112e6326bb",
+      "ruleResults": [
+        {
+          "ruleId": "documentation-without-issue",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "usage-question-only",
+      "policyName": "smartsheet-smartsheet-python-sdk-contributing",
+      "policyDigest": "sha256:549746fabbc4fbc7426f8568bbd33e4dfc2c5ac317b9ef11e70390633f92f944",
+      "inputDigest": "sha256:62c6b0f6ba57975dbd14c49df53075d7346a3981e55eb0456667148f161d66e8",
+      "ruleResults": [
+        {
+          "ruleId": "documentation-without-issue",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

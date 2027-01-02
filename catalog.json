@@ -1330,6 +1330,20 @@
         "result": "readable"
       },
       "scope_notes": "Deletion of the Buildkite CLI release tag during normal recovery of a partial release."
+    },
+    {
+      "id": "smartsheet-smartsheet-python-sdk-contributing",
+      "organization": "Smartsheet Python SDK Team",
+      "title": "Starting a Smartsheet Python SDK documentation contribution without a GitHub issue",
+      "url": "https://raw.githubusercontent.com/smartsheet/smartsheet-python-sdk/mainline/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-02",
+        "result": "readable"
+      },
+      "scope_notes": "Applies when a contributor starts a documentation improvement for the Smartsheet Python SDK."
     }
   ],
   "versions": [
@@ -2773,6 +2787,23 @@
         "fixtures.json": "sha256:6893ab052fd7eb0a1ee8023dded4bdfb66b1ddbfbad644a3d8325bf4efc89655",
         "policy.json": "sha256:aaf07b778c4cacc82b07852b67c5be413adb16d30efef5179154997be5e7c607",
         "provenance.json": "sha256:c2a627601dcad46dcc717b9cd394769a62d6fb39ccd3496f7bbe4d6da52fcb6c"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "smartsheet-smartsheet-python-sdk-contributing",
+      "version_id": "2027-01-02.12",
+      "policy_digest": "sha256:549746fabbc4fbc7426f8568bbd33e4dfc2c5ac317b9ef11e70390633f92f944",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:68bccbd3a5156ace53251a8274d68e0d9aa851ca5eae2bb69656a602b94dab9b",
+        "cases.json": "sha256:6a234beea6b5c0e6ec70d74e180cbceaee6054da4568d651f5f9372209a5dde5",
+        "coverage.json": "sha256:1d18ac25614afcdcba1dfb1c0edd62828ebe213996baeb5bc169e2e8b427aeb5",
+        "fixtures.json": "sha256:24974c867eebc41b714551a259d25f7222565b21237864b27bb28359e960cb62",
+        "policy.json": "sha256:35df244d708e20a8685b6fde59e9a26923bd58d6903716571f132eabe999086f",
+        "provenance.json": "sha256:a6a15166e414283cfa7384fadf30f81ae4ac69fb21d3247f44ec48d2c978c740"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

@@ -312,6 +312,10 @@
     {
       "source_id": "buildkite-cli-contributing",
       "version_id": "2027-01-02.11"
+    },
+    {
+      "source_id": "smartsheet-smartsheet-python-sdk-contributing",
+      "version_id": "2027-01-02.12"
     }
   ]
 }

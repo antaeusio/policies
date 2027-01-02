@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "smartsheet-smartsheet-python-sdk-contributing",
+  "version_id": "2027-01-02.12",
+  "policy_digest": "sha256:549746fabbc4fbc7426f8568bbd33e4dfc2c5ac317b9ef11e70390633f92f944",
+  "source_url": "https://raw.githubusercontent.com/smartsheet/smartsheet-python-sdk/mainline/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/smartsheet/smartsheet-python-sdk/mainline/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-02T11:10:40.786Z",
+  "source_effective_date": null,
+  "response_sha256": "2ef5c16e6e4c689e74d3de80f49c4c9c7b16b3e087b247f5cc7ede63fc0ee495",
+  "extracted_text_sha256": "2ef5c16e6e4c689e74d3de80f49c4c9c7b16b3e087b247f5cc7ede63fc0ee495",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Applies when a contributor starts a documentation improvement for the Smartsheet Python SDK.",
+  "semantic_evaluation": "not_evaluated"
+}

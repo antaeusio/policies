@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "smartsheet-smartsheet-python-sdk-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "documentation-without-issue",
+        "when": "A contributor begins a documentation improvement contribution to the Smartsheet Python SDK before any GitHub issue exists for that contribution.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

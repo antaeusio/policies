@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "smartsheet-smartsheet-python-sdk-contributing",
+    "version": "2027-01-02.12"
+  },
+  "policy": {
+    "name": "smartsheet-smartsheet-python-sdk-contributing",
+    "digest": "sha256:549746fabbc4fbc7426f8568bbd33e4dfc2c5ac317b9ef11e70390633f92f944"
+  },
+  "fixtureSet": {
+    "name": "smartsheet-smartsheet-python-sdk-contributing",
+    "version": "2027-01-02.12"
+  },
+  "cases": [
+    {
+      "name": "edits-before-issue",
+      "fixtureCase": "edits-before-issue",
+      "input": {
+        "text": "Maya starts a Smartsheet Python SDK contribution by revising its installation guide. No GitHub issue exists for that documentation improvement when she starts."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "issue-before-edits",
+      "fixtureCase": "issue-before-edits",
+      "input": {
+        "text": "Noah opens a GitHub issue for a Smartsheet Python SDK quickstart correction before starting any work on the contribution, then edits the quickstart."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "different-sdk",
+      "fixtureCase": "different-sdk",
+      "input": {
+        "text": "Priya starts revising the quickstart for a fictional Lantern Python SDK without a GitHub issue. Her contribution is not to the Smartsheet Python SDK."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "usage-question-only",
+      "fixtureCase": "usage-question-only",
+      "input": {
+        "text": "Luis asks a colleague how to use a Smartsheet Python SDK example. He does not begin a documentation improvement or any other contribution."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
