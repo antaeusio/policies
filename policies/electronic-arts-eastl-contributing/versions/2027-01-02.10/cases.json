@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "electronic-arts-eastl-contributing",
+    "version": "2027-01-02.10"
+  },
+  "policy": {
+    "name": "electronic-arts-eastl-contributing",
+    "digest": "sha256:6a4f70d67611b0b87589dd9c80b6b49cddb8d2b9660695d523fc85c9c932d76a"
+  },
+  "fixtureSet": {
+    "name": "electronic-arts-eastl-contributing",
+    "version": "2027-01-02.10"
+  },
+  "cases": [
+    {
+      "name": "signed-but-not-on-file",
+      "fixtureCase": "signed-but-not-on-file",
+      "input": {
+        "text": "Mira submits an EASTL code contribution as a GitHub pull request. She is the sole contributor and has signed the CLA, but EA does not yet have her signed CLA on file."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "preparing-a-local-patch",
+      "fixtureCase": "preparing-a-local-patch",
+      "input": {
+        "text": "Omar writes a patch for EASTL on his laptop. He has not contributed it to EASTL, and EA does not have a signed CLA from him on file."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unrelated-project",
+      "fixtureCase": "unrelated-project",
+      "input": {
+        "text": "Ren contributes code to an unrelated open-source project, not to EASTL. EA does not have a signed CLA from Ren on file."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "all-signatures-on-file",
+      "fixtureCase": "all-signatures-on-file",
+      "input": {
+        "text": "Inez and Jules submit a joint EASTL code contribution as a GitHub pull request after EA has their CLA signatures on file. Both contributors signed the CLA."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

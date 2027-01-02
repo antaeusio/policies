@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "electronic-arts-eastl-contributing",
+  "version_id": "2027-01-02.10",
+  "policy_digest": "sha256:6a4f70d67611b0b87589dd9c80b6b49cddb8d2b9660695d523fc85c9c932d76a",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "contributing-without-cla-on-file",
+      "status": "converted",
+      "rule_ids": [
+        "contributing-without-cla-on-file"
+      ],
+      "reason": "Contributing before the signed CLA is on file: Signing alone does not meet the prerequisite. EA must already have the agreement bearing every contributor’s signature when the contribution is made."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "Does not cover work that has not been contributed, contributions to other projects, or EASTL contributions for which EA already has a CLA on file signed by each contributor."
+    }
+  ],
+  "case_clauses": {
+    "signed-but-not-on-file": [
+      "contributing-without-cla-on-file"
+    ],
+    "preparing-a-local-patch": [
+      "outside-selected-scope"
+    ],
+    "unrelated-project": [
+      "outside-selected-scope"
+    ],
+    "all-signatures-on-file": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "Does not cover work that has not been contributed, contributions to other projects, or EASTL contributions for which EA already has a CLA on file signed by each contributor.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

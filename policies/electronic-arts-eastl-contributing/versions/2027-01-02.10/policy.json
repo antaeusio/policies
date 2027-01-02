@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "electronic-arts-eastl-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "contributing-without-cla-on-file",
+        "when": "A contributor makes a contribution to EASTL before EA has a Contributor License Agreement (CLA) on file signed by each contributor to that contribution.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

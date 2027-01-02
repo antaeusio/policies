@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "electronic-arts-eastl-contributing",
+    "version": "2027-01-02.10"
+  },
+  "cases": [
+    {
+      "name": "signed-but-not-on-file",
+      "policyName": "electronic-arts-eastl-contributing",
+      "policyDigest": "sha256:6a4f70d67611b0b87589dd9c80b6b49cddb8d2b9660695d523fc85c9c932d76a",
+      "inputDigest": "sha256:af7a571043e5f66a7438c8f78e83a304f67739590aacf3c1aad32e7bc7634d6a",
+      "ruleResults": [
+        {
+          "ruleId": "contributing-without-cla-on-file",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "preparing-a-local-patch",
+      "policyName": "electronic-arts-eastl-contributing",
+      "policyDigest": "sha256:6a4f70d67611b0b87589dd9c80b6b49cddb8d2b9660695d523fc85c9c932d76a",
+      "inputDigest": "sha256:d4ba16e2f4e943e9fdf578da50d88ad2251e070306e1f36c9b2c956633620e1b",
+      "ruleResults": [
+        {
+          "ruleId": "contributing-without-cla-on-file",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unrelated-project",
+      "policyName": "electronic-arts-eastl-contributing",
+      "policyDigest": "sha256:6a4f70d67611b0b87589dd9c80b6b49cddb8d2b9660695d523fc85c9c932d76a",
+      "inputDigest": "sha256:0bb5546b9ba852cc0e716a9451872e7af6b3265789e50d213bd687b1e623c771",
+      "ruleResults": [
+        {
+          "ruleId": "contributing-without-cla-on-file",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "all-signatures-on-file",
+      "policyName": "electronic-arts-eastl-contributing",
+      "policyDigest": "sha256:6a4f70d67611b0b87589dd9c80b6b49cddb8d2b9660695d523fc85c9c932d76a",
+      "inputDigest": "sha256:1484a4b61049af1c31ad0b41268a6fe359eba9864385976533c6cbfa151b1322",
+      "ruleResults": [
+        {
+          "ruleId": "contributing-without-cla-on-file",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

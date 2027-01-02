@@ -1302,6 +1302,20 @@
         "result": "readable"
       },
       "scope_notes": "Public issue filings by contributors reporting vulnerabilities to the bumblebee project."
+    },
+    {
+      "id": "electronic-arts-eastl-contributing",
+      "organization": "Electronic Arts (EA)",
+      "title": "EASTL contributions before the signed CLA is on file",
+      "url": "https://raw.githubusercontent.com/electronicarts/EASTL/master/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-02",
+        "result": "readable"
+      },
+      "scope_notes": "Covers whether EA has the required signed CLA on file before a contribution is made to EASTL."
     }
   ],
   "versions": [
@@ -2711,6 +2725,23 @@
         "fixtures.json": "sha256:2529f3ac3be6ed97dc0522ef0b94d75d7e25e3eb15c6e54daea621a6903581d4",
         "policy.json": "sha256:3d2f672a8e3425ae948e686e706cac3457113a3ec27032bf967412f2a82f396f",
         "provenance.json": "sha256:e0fddbc1dea653a44e59a6a32d98c201a1edd287bc1ff8467f5f976f0541bdf9"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "electronic-arts-eastl-contributing",
+      "version_id": "2027-01-02.10",
+      "policy_digest": "sha256:6a4f70d67611b0b87589dd9c80b6b49cddb8d2b9660695d523fc85c9c932d76a",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:be1245b00b9e5821f9c3ebbe71c4d3b23e34423fb157dca6900708327ea93958",
+        "cases.json": "sha256:82b8d12c8e12bc837e30cb406d7a145a3b358250526f70ce837c7d5d6ce3a4ba",
+        "coverage.json": "sha256:3e483b4df6e7579d2ee7d0f4bf368147199a87c1bc84983865276c2db7cfa6f4",
+        "fixtures.json": "sha256:1a6061e1a8cafd3c9a9acd7d88874a860e777fb44cc17fec94a00718695c3b93",
+        "policy.json": "sha256:fe113a2d4d16b120564e16daba525d313ca70f26bc69d6025500aaa6af1dd064",
+        "provenance.json": "sha256:f394fea2324d67336f675f1e1213a3c3e89d1b48cc403a6005b7175b72c40572"
       },
       "cli_version": "0.7.0",
       "case_count": 4,
