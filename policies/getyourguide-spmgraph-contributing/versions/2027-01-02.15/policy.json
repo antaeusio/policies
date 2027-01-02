@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "getyourguide-spmgraph-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "commit-local-debug-working-directory",
+        "when": "A spmgraph contributor commits to the spmgraph repository an edit that sets a custom working directory in the shared spmgraph xcscheme for local development in Xcode with the debugger attached.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

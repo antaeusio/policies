@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "getyourguide-spmgraph-contributing",
+  "version_id": "2027-01-02.15",
+  "policy_digest": "sha256:7be967c9f851eb2493c1e16038afffd203ac4fc5e3087f5a58230efad7f32fff",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "commit-local-debug-working-directory",
+      "status": "converted",
+      "rule_ids": [
+        "commit-local-debug-working-directory"
+      ],
+      "reason": "Committing a local debugger working-directory edit: The custom directory is a local setup change. The prohibition applies when a contributor includes that edit in a commit, not when they configure it for their own debugging session."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover uncommitted working-directory edits or commits that do not include the specified edit to the shared spmgraph xcscheme."
+    }
+  ],
+  "case_clauses": {
+    "debug-directory-committed": [
+      "commit-local-debug-working-directory"
+    ],
+    "debug-directory-staged-only": [
+      "outside-selected-scope"
+    ],
+    "cli-fix-committed": [
+      "outside-selected-scope"
+    ],
+    "unrelated-project-scheme": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover uncommitted working-directory edits or commits that do not include the specified edit to the shared spmgraph xcscheme.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

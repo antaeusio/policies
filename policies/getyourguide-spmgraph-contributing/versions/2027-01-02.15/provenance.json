@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "getyourguide-spmgraph-contributing",
+  "version_id": "2027-01-02.15",
+  "policy_digest": "sha256:7be967c9f851eb2493c1e16038afffd203ac4fc5e3087f5a58230efad7f32fff",
+  "source_url": "https://raw.githubusercontent.com/getyourguide/spmgraph/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/getyourguide/spmgraph/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-02T14:10:40.578Z",
+  "source_effective_date": null,
+  "response_sha256": "31ff5d823d6fe812de7340dac3f0538a847e973fb1e92058497a8fc6c541f9d5",
+  "extracted_text_sha256": "31ff5d823d6fe812de7340dac3f0538a847e973fb1e92058497a8fc6c541f9d5",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Commits by spmgraph contributors that include a custom working-directory edit to the shared spmgraph xcscheme for local Xcode debugging.",
+  "semantic_evaluation": "not_evaluated"
+}

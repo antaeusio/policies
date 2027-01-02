@@ -1372,6 +1372,20 @@
         "result": "readable"
       },
       "scope_notes": "Opening pull requests that add new features against Frogbot’s V2 maintenance branch."
+    },
+    {
+      "id": "getyourguide-spmgraph-contributing",
+      "organization": "GetYourGuide",
+      "title": "Committing a custom working directory for local spmgraph debugging",
+      "url": "https://raw.githubusercontent.com/getyourguide/spmgraph/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-02",
+        "result": "readable"
+      },
+      "scope_notes": "Commits by spmgraph contributors that include a custom working-directory edit to the shared spmgraph xcscheme for local Xcode debugging."
     }
   ],
   "versions": [
@@ -2866,6 +2880,23 @@
         "fixtures.json": "sha256:82370542613eacf5558e3ada2c793dd10bad03a1a85ef0739c929962cb43bab8",
         "policy.json": "sha256:aae408c4c2bb43f18c6bcc5f7c886e036820c1ee1eff449e1a5c217e4b49755d",
         "provenance.json": "sha256:155fd5aa4d0499aabd9adaa0dfdca397cc67d53d8af5b9a3a07b0bc8992272d4"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "getyourguide-spmgraph-contributing",
+      "version_id": "2027-01-02.15",
+      "policy_digest": "sha256:7be967c9f851eb2493c1e16038afffd203ac4fc5e3087f5a58230efad7f32fff",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:132c5ad420ea33fa79cbd50843142e068b049981422031ab5a081251edeb2ddf",
+        "cases.json": "sha256:3cc3dacaa661e81afe006e77c3cc14de8b1e1481732e58c82c55fc5ca78d2af3",
+        "coverage.json": "sha256:e5e5dc643c08ebfa4611a145a98ec5af738be6d7ff33d07755b20384fe0e1748",
+        "fixtures.json": "sha256:aa401b9492dae2fc789ac491fb093b83bcb34bcb6d4c7b71dc5dfcbacb13484a",
+        "policy.json": "sha256:cd4ac5fe13121f2957c4614b8933426b115c369ff6491cdc46bfb9d0e8fefedf",
+        "provenance.json": "sha256:d0f750f4194a38e5b3539a51e5aec13b60fd361e81f4d301c748400fdba08932"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

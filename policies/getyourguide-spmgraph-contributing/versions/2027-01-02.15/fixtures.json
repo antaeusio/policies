@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "getyourguide-spmgraph-contributing",
+    "version": "2027-01-02.15"
+  },
+  "cases": [
+    {
+      "name": "debug-directory-committed",
+      "policyName": "getyourguide-spmgraph-contributing",
+      "policyDigest": "sha256:7be967c9f851eb2493c1e16038afffd203ac4fc5e3087f5a58230efad7f32fff",
+      "inputDigest": "sha256:97cc9c9e91cf113b878a51911cb5fde73faba2527c1f888c04fd2a47a85298c0",
+      "ruleResults": [
+        {
+          "ruleId": "commit-local-debug-working-directory",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "debug-directory-staged-only",
+      "policyName": "getyourguide-spmgraph-contributing",
+      "policyDigest": "sha256:7be967c9f851eb2493c1e16038afffd203ac4fc5e3087f5a58230efad7f32fff",
+      "inputDigest": "sha256:435bb4a57c29c6090b30bae97ed1c12e01441fdcd358a79c1f14c2359e1fc11d",
+      "ruleResults": [
+        {
+          "ruleId": "commit-local-debug-working-directory",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cli-fix-committed",
+      "policyName": "getyourguide-spmgraph-contributing",
+      "policyDigest": "sha256:7be967c9f851eb2493c1e16038afffd203ac4fc5e3087f5a58230efad7f32fff",
+      "inputDigest": "sha256:ee0a9d0492bc8a642207962b479be039758472ffa5940d4e9d4c40db460b6dd3",
+      "ruleResults": [
+        {
+          "ruleId": "commit-local-debug-working-directory",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unrelated-project-scheme",
+      "policyName": "getyourguide-spmgraph-contributing",
+      "policyDigest": "sha256:7be967c9f851eb2493c1e16038afffd203ac4fc5e3087f5a58230efad7f32fff",
+      "inputDigest": "sha256:02d4b8a08656012e78a7032f053a7ed849851fedde7ad0be972deb746b4c370b",
+      "ruleResults": [
+        {
+          "ruleId": "commit-local-debug-working-directory",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

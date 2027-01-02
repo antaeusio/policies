@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "getyourguide-spmgraph-contributing",
+    "version": "2027-01-02.15"
+  },
+  "policy": {
+    "name": "getyourguide-spmgraph-contributing",
+    "digest": "sha256:7be967c9f851eb2493c1e16038afffd203ac4fc5e3087f5a58230efad7f32fff"
+  },
+  "fixtureSet": {
+    "name": "getyourguide-spmgraph-contributing",
+    "version": "2027-01-02.15"
+  },
+  "cases": [
+    {
+      "name": "debug-directory-committed",
+      "fixtureCase": "debug-directory-committed",
+      "input": {
+        "text": "While developing spmgraph locally in Xcode with the debugger attached, Mira sets a custom working directory in the shared spmgraph xcscheme and commits that change to the spmgraph repository."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "debug-directory-staged-only",
+      "fixtureCase": "debug-directory-staged-only",
+      "input": {
+        "text": "While debugging spmgraph locally in Xcode, Dev sets a custom working directory in the shared spmgraph xcscheme and stages the edit, but unstages it before making any commit."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "cli-fix-committed",
+      "fixtureCase": "cli-fix-committed",
+      "input": {
+        "text": "After testing spmgraph locally through its CLI, Jules commits a Swift source file that fixes command output. The commit does not change the shared spmgraph xcscheme."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "unrelated-project-scheme",
+      "fixtureCase": "unrelated-project-scheme",
+      "input": {
+        "text": "Nora sets a custom working directory in the shared Xcode scheme of her unrelated recipe app for local debugging and commits it to that app's repository. She makes no change to spmgraph."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
