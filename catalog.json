@@ -1288,6 +1288,20 @@
         "result": "readable"
       },
       "scope_notes": "Covers the creation of public issues in the grok-build repository to report vulnerabilities."
+    },
+    {
+      "id": "perplexity-bumblebee-contributing",
+      "organization": "bumblebee project",
+      "title": "Public issue filing for bumblebee vulnerabilities",
+      "url": "https://raw.githubusercontent.com/perplexityai/bumblebee/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-02",
+        "result": "readable"
+      },
+      "scope_notes": "Public issue filings by contributors reporting vulnerabilities to the bumblebee project."
     }
   ],
   "versions": [
@@ -2680,6 +2694,23 @@
         "fixtures.json": "sha256:0b675a665d592d9186d5ca54150d176ef3216b3ecf29d42959355a7ce271b6a8",
         "policy.json": "sha256:2bff24d057a2a7d4e6df6c063155fa3f2fceaada7ca5ef02c5d70167a25d52ac",
         "provenance.json": "sha256:68d471007b1c703403d57f5951e2e3936f3dcb8017aef440ab19ec192a32a8e1"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "perplexity-bumblebee-contributing",
+      "version_id": "2027-01-02.9",
+      "policy_digest": "sha256:6b04583c73d2c9c9a0283abd9293fb39afd45331fa7e9df612b1c11b85c0b12a",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:171832b37ab3ae7e5dbd2dffa1563f1bd8b0baee67dd4a02fe254c4f0e7cf069",
+        "cases.json": "sha256:94505a0d99a6021be3a735e8d9650f190fd2603fbb88fb911f79232d1779dab5",
+        "coverage.json": "sha256:1b7f3261a3627e9931c4afd576666a9ab39b083bf696257c5b87aa2e14b59030",
+        "fixtures.json": "sha256:2529f3ac3be6ed97dc0522ef0b94d75d7e25e3eb15c6e54daea621a6903581d4",
+        "policy.json": "sha256:3d2f672a8e3425ae948e686e706cac3457113a3ec27032bf967412f2a82f396f",
+        "provenance.json": "sha256:e0fddbc1dea653a44e59a6a32d98c201a1edd287bc1ff8467f5f976f0541bdf9"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

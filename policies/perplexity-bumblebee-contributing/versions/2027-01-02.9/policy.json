@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "perplexity-bumblebee-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "public-vulnerability-issue",
+        "when": "A contributor files an issue that is publicly visible in the bumblebee project to report a vulnerability.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "perplexity-bumblebee-contributing",
+  "version_id": "2027-01-02.9",
+  "policy_digest": "sha256:6b04583c73d2c9c9a0283abd9293fb39afd45331fa7e9df612b1c11b85c0b12a",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "public-vulnerability-issue",
+      "status": "converted",
+      "rule_ids": [
+        "public-vulnerability-issue"
+      ],
+      "reason": "Public vulnerability issue filing: The prohibition applies at filing, when the report is submitted as a public project issue. Drafting a report or communicating privately does not trigger this rule."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover unfiled drafts, private messages, or public issues about matters other than vulnerabilities."
+    }
+  ],
+  "case_clauses": {
+    "filed-public-vulnerability-issue": [
+      "public-vulnerability-issue"
+    ],
+    "unsubmitted-issue-draft": [
+      "outside-selected-scope"
+    ],
+    "private-vulnerability-message": [
+      "outside-selected-scope"
+    ],
+    "public-documentation-typo-issue": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover unfiled drafts, private messages, or public issues about matters other than vulnerabilities.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

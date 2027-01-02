@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "perplexity-bumblebee-contributing",
+    "version": "2027-01-02.9"
+  },
+  "cases": [
+    {
+      "name": "filed-public-vulnerability-issue",
+      "policyName": "perplexity-bumblebee-contributing",
+      "policyDigest": "sha256:6b04583c73d2c9c9a0283abd9293fb39afd45331fa7e9df612b1c11b85c0b12a",
+      "inputDigest": "sha256:1bc5c7e9559bb70341fe210a276902472f5d0d692cf9eadfc0196b04ddf618af",
+      "ruleResults": [
+        {
+          "ruleId": "public-vulnerability-issue",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unsubmitted-issue-draft",
+      "policyName": "perplexity-bumblebee-contributing",
+      "policyDigest": "sha256:6b04583c73d2c9c9a0283abd9293fb39afd45331fa7e9df612b1c11b85c0b12a",
+      "inputDigest": "sha256:9c424b0b587bd251095855437ced948d864b6a733e4c415894a31bc3440d161e",
+      "ruleResults": [
+        {
+          "ruleId": "public-vulnerability-issue",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "private-vulnerability-message",
+      "policyName": "perplexity-bumblebee-contributing",
+      "policyDigest": "sha256:6b04583c73d2c9c9a0283abd9293fb39afd45331fa7e9df612b1c11b85c0b12a",
+      "inputDigest": "sha256:913e016b2a29d939cd15220b6adae442ecb40523e767077356a29aa560c9f2eb",
+      "ruleResults": [
+        {
+          "ruleId": "public-vulnerability-issue",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "public-documentation-typo-issue",
+      "policyName": "perplexity-bumblebee-contributing",
+      "policyDigest": "sha256:6b04583c73d2c9c9a0283abd9293fb39afd45331fa7e9df612b1c11b85c0b12a",
+      "inputDigest": "sha256:809ceff2d05b1965fb885944d949a241759f0f733e2756026d9a1eb89bc85700",
+      "ruleResults": [
+        {
+          "ruleId": "public-vulnerability-issue",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

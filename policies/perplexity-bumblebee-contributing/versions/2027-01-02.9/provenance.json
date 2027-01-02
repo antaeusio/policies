@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "perplexity-bumblebee-contributing",
+  "version_id": "2027-01-02.9",
+  "policy_digest": "sha256:6b04583c73d2c9c9a0283abd9293fb39afd45331fa7e9df612b1c11b85c0b12a",
+  "source_url": "https://raw.githubusercontent.com/perplexityai/bumblebee/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/perplexityai/bumblebee/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-02T08:10:40.511Z",
+  "source_effective_date": null,
+  "response_sha256": "67075dd0cd070279d65e1adfbf568c9a4c29874e7aed40853e1462e0a9b087b1",
+  "extracted_text_sha256": "67075dd0cd070279d65e1adfbf568c9a4c29874e7aed40853e1462e0a9b087b1",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Public issue filings by contributors reporting vulnerabilities to the bumblebee project.",
+  "semantic_evaluation": "not_evaluated"
+}

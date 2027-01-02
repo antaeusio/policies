@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "perplexity-bumblebee-contributing",
+    "version": "2027-01-02.9"
+  },
+  "policy": {
+    "name": "perplexity-bumblebee-contributing",
+    "digest": "sha256:6b04583c73d2c9c9a0283abd9293fb39afd45331fa7e9df612b1c11b85c0b12a"
+  },
+  "fixtureSet": {
+    "name": "perplexity-bumblebee-contributing",
+    "version": "2027-01-02.9"
+  },
+  "cases": [
+    {
+      "name": "filed-public-vulnerability-issue",
+      "fixtureCase": "filed-public-vulnerability-issue",
+      "input": {
+        "text": "A contributor files a publicly visible issue in the bumblebee repository to report a vulnerability in bumblebee."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "unsubmitted-issue-draft",
+      "fixtureCase": "unsubmitted-issue-draft",
+      "input": {
+        "text": "A contributor drafts a public bumblebee issue about a vulnerability in bumblebee but never files it."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "private-vulnerability-message",
+      "fixtureCase": "private-vulnerability-message",
+      "input": {
+        "text": "A contributor sends a private message to a bumblebee maintainer about a vulnerability in bumblebee and does not file a public issue."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "public-documentation-typo-issue",
+      "fixtureCase": "public-documentation-typo-issue",
+      "input": {
+        "text": "A contributor files a public bumblebee issue to report a spelling error in the README that has no security impact."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

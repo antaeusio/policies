@@ -300,6 +300,10 @@
     {
       "source_id": "xai-grok-build-contributing",
       "version_id": "2027-01-02.6"
+    },
+    {
+      "source_id": "perplexity-bumblebee-contributing",
+      "version_id": "2027-01-02.9"
     }
   ]
 }
