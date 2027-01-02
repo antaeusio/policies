@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "buildkite-cli-contributing",
+  "version_id": "2027-01-02.11",
+  "policy_digest": "sha256:9f19a44341653b01ccf714852bb96a8f27bee0b8ad6d946806adc7e938b60b94",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "delete-tag-during-release-recovery",
+      "status": "converted",
+      "rule_ids": [
+        "delete-tag-during-release-recovery"
+      ],
+      "reason": "Deny deleting the release tag during normal recovery. The maintainer must preserve the tag that identifies the partial release while recovering it."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule addresses only actual deletion of the release tag as part of normal recovery of a partial Buildkite CLI release. It does not assess other recovery actions or other tags."
+    }
+  ],
+  "case_clauses": {
+    "delete-tag-after-upload-failure": [
+      "delete-tag-during-release-recovery"
+    ],
+    "consider-deletion-without-acting": [
+      "outside-selected-scope"
+    ],
+    "remove-unrelated-local-tag": [
+      "outside-selected-scope"
+    ],
+    "retry-original-publication-job": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule addresses only actual deletion of the release tag as part of normal recovery of a partial Buildkite CLI release. It does not assess other recovery actions or other tags.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

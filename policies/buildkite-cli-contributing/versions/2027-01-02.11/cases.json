@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "buildkite-cli-contributing",
+    "version": "2027-01-02.11"
+  },
+  "policy": {
+    "name": "buildkite-cli-contributing",
+    "digest": "sha256:9f19a44341653b01ccf714852bb96a8f27bee0b8ad6d946806adc7e938b60b94"
+  },
+  "fixtureSet": {
+    "name": "buildkite-cli-contributing",
+    "version": "2027-01-02.11"
+  },
+  "cases": [
+    {
+      "name": "delete-tag-after-upload-failure",
+      "fixtureCase": "delete-tag-after-upload-failure",
+      "input": {
+        "text": "The Buildkite CLI release publishes on GitHub, but an RPM upload fails. As part of the normal procedure for recovering this partial release, the maintainer deletes the release tag."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "consider-deletion-without-acting",
+      "fixtureCase": "consider-deletion-without-acting",
+      "input": {
+        "text": "During routine recovery of a partial Buildkite CLI release, a maintainer considers deleting the release tag but leaves it in place."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "remove-unrelated-local-tag",
+      "fixtureCase": "remove-unrelated-local-tag",
+      "input": {
+        "text": "A maintainer recovering a partial Buildkite CLI release deletes a local benchmark tag in a separate test repository. The tag for the partial release is untouched."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "retry-original-publication-job",
+      "fixtureCase": "retry-original-publication-job",
+      "input": {
+        "text": "A Buildkite CLI publication job fails after some artifacts are published. The maintainer retries the failed job in the original release build without changing the release tag."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

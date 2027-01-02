@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "buildkite-cli-contributing",
+  "version_id": "2027-01-02.11",
+  "policy_digest": "sha256:9f19a44341653b01ccf714852bb96a8f27bee0b8ad6d946806adc7e938b60b94",
+  "source_url": "https://raw.githubusercontent.com/buildkite/cli/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/buildkite/cli/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-02T10:10:40.537Z",
+  "source_effective_date": null,
+  "response_sha256": "383d5ec5a3f43a9575bfb3086ffa0cd2d8a7e37b75819f1955d8d1171c979e02",
+  "extracted_text_sha256": "383d5ec5a3f43a9575bfb3086ffa0cd2d8a7e37b75819f1955d8d1171c979e02",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Deletion of the Buildkite CLI release tag during normal recovery of a partial release.",
+  "semantic_evaluation": "not_evaluated"
+}

@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "buildkite-cli-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "delete-tag-during-release-recovery",
+        "when": "A maintainer deletes the tag for a partial Buildkite CLI release as part of the normal recovery procedure for that release.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

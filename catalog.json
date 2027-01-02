@@ -1316,6 +1316,20 @@
         "result": "readable"
       },
       "scope_notes": "Covers whether EA has the required signed CLA on file before a contribution is made to EASTL."
+    },
+    {
+      "id": "buildkite-cli-contributing",
+      "organization": "Buildkite",
+      "title": "Deletion of a Buildkite CLI release tag during normal recovery",
+      "url": "https://raw.githubusercontent.com/buildkite/cli/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-02",
+        "result": "readable"
+      },
+      "scope_notes": "Deletion of the Buildkite CLI release tag during normal recovery of a partial release."
     }
   ],
   "versions": [
@@ -2742,6 +2756,23 @@
         "fixtures.json": "sha256:1a6061e1a8cafd3c9a9acd7d88874a860e777fb44cc17fec94a00718695c3b93",
         "policy.json": "sha256:fe113a2d4d16b120564e16daba525d313ca70f26bc69d6025500aaa6af1dd064",
         "provenance.json": "sha256:f394fea2324d67336f675f1e1213a3c3e89d1b48cc403a6005b7175b72c40572"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "buildkite-cli-contributing",
+      "version_id": "2027-01-02.11",
+      "policy_digest": "sha256:9f19a44341653b01ccf714852bb96a8f27bee0b8ad6d946806adc7e938b60b94",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:ec336bb344df055441c5501b1634f1afcabbd0c705cc4609cd8f9717eb18cfbe",
+        "cases.json": "sha256:f403127515ec621b69f5c0da05f7489edf68011d242fe26e28bbb75ca49b7cf9",
+        "coverage.json": "sha256:78cbeeec2803c67181f9aa452d0eb4e278c41931be4663c961e798151defc79e",
+        "fixtures.json": "sha256:6893ab052fd7eb0a1ee8023dded4bdfb66b1ddbfbad644a3d8325bf4efc89655",
+        "policy.json": "sha256:aaf07b778c4cacc82b07852b67c5be413adb16d30efef5179154997be5e7c607",
+        "provenance.json": "sha256:c2a627601dcad46dcc717b9cd394769a62d6fb39ccd3496f7bbe4d6da52fcb6c"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

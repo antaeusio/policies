@@ -308,6 +308,10 @@
     {
       "source_id": "electronic-arts-eastl-contributing",
       "version_id": "2027-01-02.10"
+    },
+    {
+      "source_id": "buildkite-cli-contributing",
+      "version_id": "2027-01-02.11"
     }
   ]
 }

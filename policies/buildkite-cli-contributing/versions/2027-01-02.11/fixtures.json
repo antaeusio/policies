@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "buildkite-cli-contributing",
+    "version": "2027-01-02.11"
+  },
+  "cases": [
+    {
+      "name": "delete-tag-after-upload-failure",
+      "policyName": "buildkite-cli-contributing",
+      "policyDigest": "sha256:9f19a44341653b01ccf714852bb96a8f27bee0b8ad6d946806adc7e938b60b94",
+      "inputDigest": "sha256:3bf6779f278ebd99fa945e7e7633144134e57c02062aaaae9b50be8b36741d62",
+      "ruleResults": [
+        {
+          "ruleId": "delete-tag-during-release-recovery",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "consider-deletion-without-acting",
+      "policyName": "buildkite-cli-contributing",
+      "policyDigest": "sha256:9f19a44341653b01ccf714852bb96a8f27bee0b8ad6d946806adc7e938b60b94",
+      "inputDigest": "sha256:d41cbeb02cc10db7367f1189d6ec490ba8d40090ac153bbe0aa3cb3c1be43fd4",
+      "ruleResults": [
+        {
+          "ruleId": "delete-tag-during-release-recovery",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "remove-unrelated-local-tag",
+      "policyName": "buildkite-cli-contributing",
+      "policyDigest": "sha256:9f19a44341653b01ccf714852bb96a8f27bee0b8ad6d946806adc7e938b60b94",
+      "inputDigest": "sha256:dadd206a85b2dc766780e5ec27129f9a7e19c64485759f1bd1105f23fba453d6",
+      "ruleResults": [
+        {
+          "ruleId": "delete-tag-during-release-recovery",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "retry-original-publication-job",
+      "policyName": "buildkite-cli-contributing",
+      "policyDigest": "sha256:9f19a44341653b01ccf714852bb96a8f27bee0b8ad6d946806adc7e938b60b94",
+      "inputDigest": "sha256:cb88d8ae07e202db4c6da687422366a0576a32ac62d3a5108f5023840c39e280",
+      "ruleResults": [
+        {
+          "ruleId": "delete-tag-during-release-recovery",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}
