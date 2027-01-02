@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "ubisoft-sharpmake-contributing",
+  "version_id": "2027-01-02.13",
+  "policy_digest": "sha256:22851800a8e11950f4af816132c2f7fe60e05e43e86f7f5f2131edbb004f26dd",
+  "source_url": "https://raw.githubusercontent.com/ubisoft/Sharpmake/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/ubisoft/Sharpmake/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-02T12:10:40.261Z",
+  "source_effective_date": null,
+  "response_sha256": "b961fca50977f24fe833f3a472209338f331746ec90514c7cdf6b2de8e6dfc03",
+  "extracted_text_sha256": "b961fca50977f24fe833f3a472209338f331746ec90514c7cdf6b2de8e6dfc03",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Acceptance decisions for Sharpmake merge requests that add support for a new platform.",
+  "semantic_evaluation": "not_evaluated"
+}

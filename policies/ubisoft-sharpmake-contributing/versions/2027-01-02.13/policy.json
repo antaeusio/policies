@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "ubisoft-sharpmake-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "deny-non-open-new-platform",
+        "when": "A merge request under consideration for acceptance into Sharpmake would add support for a new platform that is not completely open for development.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

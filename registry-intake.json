@@ -316,6 +316,10 @@
     {
       "source_id": "smartsheet-smartsheet-python-sdk-contributing",
       "version_id": "2027-01-02.12"
+    },
+    {
+      "source_id": "ubisoft-sharpmake-contributing",
+      "version_id": "2027-01-02.13"
     }
   ]
 }

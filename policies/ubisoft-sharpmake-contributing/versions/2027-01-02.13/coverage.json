@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "ubisoft-sharpmake-contributing",
+  "version_id": "2027-01-02.13",
+  "policy_digest": "sha256:22851800a8e11950f4af816132c2f7fe60e05e43e86f7f5f2131edbb004f26dd",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "deny-non-open-new-platform",
+      "status": "converted",
+      "rule_ids": [
+        "deny-non-open-new-platform"
+      ],
+      "reason": "Accepting support for a non-open new platform: The restriction applies to Sharpmake’s acceptance decision. Passing tests does not remove the requirement that the new platform be completely open for development."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover changes that add no new platform support or requests to add platforms that are completely open for development. Unspecified openness does not establish a match."
+    }
+  ],
+  "case_clauses": {
+    "restricted-new-platform": [
+      "deny-non-open-new-platform"
+    ],
+    "openness-not-established": [
+      "outside-selected-scope"
+    ],
+    "existing-platform-fix": [
+      "outside-selected-scope"
+    ],
+    "open-new-platform": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover changes that add no new platform support or requests to add platforms that are completely open for development. Unspecified openness does not establish a match.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

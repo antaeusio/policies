@@ -1344,6 +1344,20 @@
         "result": "readable"
       },
       "scope_notes": "Applies when a contributor starts a documentation improvement for the Smartsheet Python SDK."
+    },
+    {
+      "id": "ubisoft-sharpmake-contributing",
+      "organization": "Ubisoft",
+      "title": "Sharpmake merge requests for non-open new platforms",
+      "url": "https://raw.githubusercontent.com/ubisoft/Sharpmake/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-02",
+        "result": "readable"
+      },
+      "scope_notes": "Acceptance decisions for Sharpmake merge requests that add support for a new platform."
     }
   ],
   "versions": [
@@ -2804,6 +2818,23 @@
         "fixtures.json": "sha256:24974c867eebc41b714551a259d25f7222565b21237864b27bb28359e960cb62",
         "policy.json": "sha256:35df244d708e20a8685b6fde59e9a26923bd58d6903716571f132eabe999086f",
         "provenance.json": "sha256:a6a15166e414283cfa7384fadf30f81ae4ac69fb21d3247f44ec48d2c978c740"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "ubisoft-sharpmake-contributing",
+      "version_id": "2027-01-02.13",
+      "policy_digest": "sha256:22851800a8e11950f4af816132c2f7fe60e05e43e86f7f5f2131edbb004f26dd",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:6752796c4ac464b34a50c2e265dfc0701a2f7f22821b993a1a8f047ff8e71dc3",
+        "cases.json": "sha256:8328b9d168218dc42fd9e134f3f86a6646cf2e362a26d08cccb2fd6156e72efb",
+        "coverage.json": "sha256:57e4ac1c3a7e43dd3b34ac1af8810148c48aa0bf24cce1acb3d5e9c9ba553d11",
+        "fixtures.json": "sha256:4ceb16543b9a7aa6c9de9df1d3dec540d5f4118b90ebceac0e7214578668df6c",
+        "policy.json": "sha256:e0be09a934bc205df9b0fc3eb1e9e0b38bd9ab137e21dd7dd7a6850c9970b1a0",
+        "provenance.json": "sha256:ec89ea569fddc4146ed5ce02062b8579db0a17f5ba1ad4a1f41af6fe5f0c3f9e"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

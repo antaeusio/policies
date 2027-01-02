@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "ubisoft-sharpmake-contributing",
+    "version": "2027-01-02.13"
+  },
+  "cases": [
+    {
+      "name": "restricted-new-platform",
+      "policyName": "ubisoft-sharpmake-contributing",
+      "policyDigest": "sha256:22851800a8e11950f4af816132c2f7fe60e05e43e86f7f5f2131edbb004f26dd",
+      "inputDigest": "sha256:da70da825c1a8f41a44c571bff6095da50d080943cbaa808f5033583565ad04b",
+      "ruleResults": [
+        {
+          "ruleId": "deny-non-open-new-platform",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "openness-not-established",
+      "policyName": "ubisoft-sharpmake-contributing",
+      "policyDigest": "sha256:22851800a8e11950f4af816132c2f7fe60e05e43e86f7f5f2131edbb004f26dd",
+      "inputDigest": "sha256:cee41305baf11517e9fbe5ebec196f52032e8f0a4cead25e8d8282e538d181f6",
+      "ruleResults": [
+        {
+          "ruleId": "deny-non-open-new-platform",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "existing-platform-fix",
+      "policyName": "ubisoft-sharpmake-contributing",
+      "policyDigest": "sha256:22851800a8e11950f4af816132c2f7fe60e05e43e86f7f5f2131edbb004f26dd",
+      "inputDigest": "sha256:cdbbd26b38aba9aab039942beea409536a4346318482bd2646fc37ab37bc1e8b",
+      "ruleResults": [
+        {
+          "ruleId": "deny-non-open-new-platform",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "open-new-platform",
+      "policyName": "ubisoft-sharpmake-contributing",
+      "policyDigest": "sha256:22851800a8e11950f4af816132c2f7fe60e05e43e86f7f5f2131edbb004f26dd",
+      "inputDigest": "sha256:4205e8e545b1681dd2766c8da165f5425e0c6a1cfb9a88cc33e277f98d08efce",
+      "ruleResults": [
+        {
+          "ruleId": "deny-non-open-new-platform",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

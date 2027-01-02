@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "ubisoft-sharpmake-contributing",
+    "version": "2027-01-02.13"
+  },
+  "policy": {
+    "name": "ubisoft-sharpmake-contributing",
+    "digest": "sha256:22851800a8e11950f4af816132c2f7fe60e05e43e86f7f5f2131edbb004f26dd"
+  },
+  "fixtureSet": {
+    "name": "ubisoft-sharpmake-contributing",
+    "version": "2027-01-02.13"
+  },
+  "cases": [
+    {
+      "name": "restricted-new-platform",
+      "fixtureCase": "restricted-new-platform",
+      "input": {
+        "text": "A Sharpmake maintainer reviews a merge request that adds support for a new platform. Development for that platform requires a vendor NDA, so it is not completely open for development. All tests pass."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "openness-not-established",
+      "fixtureCase": "openness-not-established",
+      "input": {
+        "text": "A Sharpmake maintainer reviews a merge request that adds support for a new platform. All tests pass, but the available information does not establish whether the platform is completely open for development."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "existing-platform-fix",
+      "fixtureCase": "existing-platform-fix",
+      "input": {
+        "text": "A Sharpmake maintainer reviews a merge request that fixes project generation for an already supported platform without adding support for any new platform. All tests pass."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "open-new-platform",
+      "fixtureCase": "open-new-platform",
+      "input": {
+        "text": "A Sharpmake maintainer reviews a merge request that adds support for a new platform that is completely open for development and has no NDA requirement. All tests pass."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
