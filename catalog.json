@@ -1232,6 +1232,20 @@
         "result": "readable"
       },
       "scope_notes": "Opening pull requests in the Mistral Vibe repository by community members who are not maintainers."
+    },
+    {
+      "id": "asana-ruby-asana-conduct",
+      "organization": "Asana",
+      "title": "Insults in the ruby-asana project",
+      "url": "https://raw.githubusercontent.com/Asana/ruby-asana/master/CODE_OF_CONDUCT.md",
+      "category": "community",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-02",
+        "result": "readable"
+      },
+      "scope_notes": "Insults used by participants in the course of taking part in Asana’s ruby-asana project."
     }
   ],
   "versions": [
@@ -2556,6 +2570,23 @@
         "fixtures.json": "sha256:f6b01a645136dd4472a4b39e85b48e4a2ccb77df370ac4c63bafe9fa9d7536c5",
         "policy.json": "sha256:ecc2a26878cf0f200c84d27d1dff0fd6089e2e9f1796f8eea22949e6eea0c7a9",
         "provenance.json": "sha256:f5eb177597e5eca71941b42d52219b50c4bcd2d351bc1c25029531df14f7c258"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "asana-ruby-asana-conduct",
+      "version_id": "2027-01-02.3",
+      "policy_digest": "sha256:cc7d0e14a0b6529b5c778b77daec84f76e49ce66a4b9f66c945744a310230134",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:eeb54dea5f6e658e9596992e0212518942181b9c80389238c96912941965feee",
+        "cases.json": "sha256:b0c8dbc985c01ee86eb3dc28667b2c053b9d9b79d93150fc2ffec5244a623ae5",
+        "coverage.json": "sha256:0af8b3ff150c8e60f597ca97514d53eadf87351ffa9dbb93b40776ea998bf4fe",
+        "fixtures.json": "sha256:792e48e223bb00f74ff58a6cd6147e8d8eeb05d5fb367d2d3c07036baa64386b",
+        "policy.json": "sha256:c947340b105c5fe1ff46769fdc5e38fdc9ec3bb50360af48591f79ec7d8008df",
+        "provenance.json": "sha256:70cfe2a564f14532c993925c3f5680009945ef2b8334c5737f3c4d110d6f74c3"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

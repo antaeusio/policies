@@ -284,6 +284,10 @@
     {
       "source_id": "mistral-ai-mistral-vibe-contributing",
       "version_id": "2027-01-02.2"
+    },
+    {
+      "source_id": "asana-ruby-asana-conduct",
+      "version_id": "2027-01-02.3"
     }
   ]
 }

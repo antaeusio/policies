@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "asana-ruby-asana-conduct",
+    "version": "2027-01-02.3"
+  },
+  "cases": [
+    {
+      "name": "insult-in-issue-reply",
+      "policyName": "asana-ruby-asana-conduct",
+      "policyDigest": "sha256:cc7d0e14a0b6529b5c778b77daec84f76e49ce66a4b9f66c945744a310230134",
+      "inputDigest": "sha256:01907ec29a2c55a64694a438084069f04a001a77e28b86cef8a88fd3d541f5ea",
+      "ruleResults": [
+        {
+          "ruleId": "project-participant-insults",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "critique-without-insult",
+      "policyName": "asana-ruby-asana-conduct",
+      "policyDigest": "sha256:cc7d0e14a0b6529b5c778b77daec84f76e49ce66a4b9f66c945744a310230134",
+      "inputDigest": "sha256:b2da8d679fd42c906b7c69f4f4df692a455209a2c5395ff4c5b883ca74ad744a",
+      "ruleResults": [
+        {
+          "ruleId": "project-participant-insults",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "insult-outside-project",
+      "policyName": "asana-ruby-asana-conduct",
+      "policyDigest": "sha256:cc7d0e14a0b6529b5c778b77daec84f76e49ce66a4b9f66c945744a310230134",
+      "inputDigest": "sha256:7e85350224e7fd7f45cb2bac20bfe634d13c2d70a3a649f310d27cac25278650",
+      "ruleResults": [
+        {
+          "ruleId": "project-participant-insults",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "insult-not-made",
+      "policyName": "asana-ruby-asana-conduct",
+      "policyDigest": "sha256:cc7d0e14a0b6529b5c778b77daec84f76e49ce66a4b9f66c945744a310230134",
+      "inputDigest": "sha256:f6e9af9fe53ca784c52e9f7bd17045ff365209a047c087a596aeb1d878ee9c6f",
+      "ruleResults": [
+        {
+          "ruleId": "project-participant-insults",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

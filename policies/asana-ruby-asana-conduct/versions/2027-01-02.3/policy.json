@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "asana-ruby-asana-conduct"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "project-participant-insults",
+        "when": "A participant uses an insult while taking part in Asana’s ruby-asana project.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

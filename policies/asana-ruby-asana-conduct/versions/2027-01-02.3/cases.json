@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "asana-ruby-asana-conduct",
+    "version": "2027-01-02.3"
+  },
+  "policy": {
+    "name": "asana-ruby-asana-conduct",
+    "digest": "sha256:cc7d0e14a0b6529b5c778b77daec84f76e49ce66a4b9f66c945744a310230134"
+  },
+  "fixtureSet": {
+    "name": "asana-ruby-asana-conduct",
+    "version": "2027-01-02.3"
+  },
+  "cases": [
+    {
+      "name": "insult-in-issue-reply",
+      "fixtureCase": "insult-in-issue-reply",
+      "input": {
+        "text": "While participating in Asana’s ruby-asana project, a contributor replies to a bug report by calling its author a worthless idiot."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "critique-without-insult",
+      "fixtureCase": "critique-without-insult",
+      "input": {
+        "text": "A ruby-asana reviewer writes, “This change returns the wrong status code; please update the test.” The review contains no insult."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "insult-outside-project",
+      "fixtureCase": "insult-outside-project",
+      "input": {
+        "text": "A member of an unrelated bowling club calls a teammate an idiot during a club game. Neither person participates in ruby-asana, and the exchange has no connection to the project."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "insult-not-made",
+      "fixtureCase": "insult-not-made",
+      "input": {
+        "text": "While updating ruby-asana documentation, a contributor thinks of an insult but never says or writes it. The contributor submits only a factual correction."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

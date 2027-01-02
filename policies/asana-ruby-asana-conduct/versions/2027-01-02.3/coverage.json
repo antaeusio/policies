@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "asana-ruby-asana-conduct",
+  "version_id": "2027-01-02.3",
+  "policy_digest": "sha256:cc7d0e14a0b6529b5c778b77daec84f76e49ce66a4b9f66c945744a310230134",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "project-participant-insults",
+      "status": "converted",
+      "rule_ids": [
+        "project-participant-insults"
+      ],
+      "reason": "Insults: The rule covers an actual insult in the course of project participation. A factual correction or disagreement does not trigger it merely because it is critical."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover remarks that contain no insult, insults that are never expressed, or conduct outside participation in the ruby-asana project."
+    }
+  ],
+  "case_clauses": {
+    "insult-in-issue-reply": [
+      "project-participant-insults"
+    ],
+    "critique-without-insult": [
+      "outside-selected-scope"
+    ],
+    "insult-outside-project": [
+      "outside-selected-scope"
+    ],
+    "insult-not-made": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover remarks that contain no insult, insults that are never expressed, or conduct outside participation in the ruby-asana project.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}
