@@ -1204,6 +1204,20 @@
         "result": "readable"
       },
       "scope_notes": "React component exports from individual component files in contributions to Toptal's keycodes repository."
+    },
+    {
+      "id": "ibm-cloud-sarama-contributing",
+      "organization": "Sarama (IBM/sarama)",
+      "title": "AI attribution in Sarama Co-authored-by commit trailers",
+      "url": "https://raw.githubusercontent.com/IBM/sarama/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-02",
+        "result": "readable"
+      },
+      "scope_notes": "Co-authored-by commit trailers that name an AI tool or model used for a contribution to Sarama."
     }
   ],
   "versions": [
@@ -2494,6 +2508,23 @@
         "fixtures.json": "sha256:b79f06b8f0c294ddd6156a31fc29044c58957e8946084e5934b00d6736233ed7",
         "policy.json": "sha256:d5f12e19ac6fccfa3fe64756794820e88824ce29320fc2567877f25e779ba346",
         "provenance.json": "sha256:4fd0cc9b01dbe8fb0865f0aa7406d6dba1eed8226e85b8ce184fdb695bb4b821"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "ibm-cloud-sarama-contributing",
+      "version_id": "2027-01-02.1",
+      "policy_digest": "sha256:c29147bc64ecc9807a386457749c8b0a0cb8fccb4e0d5a49c062a8e479916dca",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:2fc0c35ed34db36c43d358f678002fc7e83278773755f4822fe09602cdf6328e",
+        "cases.json": "sha256:b0119cd9e8f1d6fe54ed3c453f7d505ebd237dcf7e80b8109578012a926b1693",
+        "coverage.json": "sha256:72363687d9763d00fb7c70791b5b2be7b94308506ab56508fd6ffc50f137d3aa",
+        "fixtures.json": "sha256:8fbb97407608768502110d0bd19cffeed0ac490e57b3f603fbbe96392cb1a604",
+        "policy.json": "sha256:d4a24fe70f0f267eba50285ba47d759fbabb93c7083728dd7ac99a757916a07c",
+        "provenance.json": "sha256:2a20e2e29ba73b00e5aa7a572a7171c10dd0cf40d668693ecd82f90265bc0a40"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

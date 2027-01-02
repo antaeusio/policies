@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "ibm-cloud-sarama-contributing",
+    "version": "2027-01-02.1"
+  },
+  "cases": [
+    {
+      "name": "used-model-in-co-author-trailer",
+      "policyName": "ibm-cloud-sarama-contributing",
+      "policyDigest": "sha256:c29147bc64ecc9807a386457749c8b0a0cb8fccb4e0d5a49c062a8e479916dca",
+      "inputDigest": "sha256:0055ffbdc0117118945260ad42c3258f74d7611001e1c4dac9bb68e5d1a9051f",
+      "ruleResults": [
+        {
+          "ruleId": "ai-in-co-author-trailer",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "model-in-pull-request-description",
+      "policyName": "ibm-cloud-sarama-contributing",
+      "policyDigest": "sha256:c29147bc64ecc9807a386457749c8b0a0cb8fccb4e0d5a49c062a8e479916dca",
+      "inputDigest": "sha256:c86689bbb57a7d45a80c5b9e5b77f30780d9652b2a9e1863111bbde4691b3928",
+      "ruleResults": [
+        {
+          "ruleId": "ai-in-co-author-trailer",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "human-in-co-author-trailer",
+      "policyName": "ibm-cloud-sarama-contributing",
+      "policyDigest": "sha256:c29147bc64ecc9807a386457749c8b0a0cb8fccb4e0d5a49c062a8e479916dca",
+      "inputDigest": "sha256:689668a19847d8d287220095b6756695d2886ed57864c127a10312bf1d99273e",
+      "ruleResults": [
+        {
+          "ruleId": "ai-in-co-author-trailer",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "tool-in-commit-message-body",
+      "policyName": "ibm-cloud-sarama-contributing",
+      "policyDigest": "sha256:c29147bc64ecc9807a386457749c8b0a0cb8fccb4e0d5a49c062a8e479916dca",
+      "inputDigest": "sha256:9cf0afb888413bfea9481a450384285153296e1333ea5fc42149e133f1cc54af",
+      "ruleResults": [
+        {
+          "ruleId": "ai-in-co-author-trailer",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

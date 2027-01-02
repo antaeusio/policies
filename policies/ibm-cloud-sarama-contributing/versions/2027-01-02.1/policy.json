@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "ibm-cloud-sarama-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "ai-in-co-author-trailer",
+        "when": "A Sarama contributor includes an AI tool or model they used for the contribution in a Co-authored-by commit trailer.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "ibm-cloud-sarama-contributing",
+  "version_id": "2027-01-02.1",
+  "policy_digest": "sha256:c29147bc64ecc9807a386457749c8b0a0cb8fccb4e0d5a49c062a8e479916dca",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "ai-in-co-author-trailer",
+      "status": "converted",
+      "rule_ids": [
+        "ai-in-co-author-trailer"
+      ],
+      "reason": "Crediting AI in a Co-authored-by trailer: Deny the attribution when the entry identifies the AI tool or model that assisted with the contribution."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover mentions in an issue or pull request description, human co-author credits, or other commit trailers."
+    }
+  ],
+  "case_clauses": {
+    "used-model-in-co-author-trailer": [
+      "ai-in-co-author-trailer"
+    ],
+    "model-in-pull-request-description": [
+      "outside-selected-scope"
+    ],
+    "human-in-co-author-trailer": [
+      "outside-selected-scope"
+    ],
+    "tool-in-commit-message-body": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover mentions in an issue or pull request description, human co-author credits, or other commit trailers.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

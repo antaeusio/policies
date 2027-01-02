@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "ibm-cloud-sarama-contributing",
+    "version": "2027-01-02.1"
+  },
+  "policy": {
+    "name": "ibm-cloud-sarama-contributing",
+    "digest": "sha256:c29147bc64ecc9807a386457749c8b0a0cb8fccb4e0d5a49c062a8e479916dca"
+  },
+  "fixtureSet": {
+    "name": "ibm-cloud-sarama-contributing",
+    "version": "2027-01-02.1"
+  },
+  "cases": [
+    {
+      "name": "used-model-in-co-author-trailer",
+      "fixtureCase": "used-model-in-co-author-trailer",
+      "input": {
+        "text": "Mina uses a language model to draft a test for her Sarama pull request and names that model in a Co-authored-by trailer on the submitted commit."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "model-in-pull-request-description",
+      "fixtureCase": "model-in-pull-request-description",
+      "input": {
+        "text": "Jon uses an AI coding tool for a Sarama patch and names it only in the pull request description, not in a commit trailer."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "human-in-co-author-trailer",
+      "fixtureCase": "human-in-co-author-trailer",
+      "input": {
+        "text": "Leah uses an AI tool to draft a Sarama patch. Her commit's Co-authored-by trailer names only Priya, the human contributor who helped write the patch."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "tool-in-commit-message-body",
+      "fixtureCase": "tool-in-commit-message-body",
+      "input": {
+        "text": "Ravi uses an AI tool to suggest test cases for a Sarama change. He mentions the tool in a sentence in the commit message body, but does not name it in any trailer."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}
