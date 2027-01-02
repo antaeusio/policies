@@ -1246,6 +1246,20 @@
         "result": "readable"
       },
       "scope_notes": "Insults used by participants in the course of taking part in Asana’s ruby-asana project."
+    },
+    {
+      "id": "ikea-ikea3dassemblydataset-contributing",
+      "organization": "IKEA",
+      "title": "Review of non-maintainer pull requests to change 3D models",
+      "url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-02",
+        "result": "readable"
+      },
+      "scope_notes": "Acceptance for review of pull requests created by non-maintainers to change existing 3D models in the IKEA3DAssemblyDataset repository."
     }
   ],
   "versions": [
@@ -2587,6 +2601,23 @@
         "fixtures.json": "sha256:792e48e223bb00f74ff58a6cd6147e8d8eeb05d5fb367d2d3c07036baa64386b",
         "policy.json": "sha256:c947340b105c5fe1ff46769fdc5e38fdc9ec3bb50360af48591f79ec7d8008df",
         "provenance.json": "sha256:70cfe2a564f14532c993925c3f5680009945ef2b8334c5737f3c4d110d6f74c3"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "ikea-ikea3dassemblydataset-contributing",
+      "version_id": "2027-01-02.4",
+      "policy_digest": "sha256:7aeca63e31dd84df0eae5ca3528c9a1195510bbb8d3229bac6bafa7f4a24db7f",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:7dbdd2caf92bc831da18f6fa5d8fe3567a87b58cbb8cc4ca6b1856041eabf791",
+        "cases.json": "sha256:1bd3f4193313c35517b7aa7c4707d9afad396604f1b239408c36b7f7b3cb3126",
+        "coverage.json": "sha256:cb6b8af318ca8881401f40c335e82b05d3886ed21db8f22890d319fb823aaa27",
+        "fixtures.json": "sha256:9ab1d63076bee49a1c5f054825913dd9182a16ed192c16386000e69a8a04e021",
+        "policy.json": "sha256:18c0ff6a9fbc3b9803173b26520ba1b3763419ef2688ad24e7ad4bda48b95a42",
+        "provenance.json": "sha256:6079e6fac3271cbe07558fc3c0b1e652bc4dd911e800ea3c9edc7c232e87cc6b"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

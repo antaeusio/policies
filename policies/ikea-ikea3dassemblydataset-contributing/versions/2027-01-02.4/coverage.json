@@ -1,0 +1,49 @@
+{
+  "schema_version": "1",
+  "source_id": "ikea-ikea3dassemblydataset-contributing",
+  "version_id": "2027-01-02.4",
+  "policy_digest": "sha256:7aeca63e31dd84df0eae5ca3528c9a1195510bbb8d3229bac6bafa7f4a24db7f",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "non-maintainer-model-change-review",
+      "status": "converted",
+      "rule_ids": [
+        "non-maintainer-model-change-review"
+      ],
+      "reason": "Non-maintainer pull requests to change 3D models: Deny entry into review. The restriction concerns who created the pull request, not who edited the model."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover maintainer-created pull requests, pull requests that do not change an existing 3D model, or edits that are not submitted in a pull request for review."
+    }
+  ],
+  "case_clauses": {
+    "outside-contributor-requests-model-review": [
+      "non-maintainer-model-change-review"
+    ],
+    "maintainer-requests-model-review": [
+      "outside-selected-scope"
+    ],
+    "documentation-only-pull-request": [
+      "outside-selected-scope"
+    ],
+    "local-model-edit": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [
+    {
+      "url": "https://github.com/IKEA/IKEA3DAssemblyDataset/blob/main/MAINTAINERS.md",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": [
+    "This rule does not cover maintainer-created pull requests, pull requests that do not change an existing 3D model, or edits that are not submitted in a pull request for review.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

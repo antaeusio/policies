@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "ikea-ikea3dassemblydataset-contributing",
+    "version": "2027-01-02.4"
+  },
+  "policy": {
+    "name": "ikea-ikea3dassemblydataset-contributing",
+    "digest": "sha256:7aeca63e31dd84df0eae5ca3528c9a1195510bbb8d3229bac6bafa7f4a24db7f"
+  },
+  "fixtureSet": {
+    "name": "ikea-ikea3dassemblydataset-contributing",
+    "version": "2027-01-02.4"
+  },
+  "cases": [
+    {
+      "name": "outside-contributor-requests-model-review",
+      "fixtureCase": "outside-contributor-requests-model-review",
+      "input": {
+        "text": "A contributor who is not an IKEA3DAssemblyDataset repository maintainer creates a pull request changing an existing 3D model in the repository and submits it for review."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "maintainer-requests-model-review",
+      "fixtureCase": "maintainer-requests-model-review",
+      "input": {
+        "text": "An IKEA3DAssemblyDataset repository maintainer creates a pull request changing an existing 3D model in the repository and submits it for review."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "documentation-only-pull-request",
+      "fixtureCase": "documentation-only-pull-request",
+      "input": {
+        "text": "A contributor who is not a repository maintainer submits a pull request for review that corrects a typo in the IKEA3DAssemblyDataset README without changing any 3D model."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "local-model-edit",
+      "fixtureCase": "local-model-edit",
+      "input": {
+        "text": "A contributor who is not a repository maintainer edits a local copy of an existing IKEA3DAssemblyDataset 3D model but does not create or submit a pull request."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

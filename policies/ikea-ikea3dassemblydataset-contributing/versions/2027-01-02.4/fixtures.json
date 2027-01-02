@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "ikea-ikea3dassemblydataset-contributing",
+    "version": "2027-01-02.4"
+  },
+  "cases": [
+    {
+      "name": "outside-contributor-requests-model-review",
+      "policyName": "ikea-ikea3dassemblydataset-contributing",
+      "policyDigest": "sha256:7aeca63e31dd84df0eae5ca3528c9a1195510bbb8d3229bac6bafa7f4a24db7f",
+      "inputDigest": "sha256:bc6dcca68920b6901ea1816f06674f0a2fbd62eb47b1f3400f3e302bb954d356",
+      "ruleResults": [
+        {
+          "ruleId": "non-maintainer-model-change-review",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "maintainer-requests-model-review",
+      "policyName": "ikea-ikea3dassemblydataset-contributing",
+      "policyDigest": "sha256:7aeca63e31dd84df0eae5ca3528c9a1195510bbb8d3229bac6bafa7f4a24db7f",
+      "inputDigest": "sha256:bef9d85d05e386a10ea8452c8858336f369819256127f28b0bfa5050d74709dc",
+      "ruleResults": [
+        {
+          "ruleId": "non-maintainer-model-change-review",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "documentation-only-pull-request",
+      "policyName": "ikea-ikea3dassemblydataset-contributing",
+      "policyDigest": "sha256:7aeca63e31dd84df0eae5ca3528c9a1195510bbb8d3229bac6bafa7f4a24db7f",
+      "inputDigest": "sha256:7eb01e96a856f1c8be724d1de8aa474ee5de60e990a5258ce91021002a9cef68",
+      "ruleResults": [
+        {
+          "ruleId": "non-maintainer-model-change-review",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "local-model-edit",
+      "policyName": "ikea-ikea3dassemblydataset-contributing",
+      "policyDigest": "sha256:7aeca63e31dd84df0eae5ca3528c9a1195510bbb8d3229bac6bafa7f4a24db7f",
+      "inputDigest": "sha256:773de7671ddf8d4348172a43a0e0a4722211ef3ae486f6a9763fc760edd6bb75",
+      "ruleResults": [
+        {
+          "ruleId": "non-maintainer-model-change-review",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

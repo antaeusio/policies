@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "ikea-ikea3dassemblydataset-contributing",
+  "version_id": "2027-01-02.4",
+  "policy_digest": "sha256:7aeca63e31dd84df0eae5ca3528c9a1195510bbb8d3229bac6bafa7f4a24db7f",
+  "source_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-02T03:10:40.706Z",
+  "source_effective_date": null,
+  "response_sha256": "053837f241f3a27bbc20f9cb0867b230c4a8034856c583bb3227234cd8078b63",
+  "extracted_text_sha256": "053837f241f3a27bbc20f9cb0867b230c4a8034856c583bb3227234cd8078b63",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Acceptance for review of pull requests created by non-maintainers to change existing 3D models in the IKEA3DAssemblyDataset repository.",
+  "semantic_evaluation": "not_evaluated"
+}

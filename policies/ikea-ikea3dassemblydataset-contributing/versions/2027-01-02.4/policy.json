@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "ikea-ikea3dassemblydataset-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "non-maintainer-model-change-review",
+        "when": "A pull request created by someone who is not an IKEA3DAssemblyDataset repository maintainer is submitted for review to change an existing 3D model in that repository.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}
