@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "mistral-ai-mistral-vibe-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "community-pr-opened",
+        "when": "A community member who is not a maintainer opens a pull request in the Mistral Vibe repository.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

@@ -280,6 +280,10 @@
     {
       "source_id": "ibm-cloud-sarama-contributing",
       "version_id": "2027-01-02.1"
+    },
+    {
+      "source_id": "mistral-ai-mistral-vibe-contributing",
+      "version_id": "2027-01-02.2"
     }
   ]
 }

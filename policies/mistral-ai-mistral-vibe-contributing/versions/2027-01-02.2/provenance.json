@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "mistral-ai-mistral-vibe-contributing",
+  "version_id": "2027-01-02.2",
+  "policy_digest": "sha256:43099c759c6cb90bf230756aaf6a84c2b747ba735b60e2e987ab9a8ff25d1d8d",
+  "source_url": "https://raw.githubusercontent.com/mistralai/mistral-vibe/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/mistralai/mistral-vibe/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-02T01:10:42.289Z",
+  "source_effective_date": null,
+  "response_sha256": "4cf15eecfe750e4e7327306be3c706ca8961fe1e9fe403e0f6b92886a25a8cb4",
+  "extracted_text_sha256": "4cf15eecfe750e4e7327306be3c706ca8961fe1e9fe403e0f6b92886a25a8cb4",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Opening pull requests in the Mistral Vibe repository by community members who are not maintainers.",
+  "semantic_evaluation": "not_evaluated"
+}

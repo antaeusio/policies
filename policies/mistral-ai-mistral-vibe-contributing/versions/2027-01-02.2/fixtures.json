@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "mistral-ai-mistral-vibe-contributing",
+    "version": "2027-01-02.2"
+  },
+  "cases": [
+    {
+      "name": "community-member-opens-pull-request",
+      "policyName": "mistral-ai-mistral-vibe-contributing",
+      "policyDigest": "sha256:43099c759c6cb90bf230756aaf6a84c2b747ba735b60e2e987ab9a8ff25d1d8d",
+      "inputDigest": "sha256:ec7b5eab7afe97df12262702518c3a862872969fd69360d6ed38748f20bcf1f5",
+      "ruleResults": [
+        {
+          "ruleId": "community-pr-opened",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "maintainer-opens-pull-request",
+      "policyName": "mistral-ai-mistral-vibe-contributing",
+      "policyDigest": "sha256:43099c759c6cb90bf230756aaf6a84c2b747ba735b60e2e987ab9a8ff25d1d8d",
+      "inputDigest": "sha256:1a39261bfc230c0bae77fd756c78b408f5bc64474b808cf011e44d34714253a7",
+      "ruleResults": [
+        {
+          "ruleId": "community-pr-opened",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pull-request-in-another-repository",
+      "policyName": "mistral-ai-mistral-vibe-contributing",
+      "policyDigest": "sha256:43099c759c6cb90bf230756aaf6a84c2b747ba735b60e2e987ab9a8ff25d1d8d",
+      "inputDigest": "sha256:fa5531942421c9af79dd8f1b7ab05d6af37fb98a014c78268205c0e2217d7e88",
+      "ruleResults": [
+        {
+          "ruleId": "community-pr-opened",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "bug-reported-as-issue",
+      "policyName": "mistral-ai-mistral-vibe-contributing",
+      "policyDigest": "sha256:43099c759c6cb90bf230756aaf6a84c2b747ba735b60e2e987ab9a8ff25d1d8d",
+      "inputDigest": "sha256:4703507a0d20e268861b0fb76e4805ff773188ccb2f78400534596b4671aaa2c",
+      "ruleResults": [
+        {
+          "ruleId": "community-pr-opened",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

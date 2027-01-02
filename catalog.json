@@ -1218,6 +1218,20 @@
         "result": "readable"
       },
       "scope_notes": "Co-authored-by commit trailers that name an AI tool or model used for a contribution to Sarama."
+    },
+    {
+      "id": "mistral-ai-mistral-vibe-contributing",
+      "organization": "Mistral Vibe",
+      "title": "Community pull requests in the Mistral Vibe repository",
+      "url": "https://raw.githubusercontent.com/mistralai/mistral-vibe/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-02",
+        "result": "readable"
+      },
+      "scope_notes": "Opening pull requests in the Mistral Vibe repository by community members who are not maintainers."
     }
   ],
   "versions": [
@@ -2525,6 +2539,23 @@
         "fixtures.json": "sha256:8fbb97407608768502110d0bd19cffeed0ac490e57b3f603fbbe96392cb1a604",
         "policy.json": "sha256:d4a24fe70f0f267eba50285ba47d759fbabb93c7083728dd7ac99a757916a07c",
         "provenance.json": "sha256:2a20e2e29ba73b00e5aa7a572a7171c10dd0cf40d668693ecd82f90265bc0a40"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "mistral-ai-mistral-vibe-contributing",
+      "version_id": "2027-01-02.2",
+      "policy_digest": "sha256:43099c759c6cb90bf230756aaf6a84c2b747ba735b60e2e987ab9a8ff25d1d8d",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:a654b5e1a53715d3b2c9cf1947c8ad26931297d0d4999b877312c1b18196b743",
+        "cases.json": "sha256:c296700b91f513eb2971d10e33582432c22390cfdb0b7e92f4aa5b75de90b921",
+        "coverage.json": "sha256:7eade734fb8c982fd99ca45e026dae89a881255053ea443613f25d0e5a9f19fd",
+        "fixtures.json": "sha256:f6b01a645136dd4472a4b39e85b48e4a2ccb77df370ac4c63bafe9fa9d7536c5",
+        "policy.json": "sha256:ecc2a26878cf0f200c84d27d1dff0fd6089e2e9f1796f8eea22949e6eea0c7a9",
+        "provenance.json": "sha256:f5eb177597e5eca71941b42d52219b50c4bcd2d351bc1c25029531df14f7c258"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

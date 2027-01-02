@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "mistral-ai-mistral-vibe-contributing",
+    "version": "2027-01-02.2"
+  },
+  "policy": {
+    "name": "mistral-ai-mistral-vibe-contributing",
+    "digest": "sha256:43099c759c6cb90bf230756aaf6a84c2b747ba735b60e2e987ab9a8ff25d1d8d"
+  },
+  "fixtureSet": {
+    "name": "mistral-ai-mistral-vibe-contributing",
+    "version": "2027-01-02.2"
+  },
+  "cases": [
+    {
+      "name": "community-member-opens-pull-request",
+      "fixtureCase": "community-member-opens-pull-request",
+      "input": {
+        "text": "Nora is a community member, not a maintainer. She opens a pull request in the Mistral Vibe repository to fix a typo."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "maintainer-opens-pull-request",
+      "fixtureCase": "maintainer-opens-pull-request",
+      "input": {
+        "text": "Ivo, a Mistral Vibe maintainer, opens a pull request in the Mistral Vibe repository to update a test."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "pull-request-in-another-repository",
+      "fixtureCase": "pull-request-in-another-repository",
+      "input": {
+        "text": "Ari, a Mistral Vibe community member and not a maintainer, opens a pull request in an unrelated project's repository."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "bug-reported-as-issue",
+      "fixtureCase": "bug-reported-as-issue",
+      "input": {
+        "text": "Mei, a Mistral Vibe community member and not a maintainer, reports a bug by opening an issue in the Mistral Vibe repository. She does not open a pull request."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

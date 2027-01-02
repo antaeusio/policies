@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "mistral-ai-mistral-vibe-contributing",
+  "version_id": "2027-01-02.2",
+  "policy_digest": "sha256:43099c759c6cb90bf230756aaf6a84c2b747ba735b60e2e987ab9a8ff25d1d8d",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "community-pr-opened",
+      "status": "converted",
+      "rule_ids": [
+        "community-pr-opened"
+      ],
+      "reason": "Opening a community pull request: The restriction applies when the pull request is opened. It does not depend on whether anyone reviews or merges it."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover pull requests opened by maintainers, activity in other repositories, or reports filed as issues rather than pull requests."
+    }
+  ],
+  "case_clauses": {
+    "community-member-opens-pull-request": [
+      "community-pr-opened"
+    ],
+    "maintainer-opens-pull-request": [
+      "outside-selected-scope"
+    ],
+    "pull-request-in-another-repository": [
+      "outside-selected-scope"
+    ],
+    "bug-reported-as-issue": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover pull requests opened by maintainers, activity in other repositories, or reports filed as issues rather than pull requests.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}
