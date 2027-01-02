@@ -320,6 +320,10 @@
     {
       "source_id": "ubisoft-sharpmake-contributing",
       "version_id": "2027-01-02.13"
+    },
+    {
+      "source_id": "jfrog-frogbot-contributing",
+      "version_id": "2027-01-02.14"
     }
   ]
 }

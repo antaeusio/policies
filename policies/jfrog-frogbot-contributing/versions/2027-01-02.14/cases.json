@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "jfrog-frogbot-contributing",
+    "version": "2027-01-02.14"
+  },
+  "policy": {
+    "name": "jfrog-frogbot-contributing",
+    "digest": "sha256:c7208168eb1c46b4592efe62e2b9b38af153157d3aed769a66f1d065a92325fe"
+  },
+  "fixtureSet": {
+    "name": "jfrog-frogbot-contributing",
+    "version": "2027-01-02.14"
+  },
+  "cases": [
+    {
+      "name": "new-feature-to-v2",
+      "fixtureCase": "new-feature-to-v2",
+      "input": {
+        "text": "A contributor opens a Frogbot pull request against `v2_main` to add a new dashboard feature."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "feature-kept-local",
+      "fixtureCase": "feature-kept-local",
+      "input": {
+        "text": "A contributor writes a new Frogbot dashboard feature in a local branch based on `v2_main` but does not open a pull request."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "new-feature-to-v3",
+      "fixtureCase": "new-feature-to-v3",
+      "input": {
+        "text": "A contributor opens a Frogbot pull request against `main` to add a new dashboard feature."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "critical-fix-to-v2",
+      "fixtureCase": "critical-fix-to-v2",
+      "input": {
+        "text": "Before V2's official end-of-life, a contributor opens a Frogbot pull request against `v2_main` solely to fix a critical bug. The description explains why the fix is critical and cannot be addressed in V3 instead."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

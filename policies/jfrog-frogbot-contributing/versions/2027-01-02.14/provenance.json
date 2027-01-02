@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "jfrog-frogbot-contributing",
+  "version_id": "2027-01-02.14",
+  "policy_digest": "sha256:c7208168eb1c46b4592efe62e2b9b38af153157d3aed769a66f1d065a92325fe",
+  "source_url": "https://raw.githubusercontent.com/jfrog/frogbot/main/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/jfrog/frogbot/main/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-02T13:10:40.719Z",
+  "source_effective_date": null,
+  "response_sha256": "f378e0642032d24636a7d907cccb59656ed15a36b112eb04b22ff9111a7895a3",
+  "extracted_text_sha256": "f378e0642032d24636a7d907cccb59656ed15a36b112eb04b22ff9111a7895a3",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Opening pull requests that add new features against Frogbot’s V2 maintenance branch.",
+  "semantic_evaluation": "not_evaluated"
+}

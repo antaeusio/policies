@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "jfrog-frogbot-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "new-feature-pr-to-v2",
+        "when": "A contributor opens a pull request against Frogbot’s `v2_main` branch to add a new feature.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

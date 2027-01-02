@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "jfrog-frogbot-contributing",
+    "version": "2027-01-02.14"
+  },
+  "cases": [
+    {
+      "name": "new-feature-to-v2",
+      "policyName": "jfrog-frogbot-contributing",
+      "policyDigest": "sha256:c7208168eb1c46b4592efe62e2b9b38af153157d3aed769a66f1d065a92325fe",
+      "inputDigest": "sha256:1ee29d8617126268e05aaad59ee965cd01072e1cc6195e5daa769b1b29b4070a",
+      "ruleResults": [
+        {
+          "ruleId": "new-feature-pr-to-v2",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "feature-kept-local",
+      "policyName": "jfrog-frogbot-contributing",
+      "policyDigest": "sha256:c7208168eb1c46b4592efe62e2b9b38af153157d3aed769a66f1d065a92325fe",
+      "inputDigest": "sha256:32e9785fe94fd077e47d29ac4d4953e42937a0b0f8aeb4d6c90002397a59cbdb",
+      "ruleResults": [
+        {
+          "ruleId": "new-feature-pr-to-v2",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "new-feature-to-v3",
+      "policyName": "jfrog-frogbot-contributing",
+      "policyDigest": "sha256:c7208168eb1c46b4592efe62e2b9b38af153157d3aed769a66f1d065a92325fe",
+      "inputDigest": "sha256:77c41197ed5bcd41946dafe409616e86a330f02dc1e8578c3494c3601cd493e5",
+      "ruleResults": [
+        {
+          "ruleId": "new-feature-pr-to-v2",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "critical-fix-to-v2",
+      "policyName": "jfrog-frogbot-contributing",
+      "policyDigest": "sha256:c7208168eb1c46b4592efe62e2b9b38af153157d3aed769a66f1d065a92325fe",
+      "inputDigest": "sha256:adf54fe4357a49e65b6da96e654c92a95d35b4a197929a3b73e18425c1aee06e",
+      "ruleResults": [
+        {
+          "ruleId": "new-feature-pr-to-v2",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}

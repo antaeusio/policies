@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "jfrog-frogbot-contributing",
+  "version_id": "2027-01-02.14",
+  "policy_digest": "sha256:c7208168eb1c46b4592efe62e2b9b38af153157d3aed769a66f1d065a92325fe",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "new-feature-pr-to-v2",
+      "status": "converted",
+      "rule_ids": [
+        "new-feature-pr-to-v2"
+      ],
+      "reason": "New-feature pull requests to V2: The maintenance branch is not a destination for feature submissions. The rule applies when the pull request is opened, whether or not it is merged."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover local work without an opened pull request, pull requests targeting other branches, or pull requests that do not add a new feature."
+    }
+  ],
+  "case_clauses": {
+    "new-feature-to-v2": [
+      "new-feature-pr-to-v2"
+    ],
+    "feature-kept-local": [
+      "outside-selected-scope"
+    ],
+    "new-feature-to-v3": [
+      "outside-selected-scope"
+    ],
+    "critical-fix-to-v2": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover local work without an opened pull request, pull requests targeting other branches, or pull requests that do not add a new feature.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

@@ -1358,6 +1358,20 @@
         "result": "readable"
       },
       "scope_notes": "Acceptance decisions for Sharpmake merge requests that add support for a new platform."
+    },
+    {
+      "id": "jfrog-frogbot-contributing",
+      "organization": "JFrog",
+      "title": "Frogbot V2: No New-Feature Pull Requests",
+      "url": "https://raw.githubusercontent.com/jfrog/frogbot/main/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-02",
+        "result": "readable"
+      },
+      "scope_notes": "Opening pull requests that add new features against Frogbot’s V2 maintenance branch."
     }
   ],
   "versions": [
@@ -2835,6 +2849,23 @@
         "fixtures.json": "sha256:4ceb16543b9a7aa6c9de9df1d3dec540d5f4118b90ebceac0e7214578668df6c",
         "policy.json": "sha256:e0be09a934bc205df9b0fc3eb1e9e0b38bd9ab137e21dd7dd7a6850c9970b1a0",
         "provenance.json": "sha256:ec89ea569fddc4146ed5ce02062b8579db0a17f5ba1ad4a1f41af6fe5f0c3f9e"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "jfrog-frogbot-contributing",
+      "version_id": "2027-01-02.14",
+      "policy_digest": "sha256:c7208168eb1c46b4592efe62e2b9b38af153157d3aed769a66f1d065a92325fe",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:8fc43777773ed22947bdf5aaef575b9676c97a7cadeb37d5ef429593b86aed91",
+        "cases.json": "sha256:5b6318e4e6e1ca6db4c4cba3d8bb00515ec1788fda83e719739571cba9664026",
+        "coverage.json": "sha256:5b16e33ffd07b787d23b60d28df48cd51f1efb331c48b0e131d4a084ba6b768f",
+        "fixtures.json": "sha256:82370542613eacf5558e3ada2c793dd10bad03a1a85ef0739c929962cb43bab8",
+        "policy.json": "sha256:aae408c4c2bb43f18c6bcc5f7c886e036820c1ee1eff449e1a5c217e4b49755d",
+        "provenance.json": "sha256:155fd5aa4d0499aabd9adaa0dfdca397cc67d53d8af5b9a3a07b0bc8992272d4"
       },
       "cli_version": "0.7.0",
       "case_count": 4,
