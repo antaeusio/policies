@@ -1260,6 +1260,20 @@
         "result": "readable"
       },
       "scope_notes": "Acceptance for review of pull requests created by non-maintainers to change existing 3D models in the IKEA3DAssemblyDataset repository."
+    },
+    {
+      "id": "target-strelka-contributing",
+      "organization": "Strelka project maintainers",
+      "title": "Limitless Fields in Strelka Scanner Events",
+      "url": "https://raw.githubusercontent.com/target/strelka/master/CONTRIBUTING.md",
+      "category": "developer",
+      "status": "registered",
+      "current_version": null,
+      "discovery": {
+        "date": "2027-01-02",
+        "result": "readable"
+      },
+      "scope_notes": "Covers the field structure of event data written by contributors to Strelka scanners."
     }
   ],
   "versions": [
@@ -2618,6 +2632,23 @@
         "fixtures.json": "sha256:9ab1d63076bee49a1c5f054825913dd9182a16ed192c16386000e69a8a04e021",
         "policy.json": "sha256:18c0ff6a9fbc3b9803173b26520ba1b3763419ef2688ad24e7ad4bda48b95a42",
         "provenance.json": "sha256:6079e6fac3271cbe07558fc3c0b1e652bc4dd911e800ea3c9edc7c232e87cc6b"
+      },
+      "cli_version": "0.7.0",
+      "case_count": 4,
+      "semantic_evaluation": "not_evaluated"
+    },
+    {
+      "source_id": "target-strelka-contributing",
+      "version_id": "2027-01-02.5",
+      "policy_digest": "sha256:6ccc23ee20be3fb3d7f9d4b986f7dce4b3c353c64b5470a4a37a2d35a788d9e7",
+      "state": "candidate",
+      "files": {
+        "README.md": "sha256:06066c83a626a3212dbb0a010f412bfc4b50c665cd3d9aff5ee20e34b5d58b7b",
+        "cases.json": "sha256:658be8813b330337123c33f6ddcb7229fcb92c074b1c728c01a2a946e2cbf328",
+        "coverage.json": "sha256:08b8ef25cd057c22d02f1962aa934751ff948c3db1ceb384c5183f037f50edbf",
+        "fixtures.json": "sha256:e8ccba7cf2de053648ecab6904be7d26cbb81eddb6f7ccba6036601a62051bb2",
+        "policy.json": "sha256:b5f96dad6333bc60bf06c6403e677b7388de60cc97d07cb0614fac4979f3c56a",
+        "provenance.json": "sha256:d8b95cca16a9f2bd4f1cb9f99ad40820f6789572e127d86603fbd04046d8b74a"
       },
       "cli_version": "0.7.0",
       "case_count": 4,

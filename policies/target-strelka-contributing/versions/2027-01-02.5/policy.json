@@ -1,0 +1,17 @@
+{
+  "apiVersion": "policy.antaeus.io/v0alpha1",
+  "kind": "Policy",
+  "metadata": {
+    "name": "target-strelka-contributing"
+  },
+  "spec": {
+    "defaultOutcome": "review",
+    "rules": [
+      {
+        "id": "limitless-scanner-event-fields",
+        "when": "A Strelka contributor writes scanner event data whose structure can generate an unbounded number of fields.",
+        "outcome": "deny"
+      }
+    ]
+  }
+}

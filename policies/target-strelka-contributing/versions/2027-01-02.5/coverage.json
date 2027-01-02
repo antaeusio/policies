@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "source_id": "target-strelka-contributing",
+  "version_id": "2027-01-02.5",
+  "policy_digest": "sha256:6ccc23ee20be3fb3d7f9d4b986f7dce4b3c353c64b5470a4a37a2d35a788d9e7",
+  "input_fields": [
+    "text"
+  ],
+  "clauses": [
+    {
+      "id": "limitless-scanner-event-fields",
+      "status": "converted",
+      "rule_ids": [
+        "limitless-scanner-event-fields"
+      ],
+      "reason": "Limitless Scanner Event Fields: The restriction concerns how many fields the event structure can generate. An array can hold repeated entries without creating a new field for each entry."
+    },
+    {
+      "id": "outside-selected-scope",
+      "status": "out_of_scope",
+      "rule_ids": [],
+      "reason": "This rule does not cover scanner event data with a bounded set of fields or internal structures that are not written as scanner event data."
+    }
+  ],
+  "case_clauses": {
+    "input-labels-as-event-fields": [
+      "limitless-scanner-event-fields"
+    ],
+    "fixed-event-fields": [
+      "outside-selected-scope"
+    ],
+    "repeated-records-in-array": [
+      "outside-selected-scope"
+    ],
+    "internal-lookup-only": [
+      "outside-selected-scope"
+    ]
+  },
+  "dependencies": [],
+  "limitations": [
+    "This rule does not cover scanner event data with a bounded set of fields or internal structures that are not written as scanner event data.",
+    "Offline fixtures check rule wiring and reduction. Semantic evaluation is unqualified."
+  ]
+}

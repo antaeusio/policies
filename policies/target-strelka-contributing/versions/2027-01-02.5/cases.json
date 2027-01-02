@@ -1,0 +1,70 @@
+{
+  "apiVersion": "regression.antaeus.io/v0alpha1",
+  "kind": "RegressionSuite",
+  "metadata": {
+    "name": "target-strelka-contributing",
+    "version": "2027-01-02.5"
+  },
+  "policy": {
+    "name": "target-strelka-contributing",
+    "digest": "sha256:6ccc23ee20be3fb3d7f9d4b986f7dce4b3c353c64b5470a4a37a2d35a788d9e7"
+  },
+  "fixtureSet": {
+    "name": "target-strelka-contributing",
+    "version": "2027-01-02.5"
+  },
+  "cases": [
+    {
+      "name": "input-labels-as-event-fields",
+      "fixtureCase": "input-labels-as-event-fields",
+      "input": {
+        "text": "A Strelka contributor writes scanner event data that uses each distinct label found in a scanned file as a separate JSON field name, with no bound on the number of fields this can create."
+      },
+      "expect": {
+        "outcome": "deny",
+        "reasonCodes": [
+          "policy.deny_rule_matched"
+        ]
+      }
+    },
+    {
+      "name": "fixed-event-fields",
+      "fixtureCase": "fixed-event-fields",
+      "input": {
+        "text": "A Strelka contributor writes scanner event data with two predefined fields, format and record_count. The scanned file determines the values, but cannot add fields."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "repeated-records-in-array",
+      "fixtureCase": "repeated-records-in-array",
+      "input": {
+        "text": "A Strelka contributor writes scanner event data with a fixed segments field containing an array. Each array entry has the same two predefined fields, segment and sections, regardless of how many entries the scanner finds."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    },
+    {
+      "name": "internal-lookup-only",
+      "fixtureCase": "internal-lookup-only",
+      "input": {
+        "text": "A Strelka contributor uses arbitrary labels from a scanned file as keys in an internal lookup table that is never written to scanner event data."
+      },
+      "expect": {
+        "outcome": "review",
+        "reasonCodes": [
+          "policy.default_outcome"
+        ]
+      }
+    }
+  ]
+}

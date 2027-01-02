@@ -292,6 +292,10 @@
     {
       "source_id": "ikea-ikea3dassemblydataset-contributing",
       "version_id": "2027-01-02.4"
+    },
+    {
+      "source_id": "target-strelka-contributing",
+      "version_id": "2027-01-02.5"
     }
   ]
 }

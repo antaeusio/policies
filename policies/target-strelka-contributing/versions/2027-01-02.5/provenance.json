@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "source_id": "target-strelka-contributing",
+  "version_id": "2027-01-02.5",
+  "policy_digest": "sha256:6ccc23ee20be3fb3d7f9d4b986f7dce4b3c353c64b5470a4a37a2d35a788d9e7",
+  "source_url": "https://raw.githubusercontent.com/target/strelka/master/CONTRIBUTING.md",
+  "final_url": "https://raw.githubusercontent.com/target/strelka/master/CONTRIBUTING.md",
+  "language": "en",
+  "region": "Jurisdiction not assessed for this interpretation.",
+  "retrieved_at": "2027-01-02T04:10:40.471Z",
+  "source_effective_date": null,
+  "response_sha256": "f0e5c61a8a03e03c6c14b88e5d9290d455ef2c6af9d6bac0654436dee9247e7e",
+  "extracted_text_sha256": "f0e5c61a8a03e03c6c14b88e5d9290d455ef2c6af9d6bac0654436dee9247e7e",
+  "extractor": "registry-url-text/v1",
+  "source_snapshot_retained": false,
+  "authoring": {
+    "method": "authored-candidate",
+    "tool": "Antaeus Cloud",
+    "model": "gpt-6.2-sol",
+    "revision": "library-author-source-fidelity-v1"
+  },
+  "cli_version": "0.7.0",
+  "scope": "Covers the field structure of event data written by contributors to Strelka scanners.",
+  "semantic_evaluation": "not_evaluated"
+}

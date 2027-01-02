@@ -1,0 +1,70 @@
+{
+  "apiVersion": "fixture.antaeus.io/v0alpha1",
+  "kind": "FixtureSet",
+  "metadata": {
+    "name": "target-strelka-contributing",
+    "version": "2027-01-02.5"
+  },
+  "cases": [
+    {
+      "name": "input-labels-as-event-fields",
+      "policyName": "target-strelka-contributing",
+      "policyDigest": "sha256:6ccc23ee20be3fb3d7f9d4b986f7dce4b3c353c64b5470a4a37a2d35a788d9e7",
+      "inputDigest": "sha256:80dce2e5bc1ebd31fde337f40929937402eadf1b9cc380033365047403de393a",
+      "ruleResults": [
+        {
+          "ruleId": "limitless-scanner-event-fields",
+          "status": "matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fixed-event-fields",
+      "policyName": "target-strelka-contributing",
+      "policyDigest": "sha256:6ccc23ee20be3fb3d7f9d4b986f7dce4b3c353c64b5470a4a37a2d35a788d9e7",
+      "inputDigest": "sha256:1745345f84da715794bbe3f19d20aad3a5e4743266404af034d9038b7013a11f",
+      "ruleResults": [
+        {
+          "ruleId": "limitless-scanner-event-fields",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "repeated-records-in-array",
+      "policyName": "target-strelka-contributing",
+      "policyDigest": "sha256:6ccc23ee20be3fb3d7f9d4b986f7dce4b3c353c64b5470a4a37a2d35a788d9e7",
+      "inputDigest": "sha256:a41c84db355a9257d7336ea46ccbb69a98e122a59c56cefa7102cc04bc073b57",
+      "ruleResults": [
+        {
+          "ruleId": "limitless-scanner-event-fields",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "internal-lookup-only",
+      "policyName": "target-strelka-contributing",
+      "policyDigest": "sha256:6ccc23ee20be3fb3d7f9d4b986f7dce4b3c353c64b5470a4a37a2d35a788d9e7",
+      "inputDigest": "sha256:6d1db3aa07a29b5dfb6c1a044870b87c035b4bf0faa4ff8e1c5433da6c60b254",
+      "ruleResults": [
+        {
+          "ruleId": "limitless-scanner-event-fields",
+          "status": "not_matched",
+          "reasonCodes": [
+            "fixture.synthetic_result"
+          ]
+        }
+      ]
+    }
+  ]
+}
